@@ -1,0 +1,2 @@
+https://playground-assets.facetuneapp.com [403] [] [111] [cloudflare] [104.18.4.233] [cloudflare] [332.883346ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management]
+https://static.facetuneapp.com [403] [] [111] [cloudflare] [104.18.4.233] [cloudflare] [340.964857ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management]

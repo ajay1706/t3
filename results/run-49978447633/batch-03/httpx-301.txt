@@ -1,0 +1,7 @@
+https://faceapp.com [301] [https://www.faceapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.26.201] [cloudflare] [75.213708ms] [Cloudflare,HTTP/3]
+https://account.facetuneapp.com [301] [https://www.facetuneapp.com/account] [167] [301 Moved Permanently] [cloudflare] [104.18.4.233] [cloudflare] [120.309588ms] [Cloudflare]
+https://facetuneapp.com [301] [https://www.facetuneapp.com/] [528] [301 Moved Permanently] [cloudflare] [104.18.5.233] [cloudflare] [139.303704ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights]
+https://try.faceapp.com [301] [https://www.faceapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.27.201] [cloudflare] [61.621208ms] [Cloudflare,HTTP/3]
+https://web.faceapp.com [301] [https://www.faceapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.26.201] [cloudflare] [49.59144ms] [Cloudflare,HTTP/3]
+https://website.facetuneapp.com [301] [https://www.facetuneapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.5.233] [cloudflare] [58.046404ms] [Cloudflare]
+https://website-staging.facetuneapp.com [301] [https://staging.facetuneapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.5.233] [cloudflare] [76.701129ms] [Cloudflare]
