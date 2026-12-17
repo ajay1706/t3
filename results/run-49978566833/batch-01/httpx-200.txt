@@ -1,0 +1,5 @@
+https://giftruly.com [200] [] [421618] [Giftruly: Gift Finder for Christmas & Every Occasion] [AmazonS3] [18.238.238.71] [cloudfront] [98.925596ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]
+https://www.furriq.com [200] [] [158901] [AI Cat Breed Identifier & Scanner by Photo | FURRIQ] [cloudflare] [104.21.78.167] [cloudflare] [152.673618ms] [Cloudflare,Cloudflare Browser Insights,Google Analytics,HSTS,HTTP/3]
+https://www.foodieprep.ai [200] [] [96309] [FoodiePrep - AI Meal Planner, Recipes & Smart Shopping Lists] [Vercel] [216.150.1.193] [429.030902ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://dev.foodieprep.ai [200] [] [106778] [FoodiePrep - AI Meal Planner, Recipes & Smart Shopping Lists] [Vercel] [216.150.1.193] [630.612033ms] [C3.js,Google Tag Manager,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://beta.giftruly.com [200] [] [421881] [Giftruly: Gift Finder for Christmas & Every Occasion] [AmazonS3] [18.238.217.10] [cloudfront] [1.045987771s] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]

@@ -1,0 +1,2 @@
+https://www.giftruly.com [301] [https://giftruly.com/] [0] [CloudFront] [18.238.238.119] [cloudfront] [76.495705ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://furriq.com [301] [https://www.furriq.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.78.167] [cloudflare] [122.665107ms] [Cloudflare]

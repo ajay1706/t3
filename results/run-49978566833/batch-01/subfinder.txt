@@ -1,0 +1,15 @@
+api.foodieprep.ai
+api5.foodieprep.ai
+auth.beta.giftruly.com
+auth.foodieprep.ai
+auth.giftruly.com
+auth4.foodieprep.ai
+beta.giftruly.com
+checkout.furriq.com
+dev.foodieprep.ai
+uploads.furriq.com
+www.api.foodieprep.ai
+www.dev.foodieprep.ai
+www.foodieprep.ai
+www.furriq.com
+www.giftruly.com
