@@ -1,0 +1,1 @@
+https://research.tasteray.com [401] [] [1927] [TasteRay Research Lab] [cloudflare] [104.26.5.11] [cloudflare] [285.243756ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

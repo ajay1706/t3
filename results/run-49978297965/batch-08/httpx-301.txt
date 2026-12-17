@@ -1,0 +1,7 @@
+https://analyst.trysnapp.ai [301] [https://www.trysnapp.ai/analyst] [167] [301 Moved Permanently] [cloudflare] [172.67.71.129] [cloudflare] [150.229303ms] [Cloudflare]
+https://ncaa-stg.trysnapp.ai [301] [https://analyst-stg.trysnapp.ai/] [167] [301 Moved Permanently] [cloudflare] [104.26.13.154] [cloudflare] [74.642911ms] [Cloudflare]
+https://mvp.tasteray.com [301] [https://app.tasteray.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.71.219] [cloudflare] [110.955595ms] [Cloudflare,HTTP/3]
+https://ncaa.trysnapp.ai [301] [https://analyst.trysnapp.ai/] [167] [301 Moved Permanently] [cloudflare] [172.67.71.129] [cloudflare] [143.642797ms] [Cloudflare]
+http://new.tasteray.com [301] [https://new.tasteray.com/] [162] [301 Moved Permanently] [nginx] [54.243.86.28] [62.463058ms] [Nginx]
+https://tasteray.com [301] [https://www.tasteray.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.5.11] [cloudflare] [59.854704ms] [Cloudflare,HTTP/3]
+https://trysnapp.ai [301] [https://www.trysnapp.ai/] [167] [301 Moved Permanently] [cloudflare] [104.26.12.154] [cloudflare] [61.048636ms] [Cloudflare]

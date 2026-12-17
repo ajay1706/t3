@@ -1,0 +1,2 @@
+https://micro.tasteray.com [308] [https://app.tasteray.com/] [0] [cloudflare] [104.26.4.11] [cloudflare] [189.878453ms] [Cloudflare,HTTP/3]
+http://auth.tasteray.com [308] [https://auth.tasteray.com/] [0] [Caddy] [75.2.96.173] [70.03635ms] [Caddy]
