@@ -1,0 +1,2 @@
+https://www.shop.chefgpt.xyz [301] [https://shop.chefgpt.xyz/] [0] [] [34.117.223.165] [319.927496ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://www.astrochart.ai [301] [https://astrochart.ai/] [162] [301 Moved Permanently] [cloudflare] [172.67.136.30] [cloudflare] [656.142963ms] [Cloudflare,HTTP/3]
