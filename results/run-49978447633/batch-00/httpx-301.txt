@@ -1,0 +1,8 @@
+https://app.airbrush.com [301] [https://airbrush.io/tools/app] [528] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [283.547257ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://befunky.com [301] [https://www.befunky.com/] [0] [CloudFront] [143.204.1.35] [cloudfront] [70.152183ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://blog.befunky.com [301] [https://www.befunky.com/learn/] [0] [CloudFront] [143.204.1.35] [cloudfront] [128.600873ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://campaign.airbrush.com [301] [https://airbrush.com] [527] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [230.76169ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://proheadshot.airbrush.com [301] [https://airbrush.com] [527] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [242.985434ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://studio.airbrush.com [301] [https://airbrush.com] [527] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [600.104363ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.airbrush.com [301] [https://airbrush.com/] [527] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [237.220814ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://xyz.airbrush.com [301] [https://xyz.airbrush.com/] [527] [301 Moved Permanently] [cloudflare] [104.18.2.26] [cloudflare] [75.733718ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
