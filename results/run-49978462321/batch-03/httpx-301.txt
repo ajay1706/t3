@@ -1,0 +1,6 @@
+https://dashboard.haiper.ai [301] [https://dashboard.haiper.ai/] [0] [cloudflare] [172.67.160.211] [cloudflare] [136.873439ms] [Cloudflare,HTTP/3]
+https://auth.haiper.ai [301] [https://auth.haiper.ai/] [901] [301 Moved Permanently] [cloudflare] [104.18.43.182] [cloudflare] [174.092073ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.hailuoai.video [301] [https://hailuoai.video] [162] [301 Moved Permanently] [] [47.253.59.202] [491.711001ms]
+http://api1.haiper.ai [301] [https://api1.haiper.ai/] [534] [301 Moved Permanently] [cloudflare] [172.67.160.211] [cloudflare] [45.186045ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://api.haiper.ai [301] [https://api.haiper.ai/] [534] [301 Moved Permanently] [cloudflare] [104.21.14.249] [cloudflare] [54.391585ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://dev.haiper.ai [301] [https://dev.haiper.ai/] [534] [301 Moved Permanently] [cloudflare] [172.67.160.211] [cloudflare] [58.994035ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
