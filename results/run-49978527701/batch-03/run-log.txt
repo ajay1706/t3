@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:57:16 UTC 2026
+[+] Run ID: 49978527701
+[+] Batch name: batch-03
+[+] Batch targets:
+mindtrip.ai
+nuwi.ai
+passabot.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:59:13 UTC 2026
+[+] HTTPX input count: 108
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:59:16 UTC 2026
+[+] httpx line count: 44
+[+] Batch completed: Thu Dec 17 04:59:16 UTC 2026

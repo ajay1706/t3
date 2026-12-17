@@ -1,0 +1,5 @@
+https://embedded.mindtrip.ai [301] [https://mindtrip.ai/] [167] [301 Moved Permanently] [cloudflare] [172.66.151.234] [cloudflare] [68.442459ms] [Cloudflare]
+https://api.mindtrip.ai [301] [https://mindtrip.ai/] [167] [301 Moved Permanently] [cloudflare] [172.66.151.234] [cloudflare] [71.621875ms] [Cloudflare]
+http://autodiscover.passabot.com [301] [https://autodiscover.passabot.com/] [0] [Microsoft-HTTPAPI/2.0] [40.104.2.120] [1.338978ms] [Microsoft HTTPAPI:2.0]
+https://partner.mindtrip.ai [301] [https://mindtrip.ai/] [167] [301 Moved Permanently] [cloudflare] [104.20.36.96] [cloudflare] [73.317568ms] [Cloudflare]
+https://www.passabot.com [301] [https://www.passabot.com:443/] [501] [301 Moved Permanently] [cloudflare] [172.67.176.160] [cloudflare] [284.779862ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

@@ -1,0 +1,2 @@
+https://www.mindtrip.ai [308] [https://mindtrip.ai/] [169] [308 Permanent Redirect] [cloudflare] [104.20.36.96] [cloudflare] [73.279176ms] [Cloudflare]
+https://www.nuwi.ai [308] [https://nuwi.ai/] [15] [Vercel] [216.198.79.1] [165.466247ms] [HSTS,Vercel]
