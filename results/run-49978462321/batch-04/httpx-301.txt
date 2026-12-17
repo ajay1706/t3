@@ -1,0 +1,7 @@
+http://cron.kaiber.ai [301] [https://cron.kaiber.ai/] [167] [301 Moved Permanently] [cloudflare] [172.66.0.96] [cloudflare] [21.939152ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+http://cron-staging.kaiber.ai [301] [https://cron-staging.kaiber.ai/] [167] [301 Moved Permanently] [cloudflare] [162.159.140.98] [cloudflare] [17.232005ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://go.kaiber.ai [301] [https://kaiber.ai] [52] [nginx] [67.199.248.13] [225.947541ms] [HSTS,HTTP/3,Nginx]
+https://kapwing.com [301] [https://www.kapwing.com/] [528] [301 Moved Permanently] [cloudflare] [104.18.31.197] [cloudflare] [74.546822ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS,HTTP/3]
+http://blog.kaiber.ai [301] [https://blog.kaiber.ai/] [162] [301 Moved Permanently] [nginx] [54.243.86.28] [41.036463ms] [Nginx]
+https://thecreatorceo.jupitrr.com [301] [https://the-creator-ceo.jupitrr.com/] [15] [Vercel] [216.150.1.193] [282.19179ms] [HSTS,Vercel]
+https://www.jupitrr.com [301] [https://jupitrr.com/] [15] [Vercel] [66.33.60.130] [72.255532ms] [HSTS,Vercel]
