@@ -1,0 +1,4 @@
+https://nous.co [301] [https://www.nous.co/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [106.378552ms] [Cloudflare,HSTS,HTTP/3]
+http://staging.nous.co [301] [https://staging.nous.co/] [162] [301 Moved Permanently] [nginx] [99.83.190.102] [11.157691ms] [Nginx]
+https://influencers.nous.co [301] [https://affiliates-hub.nous.co/affiliate] [0] [cloudflare] [185.158.133.1] [603.586867ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://www.myquartz.ai [301] [https://myquartz.ai/] [0] [] [34.120.69.97] [62.109304ms] [HTTP/3]
