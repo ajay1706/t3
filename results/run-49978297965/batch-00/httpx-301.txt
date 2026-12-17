@@ -1,0 +1,5 @@
+https://go.astrocade.com [301] [https://www.astrocade.com] [60] [nginx] [67.199.248.12] [213.325441ms] [HSTS,HTTP/3,Nginx]
+https://www.arulhealth.com [301] [https://arulhealth.com/] [38] [] [199.36.158.100] [149.879498ms] [Firebase,HSTS,HTTP/3]
+http://hif-test.deepseek.com [301] [https://hif-test.deepseek.com/] [159] [301 Moved Permanently] [CW] [60.204.2.4] [305.927381ms]
+http://nrjcdfbfcn5ehj5.deepseek.com [301] [https://nrjcdfbfcn5ehj5.deepseek.com/] [159] [301 Moved Permanently] [CW] [60.204.2.5] [305.433774ms]
+http://status.deepseek.com [301] [https://status.deepseek.com/] [0] [Caddy] [8.217.241.177] [279.857424ms] [Caddy]
