@@ -1,0 +1,4 @@
+https://api.nomi.ai [301] [http://api.nomi.ai/docs/] [162] [301 Moved Permanently] [nginx] [54.176.149.164] [269.164295ms] [Nginx]
+https://wp.nomi.ai [301] [https://nomi.ai/] [0] [nginx] [192.0.78.143] [35.551728ms] [HSTS,Nginx]
+https://www.nomi.ai [301] [https://nomi.ai/] [162] [301 Moved Permanently] [nginx] [192.0.78.237] [19.872135ms] [HSTS,Nginx]
+https://www.wp.nomi.ai [301] [https://wp.nomi.ai/] [162] [301 Moved Permanently] [nginx] [192.0.78.244] [25.881645ms] [HSTS,Nginx]
