@@ -1,0 +1,8 @@
+https://cradlewise.com [307] [/en-US] [6] [] [13.249.141.86] [cloudfront] [86.77902ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://beta.cradlewise.com [307] [/en-US] [6] [] [3.170.185.4] [cloudfront] [95.908598ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://mycrib.cradlewise.com [307] [/Auth] [5] [] [13.249.141.111] [cloudfront] [64.409115ms] [Amazon CloudFront,Amazon Web Services]
+https://mlp.cradlewise.com [307] [/en-US] [6] [] [3.171.22.76] [cloudfront] [126.693411ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://rent.cradlewise.com [307] [/portal/login] [15] [Vercel] [216.150.1.129] [84.843954ms] [HSTS,Vercel]
+https://latest.cradlewise.com [307] [/en-US] [6] [CloudFront] [13.226.53.28] [cloudfront] [304.67854ms] [Amazon CloudFront,Amazon Web Services]
+https://www.latest.cradlewise.com [307] [/en-US] [6] [CloudFront] [13.226.53.83] [cloudfront] [126.75523ms] [Amazon CloudFront,Amazon Web Services]
+https://docs-render.disha.health [307] [https://docs.disha.health/] [62] [nginx/1.24.0 (Ubuntu)] [3.110.97.77] [842.405898ms] [Nginx:1.24.0,Ubuntu]
