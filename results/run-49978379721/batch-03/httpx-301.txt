@@ -1,0 +1,2 @@
+https://www.quippyapp.com [301] [https://quippyapp.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.188.175] [cloudflare] [75.850145ms] [Cloudflare]
+https://www.plumhour.ai [301] [https://plumhour.ai/] [167] [301 Moved Permanently] [cloudflare] [172.67.165.197] [cloudflare] [119.816614ms] [Cloudflare,HSTS]
