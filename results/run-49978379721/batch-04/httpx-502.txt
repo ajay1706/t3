@@ -1,0 +1,1 @@
+https://api.dev.rizz.app [502] [] [559] [502 Bad Gateway] [nginx/1.30.7] [15.197.202.102] [217.546744ms] [Nginx:1.30.7]
