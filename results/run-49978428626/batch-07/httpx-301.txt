@@ -1,0 +1,1 @@
+https://shopping.zapia.com [301] [https://zapia.com/en/catalog?id=null] [0] [cloudflare] [104.21.59.120] [cloudflare] [150.363693ms] [Cloudflare,HTTP/3]

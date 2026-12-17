@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:07:20 UTC 2026
+[+] Run ID: 49978428626
+[+] Batch name: batch-07
+[+] Batch targets:
+t3.chat
+yuanbao.tencent.com
+zapia.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:09:03 UTC 2026
+[+] HTTPX input count: 135
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:09:25 UTC 2026
+[+] httpx line count: 75
+[+] Batch completed: Thu Dec 17 05:09:25 UTC 2026
