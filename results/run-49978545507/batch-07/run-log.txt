@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:08:44 UTC 2026
+[+] Run ID: 49978545507
+[+] Batch name: batch-07
+[+] Batch targets:
+rocketmoney.com
+simplify.jobs
+tealhq.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:10:55 UTC 2026
+[+] HTTPX input count: 445
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:11:34 UTC 2026
+[+] httpx line count: 121
+[+] Batch completed: Thu Dec 17 05:11:34 UTC 2026
