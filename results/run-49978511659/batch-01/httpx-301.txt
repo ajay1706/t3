@@ -1,0 +1,6 @@
+https://blog.freeletics.com [301] [https://freeletics.com:443/blog/] [134] [301 Moved Permanently] [awselb/2.0] [40.180.69.162] [419.175156ms] [Amazon ELB,Amazon Web Services]
+https://fitnessai.com [301] [https://www.fitnessai.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [194.32473ms] [Cloudflare,HSTS,HTTP/3]
+https://freeletics.com [301] [http://www.freeletics.com/] [0] [] [52.30.231.172] [417.562986ms]
+https://knowledge.freeletics.com [301] [https://www.freeletics.com/knowledge/] [0] [AmazonS3] [18.160.181.70] [cloudfront] [299.818225ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://press.freeletics.com [301] [https://www.freeletics.com/press/] [0] [AmazonS3] [99.84.203.108] [cloudfront] [250.500344ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://support.freeletics.com [301] [https://help.freeletics.com/] [0] [AmazonS3] [3.162.163.59] [cloudfront] [209.757104ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]

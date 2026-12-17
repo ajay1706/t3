@@ -1,0 +1,6 @@
+https://cdn-short.fitnessai.com [403] [] [111] [AmazonS3] [18.154.110.113] [cloudfront] [208.680631ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://cdn-new.fitnessai.com [403] [] [111] [AmazonS3] [65.8.27.72] [cloudfront] [276.198955ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://cdn.fitnessai.com [403] [] [113] [UploadServer] [35.201.83.39] [204.410768ms] [HTTP/3]
+https://news.freeletics.com [403] [] [243] [AmazonS3] [18.160.102.15] [cloudfront] [386.550978ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://service.freeletics.com [403] [] [263] [AmazonS3] [18.160.225.9] [cloudfront] [372.796023ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://www.teleport.auth.freeletics.com [403] [] [9] [awselb/2.0] [54.73.70.186] [4.48298594s] [Amazon ELB,Amazon Web Services]
