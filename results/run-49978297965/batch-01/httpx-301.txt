@@ -1,0 +1,5 @@
+http://e.eloelo.in [301] [https://e.eloelo.in/] [162] [301 Moved Permanently] [nginx] [54.243.86.28] [58.414336ms] [Nginx]
+https://finny.club [301] [https://www.finny.club/] [0] [Caddy] [13.206.184.40] [820.633281ms] [Caddy,HTTP/3]
+http://mail.foodmarble.com [301] [https://mail.google.com/a/foodmarble.com] [237] [301 Moved] [ghs] [173.194.64.121] [google] [40.841022ms]
+https://links.care.foodmarble.com [301] [https://crisp.email/] [162] [301 Moved Permanently] [nginx] [172.65.225.161] [cloudflare] [945.111257ms] [HSTS,Nginx]
+https://support.foodmarble.com [301] [/en/] [38] [nginx] [172.65.251.114] [cloudflare] [734.021971ms] [HSTS,Nginx]

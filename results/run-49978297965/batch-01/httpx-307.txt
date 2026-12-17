@@ -1,0 +1,3 @@
+https://client.finny.club [307] [/portal/login] [13] [] [13.206.184.40] [863.061098ms] [HTTP/3]
+https://advisor.finny.club [307] [/login] [6] [] [13.206.184.40] [918.615956ms] [HTTP/3]
+https://freedom.finny.club [307] [/tools/commission] [8424] [How much commission are you paying? | finny] [] [3.6.183.161] [804.775629ms] [HSTS,HTTP/3]
