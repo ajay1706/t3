@@ -1,0 +1,4 @@
+https://auth.business.jobright.ai [302] [https://business.jobright.ai/] [51] [cloudflare] [172.64.144.74] [cloudflare] [290.232961ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://demo-univ.huru.ai [302] [https://bubble.io/domain_not_supported?domain=demo-univ.huru.ai] [0] [cloudflare] [104.16.42.105] [cloudflare] [410.082844ms] [Bubble,Cloudflare,HSTS,HTTP/3,Node.js]
+https://coaches.huru.ai [302] [https://bubble.io/domain_not_supported?domain=coaches.huru.ai] [0] [cloudflare] [104.16.36.105] [cloudflare] [623.837074ms] [Bubble,Cloudflare,HSTS,HTTP/3,Node.js]
+https://partners.huru.ai [302] [https://bubble.io/domain_not_supported?domain=partners.huru.ai] [0] [cloudflare] [104.19.240.93] [cloudflare] [434.439762ms] [Bubble,Cloudflare,HSTS,HTTP/3,Node.js]

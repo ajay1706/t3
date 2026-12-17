@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:00:12 UTC 2026
+[+] Run ID: 49978545507
+[+] Batch name: batch-03
+[+] Batch targets:
+huru.ai
+interviewsby.ai
+jobright.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:01:44 UTC 2026
+[+] HTTPX input count: 208
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:02:26 UTC 2026
+[+] httpx line count: 66
+[+] Batch completed: Thu Dec 17 05:02:26 UTC 2026
