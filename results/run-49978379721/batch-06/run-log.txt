@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:05:09 UTC 2026
+[+] Run ID: 49978379721
+[+] Batch name: batch-06
+[+] Batch targets:
+tinder.com
+tryditto.com
+yourmove.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:06:40 UTC 2026
+[+] HTTPX input count: 551
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:07:33 UTC 2026
+[+] httpx line count: 33
+[+] Batch completed: Thu Dec 17 05:07:33 UTC 2026
