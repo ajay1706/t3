@@ -1,0 +1,2 @@
+https://soul.app [200] [] [40947] [Soul: The AI Friend] [cloudflare] [172.67.144.80] [cloudflare] [191.484568ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://status.soul.app [200] [] [459065] [Soul Status] [Vercel] [76.76.21.98] [661.317354ms] [HSTS,Vercel]
