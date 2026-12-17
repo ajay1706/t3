@@ -1,0 +1,5 @@
+https://audio.zeta-ai.io [302] [https://zeta-ai.io] [0] [] [128.14.219.132] [754.09367ms]
+https://creator-assistant.zeta-ai.io [302] [https://creator-assistant.zeta-ai.io/index.html] [0] [] [107.151.158.229] [866.057651ms]
+https://emergency.zeta-ai.io [302] [https://zeta-ai.io] [0] [] [128.14.219.132] [592.296679ms]
+https://labs.zeta-ai.io [302] [/ko/vn] [15] [Vercel] [216.150.1.1] [117.305905ms] [HSTS,Vercel]
+https://go.zeta-ai.io [302] [https://zeta-ai.io/] [0] [fiber] [99.84.203.108] [cloudfront] [566.137271ms] [Amazon CloudFront,Amazon Web Services]
