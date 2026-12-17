@@ -1,0 +1,5 @@
+https://app.heyaristotle.com [307] [/signin] [18458] [Aristotle] [Vercel] [66.33.60.67] [170.407443ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://app-staging.heyaristotle.com [307] [/signin] [17619] [Aristotle · Staging] [Vercel] [76.76.21.98] [1.864401934s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://docs.higgsfield.ai [307] [/docs] [0] [Vercel] [66.33.60.67] [160.364038ms] [Cloudflare,HSTS,Vercel]
+https://growth.heyaristotle.com [307] [/login] [82676] [Growth] [Vercel] [66.33.60.66] [2.710420738s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://heyaristotle.com [307] [https://www.heyaristotle.com/] [15] [Vercel] [76.76.21.21] [3.16828718s] [HSTS,Vercel]

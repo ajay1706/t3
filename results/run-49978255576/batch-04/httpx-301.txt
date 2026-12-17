@@ -1,0 +1,6 @@
+http://autodiscover.higgsfield.ai [301] [https://autodiscover.higgsfield.ai/] [0] [Microsoft-HTTPAPI/2.0] [52.96.164.120] [3.029574ms] [Microsoft HTTPAPI:2.0]
+https://cloud.higgsfield.ai [301] [https://open.higgsfield.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.14.164] [cloudflare] [43.737075ms] [Cloudflare,HSTS,HTTP/3]
+https://console.higgsfield.ai [301] [https://open.higgsfield.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.14.164] [cloudflare] [1.059933631s] [Cloudflare,HTTP/3]
+https://dev.higgsfield.ai [301] [https://open.higgsfield.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.15.164] [cloudflare] [44.629256ms] [Cloudflare,HTTP/3]
+https://open.higgsfield.ai [301] [/explore] [0] [cloudflare] [104.18.15.164] [cloudflare] [67.197923ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.higgsfield.ai [301] [https://higgsfield.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.14.164] [cloudflare] [42.367054ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:47:28 UTC 2026
+[+] Run ID: 49978255576
+[+] Batch name: batch-04
+[+] Batch targets:
+godubdub.com
+heyaristotle.com
+higgsfield.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:49:02 UTC 2026
+[+] HTTPX input count: 1166
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:50:54 UTC 2026
+[+] httpx line count: 106
+[+] Batch completed: Thu Dec 17 04:50:54 UTC 2026
