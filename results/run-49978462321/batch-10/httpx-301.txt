@@ -1,0 +1,7 @@
+https://docs.vizard.ai [301] [https://vizard.ai/api] [194] [301 Moved Permanently] [nginx/1.14.0 (Ubuntu)] [54.153.11.20] [106.385995ms] [Nginx:1.14.0,Ubuntu]
+https://m.vizard.ai [301] [https://vizard.ai/] [194] [301 Moved Permanently] [nginx/1.14.0 (Ubuntu)] [54.153.11.20] [154.873912ms] [Nginx:1.14.0,Ubuntu]
+https://vidnoz.com [301] [https://www.vidnoz.com/] [307] [301 Moved Permanently] [Apache/2.4.52 (Ubuntu)] [54.159.0.197] [230.544874ms] [Apache HTTP Server:2.4.52,Ubuntu]
+http://www.ksnf3hdla5ku2.viggle.ai [301] [https://www.ksnf3hdla5ku2.viggle.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.131] [cloudflare] [16.988094ms] [Cloudflare]
+https://www.viggle.ai [301] [https://viggle.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.12.131] [cloudflare] [43.634198ms] [Cloudflare]
+https://www.vizard.ai [301] [https://vizard.ai/] [194] [301 Moved Permanently] [nginx/1.14.0 (Ubuntu)] [54.153.11.20] [149.422313ms] [Nginx:1.14.0,Ubuntu]
+http://www.wildcard.viggle.ai [301] [https://www.wildcard.viggle.ai/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.131] [cloudflare] [25.050435ms] [Cloudflare]
