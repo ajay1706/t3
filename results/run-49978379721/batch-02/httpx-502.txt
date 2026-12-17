@@ -1,0 +1,2 @@
+https://kd-api-stage.knot.dating [502] [] [332] [502 Server Error] [] [34.128.176.119] [672.524925ms] [HTTP/3]
+https://webrtc-stage-tf.knot.dating [502] [] [0] [Caddy] [20.197.24.225] [796.021607ms] [Caddy,HTTP/3]

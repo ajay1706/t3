@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:52:07 UTC 2026
+[+] Run ID: 49978379721
+[+] Batch name: batch-02
+[+] Batch targets:
+knot.dating
+known.com
+pawtonomy.co
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:53:50 UTC 2026
+[+] HTTPX input count: 71
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:54:11 UTC 2026
+[+] httpx line count: 42
+[+] Batch completed: Thu Dec 17 04:54:11 UTC 2026

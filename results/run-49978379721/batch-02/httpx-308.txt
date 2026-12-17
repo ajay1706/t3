@@ -1,0 +1,3 @@
+https://pawtonomy.co [308] [https://www.pawtonomy.co/] [15] [cloudflare] [172.64.80.1] [cloudflare] [223.952105ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://www.known.com [308] [https://known.com/] [0] [cloudflare] [104.21.16.1] [cloudflare] [136.507642ms] [Cloudflare,HSTS,HTTP/3]
+http://kd-test-stage.knot.dating [308] [https://kd-test-stage.knot.dating/] [0] [Caddy] [34.93.49.49] [407.841594ms] [Caddy]
