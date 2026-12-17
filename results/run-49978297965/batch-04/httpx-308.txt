@@ -1,0 +1,2 @@
+https://app.meetaugust.ai [308] [https://www.meetaugust.ai/chat] [0] [cloudflare] [104.21.81.87] [cloudflare] [181.325289ms] [Cloudflare,HTTP/3]
+https://www.mindmax.it [308] [https://mindmax.it/] [15] [Vercel] [216.150.16.193] [152.488979ms] [HSTS,Vercel]

@@ -1,0 +1,5 @@
+https://fortis.meetaugust.ai [307] [/t/fortis/agents/medical-history-collection/overview] [8214] [August AI | Agent Showcase] [Vercel] [216.198.79.1] [945.619741ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://manipaldemo.meetaugust.ai [307] [/t/manipaldemo/agents/medical-history-collection/overview] [8229] [August AI | Agent Showcase] [Vercel] [216.198.79.1] [532.155774ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://exam.mindmax.it [307] [/part107] [0] [cloudflare] [185.158.133.1] [1.411880872s] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://mai.meetaugust.ai [307] [/auth] [5711] [August] [nginx/1.18.0 (Ubuntu)] [52.66.225.83] [1.290638059s] [Next.js,Nginx:1.18.0,Node.js,React,Ubuntu,Webpack]
+https://web.mindmax.it [307] [/f/1812] [7] [cloudflare] [104.20.28.42] [cloudflare] [1.101471399s] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]

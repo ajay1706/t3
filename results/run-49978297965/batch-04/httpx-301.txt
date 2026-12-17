@@ -1,0 +1,4 @@
+http://autodiscover.meetaugust.ai [301] [https://autodiscover.meetaugust.ai/] [0] [Microsoft-HTTPAPI/2.0] [52.96.113.216] [26.841909ms] [Microsoft HTTPAPI:2.0]
+https://library.meetaugust.ai [301] [https://www.meetaugust.ai/] [534] [301 Moved Permanently] [cloudflare] [104.21.81.87] [cloudflare] [53.099287ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://meetaugust.ai [301] [https://www.meetaugust.ai/] [167] [301 Moved Permanently] [cloudflare] [104.21.81.87] [cloudflare] [134.821588ms] [Cloudflare]
+https://www.maple.ai [301] [https://maple.ai/] [167] [301 Moved Permanently] [cloudflare] [104.26.13.78] [cloudflare] [57.5466ms] [Cloudflare]
