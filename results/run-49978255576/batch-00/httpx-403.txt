@@ -1,0 +1,1 @@
+http://bff.altadaily.com [403] [] [113] [UploadServer] [34.117.36.67] [242.976967ms] [Google Cloud,Google Cloud CDN]
