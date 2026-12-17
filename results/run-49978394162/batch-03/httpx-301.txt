@@ -1,0 +1,7 @@
+https://beta.replika.com [301] [https://my.replika.com/] [0] [] [172.240.213.44] [163.896074ms] [HSTS]
+https://character.simsimi.com [301] [https://simsimi.com/characters] [169] [301 Moved Permanently] [nginx/1.22.1] [114.202.245.108] [593.346422ms] [Nginx:1.22.1]
+https://c.simsimi.com [301] [https://simsimi.com/] [169] [301 Moved Permanently] [nginx/1.22.1] [114.202.245.108] [612.29234ms] [Nginx:1.22.1]
+https://o.simsimi.com [301] [https://simsimi.com] [169] [301 Moved Permanently] [nginx/1.22.1] [114.202.245.108] [583.144824ms] [Nginx:1.22.1]
+https://www.replika.com [301] [https://replika.com/] [17] [] [172.240.104.236] [149.084985ms]
+https://www.my.replika.com [301] [https://my.replika.com/] [17] [] [172.240.104.236] [279.151766ms]
+https://www.simsimi.com [301] [https://simsimi.com/] [169] [301 Moved Permanently] [nginx/1.22.1] [114.202.245.108] [599.506786ms] [Nginx:1.22.1]
