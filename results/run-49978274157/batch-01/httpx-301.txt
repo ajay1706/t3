@@ -1,0 +1,4 @@
+https://checkout-ae.cradlewise.com [301] [https://checkout-ae.myshopify.com/] [0] [cloudflare] [23.227.38.74] [207.281546ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://www.cradlewise.com [301] [https://cradlewise.com/] [0] [CloudFront] [18.160.71.127] [cloudfront] [40.545318ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://www.disha.health [301] [https://disha.health/] [0] [CloudFront] [108.156.152.2] [cloudfront] [28.095871ms] [Amazon CloudFront,Amazon Web Services]
+https://v1.cradlewise.com [301] [https://www.cradlewise.com/] [0] [Apache] [54.165.153.154] [980.905452ms] [Apache HTTP Server,PHP:7.3.13]
