@@ -1,0 +1,8 @@
+https://landing.stg.medlyai.com [302] [/us] [0] [CloudFront] [3.170.3.48] [cloudfront] [78.794155ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://ap.medlyai.com [302] [http://stg.medlyai.com] [0] [Squarespace] [198.185.159.144] [203.879018ms] [Squarespace,Squarespace Commerce]
+https://internal.medlyai.com [302] [/login/?next=/] [0] [gunicorn] [13.248.254.252] [276.057737ms] [Python,gunicorn]
+https://artefacts.medlyai.com [302] [/t/w/] [27] [Heroku] [75.2.43.161] [300.011684ms]
+https://dev.internal.medlyai.com [302] [/login/?next=/] [0] [gunicorn] [16.61.173.162] [360.752703ms] [Python,gunicorn]
+https://www.medlyai.com [302] [/us] [0] [CloudFront] [18.160.46.84] [cloudfront] [43.611102ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://staging.internal.medlyai.com [302] [/login/?next=/] [0] [gunicorn] [18.169.26.178] [305.644561ms] [Python,gunicorn]
+https://trace.medlyai.com [302] [/login?next=%2F] [0] [CloudFront] [3.170.19.44] [cloudfront] [373.585084ms] [Amazon CloudFront,Amazon Web Services]

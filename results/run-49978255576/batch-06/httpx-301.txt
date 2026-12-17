@@ -1,0 +1,6 @@
+https://medlyai.com [301] [https://www.medlyai.com/] [0] [CloudFront] [18.160.46.84] [cloudfront] [54.505654ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://mobile.open.medlyai.com [301] [https://app.medlyai.com/open] [0] [] [13.35.78.115] [cloudfront] [172.98122ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://open.medlyai.com [301] [https://app.medlyai.com/open] [0] [] [3.170.3.27] [cloudfront] [167.391249ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://us.medlyai.com [301] [https://app.medlyai.com/] [24] [] [13.249.30.113] [cloudfront] [201.850423ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://www.magic.fit [301] [https://magic.fit/] [0] [cloudflare] [23.227.38.74] [135.292271ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://www.loyal.ai [301] [https://loyal.ai/] [0] [cloudflare] [172.67.73.104] [cloudflare] [141.795768ms] [Cloudflare]
