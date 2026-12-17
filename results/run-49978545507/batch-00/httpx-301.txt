@@ -1,0 +1,6 @@
+https://blog.aiapply.co [301] [https://aiapply.co/blog/] [167] [301 Moved Permanently] [cloudflare] [172.66.40.180] [cloudflare] [85.68219ms] [Cloudflare]
+https://beta.astor.app [301] [https://dashboard.astor.app/beta] [67] [ip-10-123-125-159.ec2.internal] [3.33.251.168] [309.019588ms]
+https://info.astor.app [301] [https://astor.app] [52] [ip-10-123-124-91.ec2.internal] [3.33.251.168] [213.275988ms]
+https://tools.aiapply.co [301] [https://aiapply.co/tools/] [167] [301 Moved Permanently] [cloudflare] [172.66.40.180] [cloudflare] [80.01879ms] [Cloudflare]
+https://send.astor.app [301] [https://astor.app] [52] [ip-10-123-125-159.ec2.internal] [3.33.251.168] [231.672829ms]
+https://www.aiapply.co [301] [https://aiapply.co/] [167] [301 Moved Permanently] [cloudflare] [172.66.43.76] [cloudflare] [117.380369ms] [Cloudflare]

@@ -1,0 +1,8 @@
+https://calendar.boardy.ai [302] [https://www.boardy.ai/calendar/connect] [60] [] [13.57.76.52] [193.562298ms] [Express,HSTS,Node.js]
+https://internal.aiapply.co [302] [/overview] [643] [Redirecting to /overview] [cloudflare] [172.66.43.76] [cloudflare] [367.397311ms] [Cloudflare,Cloudflare Browser Insights,Inertia.js]
+https://shop.boardy.ai [302] [https://shop.boardy.ai/password] [0] [cloudflare] [23.227.38.74] [242.932356ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://vip.boardy.ai [302] [https://www.boardy.ai/] [44] [] [13.57.76.52] [179.521418ms] [Express,HSTS,Node.js]
+https://try.boardy.ai [302] [https://www.boardy.ai/] [44] [] [54.176.35.218] [255.058299ms] [Express,HSTS,Node.js]
+https://whatsapp.boardy.ai [302] [https://www.boardy.ai/] [44] [] [13.57.76.52] [254.271871ms] [Express,HSTS,Node.js]
+https://send.boardy.ai [302] [https://send.boardy.ai/login] [358] [Redirecting to https://send.boardy.ai/login] [nginx] [65.21.143.125] [535.587137ms] [Nginx]
+https://status.boardy.ai [302] [https://incidents.betterstack.com] [0] [] [167.235.220.62] [815.235475ms] [Amazon S3,Amazon Web Services,HSTS]

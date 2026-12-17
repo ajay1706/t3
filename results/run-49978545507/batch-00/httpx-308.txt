@@ -1,0 +1,2 @@
+https://boardy.ai [308] [https://www.boardy.ai/] [0] [CloudFront] [13.225.47.93] [cloudfront] [124.891703ms] [Amazon CloudFront,Amazon Web Services]
+https://astor.app [308] [https://www.astor.app/] [15] [Vercel] [216.150.1.1] [260.885987ms] [HSTS,Vercel]

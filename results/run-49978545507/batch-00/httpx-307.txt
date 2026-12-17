@@ -1,0 +1,5 @@
+https://applications-dashboard.boardy.ai [307] [/dashboard] [10] [] [54.176.35.218] [201.908264ms] [HSTS]
+https://app.boardy.ai [307] [/dashboard] [10] [] [54.176.35.218] [239.073235ms] [HSTS]
+https://cal.boardy.ai [307] [https://www.boardy.ai] [0] [] [13.57.76.52] [267.464586ms] [HSTS]
+https://dashboard.astor.app [307] [https://www.astor.app/] [15] [Vercel] [216.150.1.1] [273.281279ms] [HSTS,Vercel]
+https://api.astor.app [307] [https://dashboard.astor.app/] [15] [Vercel] [216.150.1.129] [326.711648ms] [HSTS,Vercel]
