@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:51:18 UTC 2026
+[+] Run ID: 49978297965
+[+] Batch name: batch-05
+[+] Batch targets:
+oolka.in
+pangram.com
+perfect.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:52:55 UTC 2026
+[+] HTTPX input count: 796
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:53:35 UTC 2026
+[+] httpx line count: 551
+[+] Batch completed: Thu Dec 17 04:53:35 UTC 2026

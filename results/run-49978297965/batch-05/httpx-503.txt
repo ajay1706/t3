@@ -1,0 +1,2 @@
+https://text-async-cicd.aws.pangram.com [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [100.60.232.124] [191.515256ms] [Amazon ELB,Amazon Web Services]
+https://text-cicd.external-api.pangram.com [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [100.60.232.124] [221.353828ms] [Amazon ELB,Amazon Web Services]

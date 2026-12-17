@@ -1,0 +1,3 @@
+https://bi-tool.oolka.in [502] [] [552] [502 Bad Gateway] [nginx] [13.203.97.114] [881.661072ms] [Nginx]
+https://service-uat.oolka.in [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [13.203.196.129] [753.767003ms] [Nginx:1.24.0,Ubuntu]
+https://service-prod.oolka.in [502] [] [568] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [65.0.19.16] [782.845931ms] [Nginx:1.24.0,Ubuntu]

@@ -1,0 +1,3 @@
+https://iclr.pangram.com [301] [https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated] [167] [301 Moved Permanently] [cloudflare] [172.66.166.125] [cloudflare] [66.318657ms] [Cloudflare]
+https://pangram.com [301] [https://www.pangram.com/] [0] [] [13.32.115.33] [cloudfront] [154.797285ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://www.oolka.in [301] [https://oolka.in/] [162] [301 Moved Permanently] [nginx] [3.7.161.9] [807.714386ms] [Nginx]
