@@ -1,0 +1,6 @@
+https://app.huntr.co [301] [https://huntr.co/] [167] [301 Moved Permanently] [cloudflare] [172.66.154.67] [cloudflare] [36.657209ms] [Cloudflare,HSTS]
+https://careers.huntr.co [301] [https://huntr.homerun.co/] [528] [301 Moved Permanently] [cloudflare] [104.20.40.191] [cloudflare] [112.605499ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://blog.huntr.co [301] [https://huntr.co/blog] [528] [301 Moved Permanently] [cloudflare] [172.66.154.67] [cloudflare] [138.780424ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://guides.huntr.co [301] [https://guides.huntr.co/7aa016cbcc22478ab69398f8745aa71a] [0] [cloudflare] [172.66.154.67] [cloudflare] [102.333001ms] [Cloudflare,HSTS]
+https://www.huntr.co [301] [https://huntr.co/] [528] [301 Moved Permanently] [cloudflare] [104.20.40.191] [cloudflare] [62.478594ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://www.newsletter.fiscal.ai [301] [https://newsletter.fiscal.ai/] [0] [cloudflare] [104.16.24.120] [cloudflare] [212.650844ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
