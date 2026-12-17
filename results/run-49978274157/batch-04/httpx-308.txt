@@ -1,0 +1,2 @@
+https://godubdub.com [308] [https://www.godubdub.com/] [61] [Framer/4ef7f18] [31.43.161.6] [191.613893ms] [Framer Sites,HSTS,HTTP/3,React]
+http://growth-staging.heyaristotle.com [308] [https://growth-staging.heyaristotle.com/] [14] [Vercel] [76.76.21.142] [139.69648ms] [Vercel]
