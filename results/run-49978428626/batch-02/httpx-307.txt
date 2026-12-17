@@ -1,0 +1,1 @@
+https://get.jan.ai [307] [https://www.jan.ai/] [0] [openresty] [35.167.216.18] [206.72327ms] [HSTS,Nginx,OpenResty]
