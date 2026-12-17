@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:57:07 UTC 2026
+[+] Run ID: 49978527701
+[+] Batch name: batch-01
+[+] Batch targets:
+essembl.com
+fashionframe.ai
+fashn.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:58:45 UTC 2026
+[+] HTTPX input count: 94
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:59:06 UTC 2026
+[+] httpx line count: 41
+[+] Batch completed: Thu Dec 17 04:59:06 UTC 2026

@@ -1,0 +1,4 @@
+https://app.fashn.ai [307] [/login?returnTo=%2F] [15] [Vercel] [216.198.79.3] [83.288799ms] [HSTS,Vercel]
+https://portal.fashionframe.ai [307] [/studio] [8407] [Fashion Frame for Brands] [cloudflare] [172.67.211.163] [cloudflare] [390.965727ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://www.fashn.ai [307] [https://fashn.ai/] [15] [Vercel] [216.150.16.1] [114.722192ms] [HSTS,Vercel]
+https://app-staging.fashn.ai [307] [/login?returnTo=%2F] [15] [Vercel] [64.29.17.131] [1.165307667s] [HSTS,Vercel]

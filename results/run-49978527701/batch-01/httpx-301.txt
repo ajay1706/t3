@@ -1,0 +1,3 @@
+https://links.emails.fashn.ai [301] [https://crisp.email/] [162] [301 Moved Permanently] [nginx] [172.65.225.161] [cloudflare] [332.680822ms] [HSTS,Nginx]
+https://www.fashionframe.ai [301] [https://fashionframe.ai/] [167] [301 Moved Permanently] [cloudflare] [104.21.37.184] [cloudflare] [44.216013ms] [Cloudflare,HSTS]
+https://www.essembl.com [301] [https://essembl.com/] [0] [CloudFront] [13.227.65.15] [cloudfront] [58.047257ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
