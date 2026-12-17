@@ -1,0 +1,7 @@
+https://affiliates.meshy.ai [200] [] [30388] [meshy Affiliate Program] [Vercel] [76.76.21.123] [415.649064ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://dev.cloud.magna-eikaiwa.mintflag.com [200] [] [1307] [Magna Cloud] [Google Frontend] [142.251.108.121] [google] [643.022182ms] [Express,Google Cloud,Google Cloud Load Balancing,Google Cloud Trace,Google Sign-in,Node.js]
+https://maker.meshy.ai [200] [] [2157] [Meshy Maker Program] [cloudflare] [185.158.133.1] [433.673889ms] [Cloudflare,Cloudflare Bot Management,HSTS,Lovable]
+https://magna-eikaiwa.mintflag.com [200] [] [213597] [キッズ・子ども向けオンライン英会話のマグナ｜夢中で楽しむ英語レッスン] [nginx] [85.131.207.155] [1.130905564s] [Google Hosted Libraries,Google Tag Manager,MySQL,Nginx,PHP,PixelYourSite,WP Rocket,WordPress,WordPress Block Editor,jQuery:3.5.1]
+https://www.nauknauk.io [200] [] [607743] [NaukNauk – Bring your fandom to life] [] [18.238.171.73] [cloudfront] [340.065587ms] [Amazon ALB,Amazon CloudFront,Amazon Web Services,HTTP/3,Next.js,Node.js,React,Webpack]
+https://status.meshy.ai [200] [] [561273] [Meshy Status] [Vercel] [76.76.21.98] [1.369319651s] [HSTS,Vercel]
+https://cloud.magna-eikaiwa.mintflag.com [200] [] [1307] [Magna Cloud] [Google Frontend] [142.251.108.121] [google] [9.304921569s] [Express,Google Cloud,Google Cloud Load Balancing,Google Cloud Trace,Google Sign-in,Node.js]
