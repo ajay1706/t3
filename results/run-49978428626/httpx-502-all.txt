@@ -1,0 +1,5 @@
+https://cobol.felo.ai [502] [] [16] [cloudflare] [104.26.1.211] [cloudflare] [586.957933ms] [Cloudflare,HTTP/3]
+https://cobolchart.felo.ai [502] [] [16] [cloudflare] [172.67.71.179] [cloudflare] [591.455703ms] [Cloudflare,HTTP/3]
+https://cobolui.felo.ai [502] [] [16] [cloudflare] [104.26.0.211] [cloudflare] [577.237021ms] [Cloudflare,HTTP/3]
+https://code.browser.kagi.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [216.18.205.234] [155.676925ms] [Nginx:1.18.0,Ubuntu]
+https://queryrecognizer.kagi.com [502] [] [332] [502 Server Error] [] [34.36.245.150] [5.331106787s] [HTTP/3]
