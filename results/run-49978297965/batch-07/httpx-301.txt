@@ -1,0 +1,7 @@
+https://book.spines.com [301] [https://readerdepot.com/] [818] [301 Moved Permanently] [LiteSpeed] [172.173.76.69] [205.1169ms] [HTTP/3,LiteSpeed]
+https://bookstage.spines.com [301] [https://staging.readerdepot.com/] [818] [301 Moved Permanently] [LiteSpeed] [40.86.17.178] [235.750215ms] [HTTP/3,LiteSpeed]
+https://www.bookstage.spines.com [301] [https://staging.readerdepot.com/] [818] [301 Moved Permanently] [LiteSpeed] [40.86.17.178] [196.675211ms] [HTTP/3,LiteSpeed]
+https://www.book.spines.com [301] [https://readerdepot.com/] [818] [301 Moved Permanently] [LiteSpeed] [172.173.76.69] [221.487355ms] [HTTP/3,LiteSpeed]
+https://www.spines.com [301] [https://spines.com/] [818] [301 Moved Permanently] [LiteSpeed] [143.198.6.129] [340.687055ms] [HTTP/3,LiteSpeed]
+https://www.lp.spines.com [301] [https://lp.spines.com/] [0] [LiteSpeed] [20.97.24.103] [466.624232ms] [HSTS,HTTP/3,LiteSpeed]
+http://comments.api.audiobooks.spines.com [301] [https://comments.api.audiobooks.spines.com/] [0] [] [52.236.26.235] [280.982643ms]
