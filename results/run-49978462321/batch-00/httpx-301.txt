@@ -1,0 +1,7 @@
+https://animaker.com [301] [https://www.animaker.com/] [0] [AmazonS3] [3.169.173.115] [cloudfront] [77.271842ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+http://academy.animaker.com [301] [https://academy.animaker.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.35.159] [cloudflare] [34.977749ms] [Cloudflare,HTTP/3]
+https://blog.animaker.com [301] [https://www.animaker.com/blog/] [162] [301 Moved Permanently] [nginx] [44.243.3.53] [85.356492ms] [Nginx]
+http://blogs.akool.com [301] [https://blogs.akool.com/] [162] [301 Moved Permanently] [nginx] [44.229.220.222] [2.459102ms] [Nginx]
+https://faceswap.akool.com [301] [https://akool.com/apps/faceswap] [17] [] [99.83.144.126] [297.711093ms]
+https://m.a2e.ai [301] [https://video.a2e.ai/] [0] [CloudFront] [18.172.170.126] [cloudfront] [64.688394ms] [Amazon CloudFront,Amazon Web Services]
+https://www.a2e.ai [301] [https://a2e.ai/] [0] [CloudFront] [18.161.6.65] [cloudfront] [146.430204ms] [Amazon CloudFront,Amazon Web Services]

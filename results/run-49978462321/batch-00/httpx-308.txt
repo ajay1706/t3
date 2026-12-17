@@ -1,0 +1,3 @@
+http://faceswaphighreq2.akool.com [308] [https://faceswaphighreq2.akool.com/] [0] [Caddy] [146.235.197.130] [39.814439ms] [Caddy]
+http://fshrat.akool.com [308] [https://fshrat.akool.com/] [0] [Caddy] [146.235.197.130] [38.485027ms] [Caddy]
+http://fshra.akool.com [308] [https://fshra.akool.com/] [0] [Caddy] [146.235.197.130] [39.227026ms] [Caddy]
