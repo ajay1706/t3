@@ -1,0 +1,2 @@
+https://app.heywavelength.com [301] [https://www.heywavelength.com:443/] [0] [] [34.36.250.49] [54.962463ms] [HTTP/3]
+https://www.fictional.ai [301] [https://fictional.ai/] [17] [cloudflare] [172.67.68.254] [cloudflare] [322.843997ms] [Cloudflare]
