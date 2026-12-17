@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:06:24 UTC 2026
+[+] Run ID: 49978527701
+[+] Batch name: batch-05
+[+] Batch targets:
+suptravel.ai
+tripplanner.ai
+tryp.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:08:03 UTC 2026
+[+] HTTPX input count: 85
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:08:24 UTC 2026
+[+] httpx line count: 54
+[+] Batch completed: Thu Dec 17 05:08:24 UTC 2026
