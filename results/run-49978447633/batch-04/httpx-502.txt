@@ -1,0 +1,2 @@
+https://auth.fotor.com [502] [] [559] [502 Bad Gateway] [nginx/1.16.1] [184.33.226.64] [334.603283ms] [Nginx:1.16.1]
+https://video-agent.fotor.com [502] [] [16] [cloudflare] [104.18.14.48] [cloudflare] [6.185083356s] [Cloudflare,HTTP/3]
