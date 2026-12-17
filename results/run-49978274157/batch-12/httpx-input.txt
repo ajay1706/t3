@@ -1,0 +1,6 @@
+api.zepho.ai
+dev-api.zepho.ai
+dev.api.zepho.ai
+whoop.zepho.ai
+www.zepho.ai
+zepho.ai
