@@ -1,0 +1,4 @@
+https://searxng.andisearch.com [401] [] [0] [Caddy] [143.110.228.157] [87.761947ms] [Basic,Caddy,HTTP/3]
+https://md.andisearch.com [401] [] [70] [cloudflare] [172.67.164.71] [cloudflare] [248.231194ms] [Cloudflare,HTTP/3]
+https://yacy-crawler.andisearch.com [401] [] [0] [Caddy] [167.172.220.227] [78.03418ms] [Basic,Caddy,HTTP/3]
+https://yacy-news.andisearch.com [401] [] [0] [Caddy] [144.126.212.20] [113.399813ms] [Basic,Caddy,HTTP/3]
