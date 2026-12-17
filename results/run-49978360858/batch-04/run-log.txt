@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:50:19 UTC 2026
+[+] Run ID: 49978360858
+[+] Batch name: batch-04
+[+] Batch targets:
+statusai.com
+topview.ai
+venice.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:51:50 UTC 2026
+[+] HTTPX input count: 163
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:52:12 UTC 2026
+[+] httpx line count: 64
+[+] Batch completed: Thu Dec 17 04:52:12 UTC 2026
