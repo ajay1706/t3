@@ -1,0 +1,7 @@
+https://api.getwardrobe.com [301] [https://getwardrobe.com] [162] [301 Moved Permanently] [nginx] [138.199.140.240] [467.245306ms] [Nginx]
+https://app.getwardrobe.com [301] [/web] [162] [301 Moved Permanently] [nginx] [138.199.140.240] [444.490364ms] [Nginx]
+https://ecap.gensmo.com [301] [https://zoowork.ai/?from=ecap] [0] [cloudflare] [172.66.148.115] [cloudflare] [2.120287742s] [Cloudflare,HTTP/3]
+https://getapp.getwardrobe.com [301] [https://getwardrobe.com/getapp] [162] [301 Moved Permanently] [nginx] [138.199.140.240] [3.502399817s] [Nginx]
+https://www.gensmo.com [301] [https://gensmo.com/] [0] [cloudflare] [104.20.27.202] [cloudflare] [140.311372ms] [Cloudflare,HTTP/3]
+https://www.getwardrobe.com [301] [https://getwardrobe.com/] [162] [301 Moved Permanently] [nginx] [138.199.140.240] [457.239384ms] [Nginx]
+https://www.layla.ai [301] [https://layla.ai/] [15] [Vercel] [216.150.16.193] [186.888941ms] [HSTS,Vercel]

@@ -1,0 +1,6 @@
+https://en.getwardrobe.com [302] [https://getwardrobe.com] [138] [302 Found] [nginx] [138.199.140.240] [2.467992094s] [Nginx]
+https://feedtool-api.gensmo.com [302] [/docs] [0] [cloudflare] [172.66.148.115] [cloudflare] [1.269532461s] [Cloudflare,HTTP/3]
+https://help-ru.getwardrobe.com [302] [https://projects.gitlab.io/auth?domain=https://help-ru.getwardrobe.com&root_namespace_id=&state=gmzl759NlDJBpdwvXX6mLw==&code_challenge=-iptu0ihz_7MEo78VOugQX_Cqwmx2oNmZ7HICl7EpGE] [214] [] [35.185.44.232] [213.840357ms]
+https://mailtrain.getwardrobe.com [302] [https://getwardrobe.com] [138] [302 Found] [nginx] [138.199.140.240] [484.450067ms] [Nginx]
+https://ru.getwardrobe.com [302] [https://getwardrobe.com] [138] [302 Found] [nginx] [138.199.140.240] [440.063503ms] [Nginx]
+https://www.help.getwardrobe.com [302] [https://projects.gitlab.io/auth?domain=https://www.help.getwardrobe.com&root_namespace_id=&state=s34ZqFyNnqNAF_TciuYcdQ==&code_challenge=M-QJt90hKK0R-OftQtVbQZhNRYJGOyFxbLqET6lJIIY] [215] [] [35.185.44.232] [2.232839186s]
