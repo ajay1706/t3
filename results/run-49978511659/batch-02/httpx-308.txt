@@ -1,0 +1,4 @@
+https://juggernautai.app [308] [https://www.juggernautai.app/] [15] [Vercel] [216.150.16.193] [210.564151ms] [HSTS,Vercel]
+https://partnersupport.ouraring.com [308] [/hc] [3] [] [63.189.10.221] [406.841791ms] [HSTS]
+https://support.ouraring.com [308] [/hc] [3] [] [3.67.60.192] [1.407537345s] [HSTS]
+https://stg.juggernautai.app [308] [/login] [15] [Vercel] [216.150.16.129] [5.216689688s] [HSTS,Vercel]
