@@ -1,0 +1,6 @@
+https://api.arena.ai [302] [https://platform.arena.ai/] [49] [cloudflare] [104.18.15.206] [cloudflare] [98.296235ms] [Cloudflare,Cloudflare Bot Management,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://api.preview.arena.ai [302] [https://platform.arena.ai/] [49] [cloudflare] [104.18.15.206] [cloudflare] [112.364994ms] [Cloudflare,Cloudflare Bot Management,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://origin.cursor.com [302] [https://cursor.com:443/codebase] [110] [302 Found] [awselb/2.0] [100.61.235.197] [41.362643ms] [Amazon ELB,Amazon Web Services]
+https://playground.cursor.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fplayground.cursor.com%2F&nonce=a8eb00a690db305c2c3bcdfd4873555dc00199b8b96b624571638041dbd362c9] [263] [Vercel] [64.239.123.129] [67.988987ms] [HSTS,Vercel]
+https://okta.arena.ai [302] [https://okta.arena.ai/app/UserHome?iss=https%3A%2F%2Fokta.arena.ai&session_hint=AUTHENTICATED] [0] [nginx] [13.248.245.245] [341.356907ms] [HSTS,Nginx]
+https://test.cursor.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Ftest.cursor.com%2F&nonce=d36627a76b51a76bbc42cc2f8e49d5b40a27a5695c98c6f55cce6bc6c1620701] [263] [Vercel] [64.239.109.1] [73.477786ms] [HSTS,Vercel]
