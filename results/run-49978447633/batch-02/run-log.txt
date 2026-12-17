@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:55:38 UTC 2026
+[+] Run ID: 49978447633
+[+] Batch name: batch-02
+[+] Batch targets:
+dream.ai
+dreamina.capcut.com
+evoto.ai
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:57:34 UTC 2026
+[+] HTTPX input count: 117
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:57:55 UTC 2026
+[+] httpx line count: 47
+[+] Batch completed: Thu Dec 17 04:57:56 UTC 2026
