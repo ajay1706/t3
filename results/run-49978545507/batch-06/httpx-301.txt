@@ -1,0 +1,2 @@
+https://rezi.ai [301] [https://www.rezi.ai/] [35] [Netlify] [75.2.60.5] [41.083694ms] [HSTS,Netlify]
+https://psyfiapp.com [301] [https://www.psyfiapp.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.73.111] [cloudflare] [87.558243ms] [Cloudflare,HSTS]
