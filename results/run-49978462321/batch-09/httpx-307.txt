@@ -1,0 +1,2 @@
+https://platform.vidiq.com [307] [/login] [15] [Vercel] [216.150.1.129] [179.800711ms] [HSTS,Vercel]
+https://signal.vidiq.com [307] [/login?callbackUrl=%2F] [15] [Vercel] [216.150.16.129] [356.511523ms] [HSTS,Vercel]

@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:09:51 UTC 2026
+[+] Run ID: 49978462321
+[+] Batch name: batch-09
+[+] Batch targets:
+submagic.co
+veed.io
+vidiq.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:11:23 UTC 2026
+[+] HTTPX input count: 368
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:12:00 UTC 2026
+[+] httpx line count: 98
+[+] Batch completed: Thu Dec 17 05:12:00 UTC 2026

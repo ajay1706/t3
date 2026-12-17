@@ -1,0 +1,2 @@
+https://captions.submagic.co [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [32.193.228.208] [260.939371ms] [Amazon ELB,Amazon Web Services]
+https://wizard.submagic.co [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [32.194.210.182] [2.23628669s] [Amazon ELB,Amazon Web Services]

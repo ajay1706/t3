@@ -1,0 +1,2 @@
+https://logs.submagic.co [401] [] [581] [401 Authorization Required] [nginx/1.30.8] [3.16.116.189] [225.306153ms] [Basic,Nginx:1.30.8]
+https://drive-test.submagic.co [401] [] [12] [Vercel] [216.150.16.193] [938.221824ms] [Basic,Canny,HSTS,Vercel]

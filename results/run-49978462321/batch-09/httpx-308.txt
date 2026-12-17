@@ -1,0 +1,5 @@
+https://app.submagic.co [308] [https://www.submagic.co/home] [15] [Vercel] [66.33.60.35] [150.854326ms] [Canny,HSTS,Vercel]
+https://docs.submagic.co [308] [/introduction] [15] [Vercel] [76.76.21.98] [147.247942ms] [Canny,HSTS,Vercel]
+https://staging.submagic.co [308] [/home] [15] [Vercel] [216.150.16.193] [400.428854ms] [Canny,HSTS,Vercel]
+https://submagic.co [308] [https://www.submagic.co/] [15] [Vercel] [216.150.1.1] [4.179043871s] [HSTS,Vercel]
+https://www.vidiq.com [308] [https://vidiq.com/] [169] [308 Permanent Redirect] [cloudflare] [172.66.175.30] [cloudflare] [84.717645ms] [Cloudflare,HTTP/3]
