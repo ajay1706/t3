@@ -1,0 +1,8 @@
+https://ambi.ai [302] [https://www.ambi.ai/en] [0] [] [8.233.189.64] [24.055041ms] [HTTP/3]
+https://pki.iot.ambi.ai [302] [https://pki.iot.ambi.ai:443/console/] [110] [302 Found] [awselb/2.0] [98.90.240.63] [36.687015ms] [Amazon ELB,Amazon Web Services]
+https://noah.ambi.ai [302] [/login] [29] [] [136.110.221.60] [65.543985ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://service.iot.ambi.ai [302] [https://service.iot.ambi.ai:443/console/] [110] [302 Found] [awselb/2.0] [13.216.221.143] [44.749134ms] [Amazon ELB,Amazon Web Services]
+https://search.ambi.ai [302] [/login] [0] [BaseHTTP/0.6 Python/3.14.10] [34.31.48.17] [108.959328ms] [HTTP/3,Python:3.14.10]
+https://www.ambi.ai [302] [/en] [89] [] [8.233.189.64] [19.423908ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://web-dev.ambi.ai [302] [/en] [89] [] [34.50.147.93] [80.478349ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://link.ambi.ai [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=link.ambi.ai] [110] [nginx] [67.199.248.13] [252.733794ms] [HSTS,HTTP/3,Nginx]
