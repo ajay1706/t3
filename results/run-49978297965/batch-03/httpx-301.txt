@@ -1,0 +1,6 @@
+https://sklep.kardi.ai [301] [https://obchod.kardi.ai/pl/] [0] [CloudFront] [52.85.40.6] [cloudfront] [193.649927ms] [Amazon CloudFront,Amazon Web Services]
+https://magazin.kardi.ai [301] [https://obchod.kardi.ai/ro/] [0] [CloudFront] [52.85.40.88] [cloudfront] [194.258684ms] [Amazon CloudFront,Amazon Web Services]
+https://magazin-bg.kardi.ai [301] [https://obchod.kardi.ai/bg/] [0] [CloudFront] [52.85.40.14] [cloudfront] [193.59784ms] [Amazon CloudFront,Amazon Web Services]
+https://obchod-sk.kardi.ai [301] [https://obchod.kardi.ai/sk/] [0] [CloudFront] [52.85.40.6] [cloudfront] [195.399952ms] [Amazon CloudFront,Amazon Web Services]
+https://www.larpgpt.com [301] [https://larpgpt.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.40.164] [cloudflare] [105.487787ms] [Cloudflare,HTTP/3]
+https://www.kardi.ai [301] [https://kardi.ai/] [0] [nginx] [3.123.33.80] [2.191880621s] [Nginx]

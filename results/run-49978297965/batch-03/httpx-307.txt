@@ -1,0 +1,2 @@
+https://docs.heyaway.ai [307] [https://www.papermark.com/] [15] [Vercel] [216.150.1.129] [399.578119ms] [HSTS,Vercel]
+https://jumpseat.heyaway.ai [307] [https://jumpseat.heyaway.ai/sign-in?redirect_url=https%3A%2F%2Fjumpseat.heyaway.ai%2F] [85] [cloudflare] [172.66.43.202] [cloudflare] [480.913828ms] [Cloudflare,Google Cloud,Google Cloud CDN,Google Cloud Trace,HTTP/3]
