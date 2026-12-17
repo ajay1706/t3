@@ -1,0 +1,6 @@
+https://bevel.health [301] [https://www.bevel.health/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [249.919919ms] [Cloudflare,HSTS,HTTP/3]
+https://mcp.fitbod.me [301] [https://go.fitbod.link/XprO/4jilmec1] [71] [cloudflare] [104.18.18.113] [cloudflare] [276.193054ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://mcp.staging.fitbod.me [301] [https://go.fitbod.link/XprO/4jilmec1] [71] [cloudflare] [104.18.19.113] [cloudflare] [308.185439ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+http://internal.bevel.health [301] [https://internal.bevel.health/] [167] [301 Moved Permanently] [cloudflare] [104.26.1.42] [cloudflare] [42.726315ms] [Cloudflare,HTTP/2]
+http://links.bevel.health [301] [https://links.bevel.health/] [167] [301 Moved Permanently] [cloudflare] [104.26.0.42] [cloudflare] [41.625793ms] [Cloudflare]
+https://www.18birdies.com [301] [https://18birdies.com/] [162] [301 Moved Permanently] [nginx] [54.200.35.82] [1.302626141s] [Nginx]
