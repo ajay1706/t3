@@ -1,0 +1,7 @@
+https://a.shop.app [302] [https://shop.app/] [39] [cloudflare] [23.227.39.20] [80.909782ms] [Cloudflare,HSTS,HTTP/3]
+https://go.shop.app [302] [https://open.shop.app/E2jp6/bhvw] [0] [envoy] [34.128.177.21] [3.06852896s] [Amazon S3,Amazon Web Services,Envoy,Google Cloud,Google Cloud CDN,Google Looker Studio,HSTS,HTTP/3,PayPal,hCaptcha]
+https://help-shop-app-staging2.shop.app [302] [https://minerva.shopifycloud.com/auth/minerva?request=f20084e9-db5c-4887-9c6c-d274a89febaf&rd=https://help-shop-app-staging2.shop.app%2F] [138] [302 Found] [cloudflare] [23.227.39.20] [3.198722693s] [Cloudflare,HSTS,HTTP/3]
+https://help-shop-app-staging3.shop.app [302] [https://minerva.shopifycloud.com/auth/minerva?request=e0b42cf3-fad2-4af8-9fc1-9d886572f93e&rd=https://help-shop-app-staging3.shop.app%2F] [138] [302 Found] [cloudflare] [23.227.39.20] [4.203358788s] [Cloudflare,HSTS,HTTP/3]
+https://help-shop-app-staging.shop.app [302] [https://minerva.shopifycloud.com/auth/minerva?request=0e6ff814-c1b4-421c-8c67-86688e3a6f6d&rd=https://help-shop-app-staging.shop.app%2F] [138] [302 Found] [cloudflare] [23.227.39.20] [5.113153399s] [Cloudflare,HSTS,HTTP/3]
+https://help-shop-app-staging4.shop.app [302] [https://minerva.shopifycloud.com/auth/minerva?request=ced18614-5718-44a1-8bc2-06e48a42bd22&rd=https://help-shop-app-staging4.shop.app%2F] [138] [302 Found] [cloudflare] [23.227.39.20] [6.128309357s] [Cloudflare,HSTS,HTTP/3]
+https://help.shop.app [302] [/en/shop] [0] [envoy] [34.128.177.21] [7.23067317s] [Envoy,Express,Google Cloud,Google Cloud CDN,HSTS,HTTP/3,Node.js]
