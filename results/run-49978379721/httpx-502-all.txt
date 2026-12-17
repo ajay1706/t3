@@ -1,0 +1,5 @@
+https://api.dev.rizz.app [502] [] [559] [502 Bad Gateway] [nginx/1.30.7] [15.197.202.102] [217.546744ms] [Nginx:1.30.7]
+https://kd-api-stage.knot.dating [502] [] [332] [502 Server Error] [] [34.128.176.119] [672.524925ms] [HTTP/3]
+https://mshot.bumble.com [502] [] [559] [502 Bad Gateway] [nginx/1.30.8] [34.3.92.123] [761.640382ms] [Nginx:1.30.8]
+https://webrtc-stage-tf.knot.dating [502] [] [0] [Caddy] [20.197.24.225] [796.021607ms] [Caddy,HTTP/3]
+https://wildcard.mshot.bumble.com [502] [] [157] [502 Bad Gateway] [nginx/1.30.8] [34.3.92.123] [748.01677ms] [Nginx:1.30.8]
