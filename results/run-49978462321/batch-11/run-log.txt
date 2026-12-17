@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:12:22 UTC 2026
+[+] Run ID: 49978462321
+[+] Batch name: batch-11
+[+] Batch targets:
+wan.video
+wondercraft.ai
+wondershare.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:14:10 UTC 2026
+[+] HTTPX input count: 797
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:15:04 UTC 2026
+[+] httpx line count: 302
+[+] Batch completed: Thu Dec 17 05:15:04 UTC 2026

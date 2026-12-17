@@ -1,0 +1,2 @@
+https://download.nl.wondershare.com [503] [] [280] [Error] [AkamaiGHost] [23.58.127.74] [637.141133ms]
+https://download.ru.wondershare.com [503] [] [280] [Error] [AkamaiGHost] [2.18.67.211] [765.940157ms]
