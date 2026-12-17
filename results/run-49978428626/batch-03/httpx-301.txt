@@ -1,0 +1,1 @@
+https://luzia.com [301] [https://www.luzia.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [127.573227ms] [Cloudflare,HSTS,HTTP/3]

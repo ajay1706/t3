@@ -1,0 +1,6 @@
+https://home.luzia.com [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=home.luzia.com] [112] [nginx] [67.199.248.13] [75.516136ms] [HTTP/3,Nginx]
+https://ia.luzia.com [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=ia.luzia.com] [110] [nginx] [67.199.248.12] [77.947174ms] [HSTS,HTTP/3,Nginx]
+https://hub.minimax.io [302] [https://design.minimax.io/] [138] [302 Found] [] [47.252.25.151] [328.650009ms] [HSTS]
+https://minimax.io [302] [https://www.minimax.io/] [152] [302 Found] [] [47.253.56.56] [309.04187ms] [HSTS]
+https://nexo.luzia.com [302] [/en] [15] [Vercel] [216.150.1.1] [97.648286ms] [HSTS,Vercel]
+https://staging.nexo.luzia.com [302] [/en] [15] [Vercel] [216.150.1.193] [830.576338ms] [HSTS,Vercel]
