@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 04:51:10 UTC 2026
+[+] Run ID: 49978274157
+[+] Batch name: batch-06
+[+] Batch targets:
+loyal.ai
+magic.fit
+medlyai.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 04:52:42 UTC 2026
+[+] HTTPX input count: 94
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 04:52:45 UTC 2026
+[+] httpx line count: 56
+[+] Batch completed: Thu Dec 17 04:52:45 UTC 2026

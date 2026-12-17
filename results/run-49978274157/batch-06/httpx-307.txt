@@ -1,0 +1,8 @@
+https://app.medlyai.com [307] [/welcome] [8] [] [18.155.202.11] [cloudfront] [260.568994ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://dev.parent.medlyai.com [307] [/auth/login?callbackUrl=%2F] [27] [] [13.226.38.9] [cloudfront] [278.142257ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://parent.medlyai.com [307] [/auth/login?callbackUrl=%2F] [27] [] [65.8.54.28] [cloudfront] [239.178975ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://open.dev.medlyai.com [307] [/auth/login] [11] [Heroku] [99.83.185.157] [435.134197ms]
+https://staging.parent.medlyai.com [307] [/auth/login?callbackUrl=%2F] [27] [] [13.226.38.87] [cloudfront] [240.986687ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://dev.medlyai.com [307] [/site-access?returnTo=%2F] [25] [] [18.173.121.53] [cloudfront] [595.48932ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://stg.medlyai.com [307] [/site-access?returnTo=%2F] [25] [] [13.249.74.95] [cloudfront] [239.03434ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://open.stg.medlyai.com [307] [/auth/login] [11] [Heroku] [15.197.129.158] [585.237003ms]
