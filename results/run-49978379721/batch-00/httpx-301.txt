@@ -1,0 +1,7 @@
+https://amata.ai [301] [https://www.amata.ai/] [15] [Vercel] [216.150.16.1] [98.782426ms] [HSTS,Vercel]
+https://ir.bumble.com [301] [/overview/default.aspx] [500] [Object moved] [cloudflare] [162.159.129.11] [cloudflare] [569.92632ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://shop.bumble.com [301] [https://bumble.shop/] [162] [301 Moved Permanently] [nginx] [31.222.75.113] [402.218179ms] [Nginx]
+https://shot.bumble.com [301] [https://s.bumble.com/] [318] [Status 301 - document moved] [nginx] [35.214.193.86] [550.362243ms] [HSTS,Nginx]
+https://toau10tix.bumble.com [301] [https://bumble.com/] [312] [Status 301 - document moved] [nginx/1.30.8] [34.3.92.123] [867.947763ms] [HSTS,Nginx:1.30.8]
+https://www.222.place [301] [https://222.place/] [33] [Netlify] [13.52.188.95] [77.020591ms] [HSTS,Netlify]
+https://www.wildcard.shot.bumble.com [301] [http://badoo.com/] [162] [301 Moved Permanently] [nginx] [35.214.193.86] [647.339535ms] [HSTS,Nginx]

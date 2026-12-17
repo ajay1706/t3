@@ -1,0 +1,2 @@
+https://mshot.bumble.com [502] [] [559] [502 Bad Gateway] [nginx/1.30.8] [34.3.92.123] [761.640382ms] [Nginx:1.30.8]
+https://wildcard.mshot.bumble.com [502] [] [157] [502 Bad Gateway] [nginx/1.30.8] [34.3.92.123] [748.01677ms] [Nginx:1.30.8]
