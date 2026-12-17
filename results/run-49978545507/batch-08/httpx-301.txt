@@ -1,0 +1,4 @@
+http://creators.useorigin.com [301] [https://creators.useorigin.com/] [0] [cloudflare] [185.41.148.138] [1.331117861s] [Cloudflare,Cloudflare Bot Management,HSTS]
+http://feedback.useorigin.com [301] [https://feedback.useorigin.com/] [0] [cloudflare] [185.41.148.242] [3.325153016s] [Cloudflare,Cloudflare Bot Management,HSTS]
+http://offer.useorigin.com [301] [https://offer.useorigin.com/] [0] [cloudflare] [199.60.103.28] [109.98764ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.useorigin.com [301] [https://useorigin.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [153.262293ms] [Cloudflare,HSTS,HTTP/3]

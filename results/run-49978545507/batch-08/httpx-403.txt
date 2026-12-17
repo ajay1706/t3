@@ -1,0 +1,1 @@
+https://download.useorigin.com [403] [] [111] [AmazonS3] [13.32.205.117] [cloudfront] [1.24359129s] [Amazon CloudFront,Amazon S3,Amazon Web Services]

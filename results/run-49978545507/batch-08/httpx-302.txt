@@ -1,0 +1,4 @@
+https://education.useorigin.com [302] [https://t1.wowlazy.com#q=3yeqbllhAigyjHNn2%2BPABewyM6Lv%2B47wocQYez5EZDcYqktzjBwFOSttg3VmJGh1jg7R0EeqmklTigRtVA%3D%3D] [140] [nginx/1.24.0 (Ubuntu)] [54.88.85.205] [3.370628479s] [Nginx:1.24.0,Ubuntu]
+https://mac.useorigin.com [302] [https://mac.useorigin.com/?rb.routing.mode=proxy&rb.routing.signature=928812] [0] [] [13.248.148.104] [4.149220381s] [HSTS]
+https://signup.useorigin.com [302] [https://useorigin.com/] [0] [] [13.248.148.104] [1.100161924s] [HSTS]
+https://support.useorigin.com [302] [https://support.useorigin.com/hc] [0] [cloudflare] [216.198.53.6] [190.091303ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
