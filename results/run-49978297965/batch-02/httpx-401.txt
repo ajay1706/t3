@@ -1,0 +1,2 @@
+https://gordon-tester.staging.hellominds.ai [401] [] [25] [awselb/2.0] [43.200.227.58] [814.888662ms] [Amazon ELB,Amazon Web Services]
+https://paramind-api.hellominds.ai [401] [] [84] [] [54.65.240.184] [598.187501ms]

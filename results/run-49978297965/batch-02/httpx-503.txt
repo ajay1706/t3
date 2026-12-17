@@ -1,0 +1,3 @@
+https://api.indexer.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [18.182.115.147] [706.806884ms] [Amazon ELB,Amazon Web Services]
+https://onboarding-api.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [18.176.131.169] [611.868423ms] [Amazon ELB,Amazon Web Services]
+https://message-api.staging.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [43.203.13.141] [689.290598ms] [Amazon ELB,Amazon Web Services]
