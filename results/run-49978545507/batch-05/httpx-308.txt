@@ -1,0 +1,2 @@
+https://partners.monarch.com [308] [https://monarch.com/] [15] [Vercel] [216.150.1.1] [199.032372ms] [HSTS,Vercel]
+http://quiz.monarch.com [308] [https://quiz.monarch.com/] [0] [Caddy] [35.245.40.244] [134.191804ms] [Caddy]
