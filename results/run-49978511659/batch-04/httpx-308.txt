@@ -1,0 +1,4 @@
+https://discover.whoop.com [308] [https://www.whoop.com/] [1283] [308 Permanent Redirect] [cloudflare] [104.18.34.246] [cloudflare] [82.168027ms] [Cloudflare]
+https://whoop.com [308] [https://www.whoop.com/] [1283] [308 Permanent Redirect] [cloudflare] [172.64.153.10] [cloudflare] [72.128991ms] [Amazon S3,Amazon Web Services,Cloudflare]
+https://www.join.dev.whoop.com [308] [https://join.dev.whoop.com/] [1283] [308 Permanent Redirect] [cloudflare] [104.18.39.121] [cloudflare] [80.927468ms] [Cloudflare]
+https://www.join.whoop.com [308] [https://join.whoop.com/] [1283] [308 Permanent Redirect] [cloudflare] [104.18.35.24] [cloudflare] [93.867835ms] [Cloudflare]

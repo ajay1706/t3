@@ -1,0 +1,7 @@
+https://community.whoop.com [301] [https://www.community.whoop.com/] [0] [CloudFront] [65.8.20.45] [cloudfront] [455.637046ms] [Amazon CloudFront,Amazon Web Services]
+https://cr7.whoop.com [301] [https://whoop.com] [52] [nginx] [67.199.248.12] [139.803092ms] [HSTS,HTTP/3,Nginx]
+https://engineering.whoop.com [301] [https://engineering.prod.whoop.com/] [167] [301 Moved Permanently] [cloudflare] [172.64.150.106] [cloudflare] [87.249201ms] [Cloudflare]
+https://support.whoop.com [301] [https://support.whoop.com/s/] [0] [] [173.223.234.209] [3.233450219s] [HSTS]
+https://try.whoop.com [301] [https://join.whoop.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.34.246] [cloudflare] [1.079105949s] [Cloudflare]
+https://www.blog.swing.vision [301] [https://blog.swing.vision/] [162] [301 Moved Permanently] [nginx] [192.0.78.25] [58.331346ms] [HSTS,Nginx]
+https://www.engineering.whoop.com [301] [https://engineering.prod.whoop.com/] [167] [301 Moved Permanently] [cloudflare] [172.64.150.106] [cloudflare] [78.93315ms] [Cloudflare]
