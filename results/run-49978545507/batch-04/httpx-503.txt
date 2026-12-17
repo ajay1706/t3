@@ -1,0 +1,2 @@
+https://enterprise.magnifi.com [503] [] [592] [503 Service Temporarily Unavailable] [] [172.202.209.161] [120.906768ms] [HSTS]
+https://learn-azprod.magnifi.com [503] [] [190] [503 Service Temporarily Unavailable] [] [172.202.209.161] [124.914678ms] [HSTS]

@@ -1,0 +1,5 @@
+http://bd77gwl.4183339m.hello.jobscan.co [307] [https://policy.hubspot.com/abuse-complaints] [0] [] [143.244.92.195] [77.092627ms]
+https://app-azdev.magnifi.com [307] [https://app-azdev.magnifi.com/?utm=direct] [41] [] [20.10.218.44] [321.539179ms] [HSTS]
+https://link.magnifi.com [307] [https://magnifi.com/] [0] [openresty] [44.252.253.233] [305.780143ms] [HSTS,Nginx,OpenResty]
+https://skills.kickresume.com [307] [/docs] [15] [Vercel] [216.150.1.193] [3.22046141s] [HSTS,Vercel]
+https://ui.kickresume.com [307] [/docs] [15] [Vercel] [216.150.1.193] [356.215446ms] [HSTS,Vercel]

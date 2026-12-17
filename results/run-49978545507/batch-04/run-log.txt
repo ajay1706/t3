@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 17 05:01:24 UTC 2026
+[+] Run ID: 49978545507
+[+] Batch name: batch-04
+[+] Batch targets:
+jobscan.co
+kickresume.com
+magnifi.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 17 05:03:32 UTC 2026
+[+] HTTPX input count: 429
+[+] Running httpx...
+[+] httpx completed: Thu Dec 17 05:04:10 UTC 2026
+[+] httpx line count: 114
+[+] Batch completed: Thu Dec 17 05:04:10 UTC 2026

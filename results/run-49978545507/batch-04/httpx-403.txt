@@ -1,0 +1,7 @@
+https://blog.magnifi.com [403] [] [17] [cloudflare] [199.60.103.28] [152.215045ms] [Cloudflare,HSTS]
+https://autofill-static.jobscan.co [403] [] [111] [AmazonS3] [99.84.203.50] [cloudfront] [396.587351ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://campaign.magnifi.com [403] [] [17] [cloudflare] [199.60.103.228] [146.064817ms] [Cloudflare,HSTS]
+https://jenkins.magnifi.com [403] [] [894] [nginx/1.24.0 (Ubuntu)] [52.167.64.96] [136.973541ms] [Java,Jenkins:2.568.1,Nginx:1.24.0,Ubuntu]
+https://securities.magnifi.com [403] [] [894] [nginx/1.24.0 (Ubuntu)] [52.167.64.96] [1.154689376s] [Java,Jenkins:2.568.1,Nginx:1.24.0,Ubuntu]
+https://static.jobscan.co [403] [] [263] [AmazonS3] [3.170.152.86] [cloudfront] [2.308324196s] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://university.jobscan.co [403] [] [17] [cloudflare] [199.60.103.227] [111.106338ms] [Cloudflare,HSTS]
