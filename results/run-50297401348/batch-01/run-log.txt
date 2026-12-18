@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:52:00 UTC 2026
+[+] Run ID: 50297401348
+[+] Batch name: batch-01
+[+] Batch targets:
+bookrclass.com
+decade.com
+gpai.app
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:53:39 UTC 2026
+[+] HTTPX input count: 269
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:54:02 UTC 2026
+[+] httpx line count: 158
+[+] Batch completed: Fri Dec 18 12:54:02 UTC 2026

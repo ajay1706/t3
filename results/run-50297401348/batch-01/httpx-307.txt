@@ -1,0 +1,6 @@
+https://app.decade.com [307] [/auth/authenticate?redirectUrl=%2F] [34] [cloudflare] [172.66.158.149] [cloudflare] [430.081226ms] [Cloudflare,Envoy,HSTS]
+https://case-competition.gpai.app [307] [/sign-in] [15] [Vercel] [64.29.17.1] [251.068509ms] [HSTS,Vercel]
+https://decade.com [307] [/en] [15] [Vercel] [216.150.1.1] [222.010961ms] [HSTS,Vercel]
+https://gpai.app [307] [/agent] [0] [cloudflare] [172.67.73.105] [cloudflare] [82.421872ms] [Cloudflare]
+https://pro.decade.com [307] [/auth/authenticate?redirectUrl=%2F] [34] [cloudflare] [172.66.158.149] [cloudflare] [491.695314ms] [Cloudflare,Envoy,HSTS]
+https://test-pilot.bookrclass.com [307] [/pilot] [15] [Vercel] [216.150.1.193] [400.908594ms] [HSTS,Vercel]
