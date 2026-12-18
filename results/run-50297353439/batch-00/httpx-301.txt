@@ -1,0 +1,2 @@
+https://www.almai.cl [301] [https://almai.cl/] [167] [301 Moved Permanently] [cloudflare] [172.67.190.85] [cloudflare] [167.357292ms] [Cloudflare]
+https://www.bonzai.me [301] [https://bonzai.me/] [33] [Netlify] [98.84.224.111] [255.588346ms] [HSTS,Netlify]

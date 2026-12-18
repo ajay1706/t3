@@ -1,0 +1,15 @@
+accounts.almai.cl
+api.almai.cl
+app.almai.cl
+autodiscover.almai.cl
+clerk.almai.cl
+cpanel.almai.cl
+cpcalendars.almai.cl
+cpcontacts.almai.cl
+mail.almai.cl
+mcp.bonzai.me
+r2.almai.cl
+webdisk.almai.cl
+webmail.almai.cl
+www.almai.cl
+www.bonzai.me
