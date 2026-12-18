@@ -1,0 +1,3 @@
+https://afiliados.innerai.com [307] [https://afiliados.innerai.com/login] [35] [Google Frontend] [136.69.120.77] [754.418624ms] [Google Cloud,Google Cloud CDN,Google Cloud Load Balancing,Google Cloud Trace,HSTS,HTTP/3]
+https://classic.drafted.ai [307] [https://www.drafted.ai/] [15] [Vercel] [216.150.1.193] [1.033453616s] [HSTS,Vercel]
+https://partners-b2b.innerai.com [307] [/login?next=%2F] [15] [Google Frontend] [130.211.47.39] [4.113124773s] [Google Cloud,Google Cloud CDN,Google Cloud Load Balancing,Google Cloud Trace,HTTP/3]
