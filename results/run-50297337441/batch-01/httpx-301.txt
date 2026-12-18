@@ -1,0 +1,6 @@
+https://www.klipy.com [301] [https://klipy.com/] [523] [301 Moved Permanently] [cloudflare] [104.18.8.73] [cloudflare] [134.120407ms] [Cloudflare,Cloudflare Browser Insights,Google Cloud,Google Cloud CDN,HSTS]
+http://demo-game-service.klipy.com [301] [https://demo-game-service.klipy.com/] [169] [301 Moved Permanently] [nginx/1.22.1] [136.111.104.107] [24.567114ms] [Nginx:1.22.1]
+http://content-moderation.klipy.com [301] [https://content-moderation.klipy.com/] [162] [301 Moved Permanently] [nginx] [34.57.167.157] [24.503288ms] [Nginx]
+http://chatbot-test.klipy.com [301] [https://chatbot-test.klipy.com/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [34.24.81.171] [54.586985ms] [Nginx:1.24.0,Ubuntu]
+http://memegen.klipy.com [301] [https://memegen.klipy.com/] [162] [301 Moved Permanently] [nginx] [35.184.2.245] [24.815598ms] [Nginx]
+http://playground-games.klipy.com [301] [https://playground-games.klipy.com/] [169] [301 Moved Permanently] [nginx/1.22.1] [136.111.104.107] [24.497299ms] [Nginx:1.22.1]
