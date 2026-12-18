@@ -1,0 +1,7 @@
+https://afiliados.innerai.com [307] [https://afiliados.innerai.com/login] [35] [Google Frontend] [136.69.120.77] [754.418624ms] [Google Cloud,Google Cloud CDN,Google Cloud Load Balancing,Google Cloud Trace,HSTS,HTTP/3]
+https://classic.drafted.ai [307] [https://www.drafted.ai/] [15] [Vercel] [216.150.1.193] [1.033453616s] [HSTS,Vercel]
+https://mail.mentoravirtual.com.br [307] [/admin] [7440] [EITA · Mail] [Vercel] [216.150.16.1] [393.580437ms] [HSTS,Vercel]
+https://partners-b2b.innerai.com [307] [/login?next=%2F] [15] [Google Frontend] [130.211.47.39] [4.113124773s] [Google Cloud,Google Cloud CDN,Google Cloud Load Balancing,Google Cloud Trace,HTTP/3]
+https://www.mentoravirtual.com.br [307] [https://mentoravirtual.com.br/] [15] [cloudflare] [104.26.10.140] [cloudflare] [541.810565ms] [Cloudflare,HSTS,Vercel]
+https://www.vayo.com [307] [https://vayo.com/] [15] [Vercel] [216.150.1.193] [56.235366ms] [HSTS,Vercel]
+https://www.veeza.ai [307] [/en] [15] [Vercel] [64.239.109.129] [201.464957ms] [HSTS,Vercel]
