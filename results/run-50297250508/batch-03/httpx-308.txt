@@ -1,0 +1,2 @@
+https://rolegend.com [308] [https://www.rolegend.com/] [15] [Vercel] [216.150.1.129] [226.030733ms] [HSTS,Vercel]
+https://www.tavernadm.com [308] [https://tavernadm.com/] [22] [cloudflare] [172.67.222.13] [cloudflare] [432.712627ms] [Cloudflare,HTTP/3]
