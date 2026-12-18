@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:41:44 UTC 2026
+[+] Run ID: 50297160266
+[+] Batch name: batch-01
+[+] Batch targets:
+ravenphone.com
+subvocal.company
+vexoai.com
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:43:37 UTC 2026
+[+] HTTPX input count: 17
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:43:39 UTC 2026
+[+] httpx line count: 13
+[+] Batch completed: Fri Dec 18 12:43:39 UTC 2026

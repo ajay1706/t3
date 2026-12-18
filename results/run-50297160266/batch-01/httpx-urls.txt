@@ -1,0 +1,13 @@
+https://api.vexoai.com
+https://auth.vexoai.com
+https://connect.vexoai.com
+https://k.subvocal.company
+https://links.ravenphone.com
+https://pay.vexoai.com
+https://presskit.ravenphone.com
+https://ravenphone.com
+https://subvocal.company
+https://vexoai.com
+https://www.ravenphone.com
+https://www.subvocal.company
+https://www.vexoai.com

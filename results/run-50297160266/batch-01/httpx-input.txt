@@ -1,0 +1,17 @@
+api.vexoai.com
+auth.vexoai.com
+connect.vexoai.com
+k.subvocal.company
+links.ravenphone.com
+m.vexoai.com
+pay.vexoai.com
+presskit.ravenphone.com
+ravenphone.com
+subvocal.company
+vexoai.com
+www.api.vexoai.com
+www.m.vexoai.com
+www.pay.vexoai.com
+www.ravenphone.com
+www.subvocal.company
+www.vexoai.com

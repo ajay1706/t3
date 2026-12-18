@@ -1,0 +1,6 @@
+https://www.vexoai.com [200] [] [169315] [Vexo Band: the always-listening AI wristband] [Vercel] [64.239.123.1] [133.630363ms] [HSTS,Vercel]
+https://connect.vexoai.com [200] [] [2082] [Connect your account · Vexo] [cloudflare] [216.24.57.18] [200.384615ms] [Cloudflare,HTTP/3]
+https://ravenphone.com [200] [] [59648] [Raven] [cloudflare] [104.21.16.1] [cloudflare] [191.79105ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://links.ravenphone.com [200] [] [5413] [Isa Usmanov · Raven] [cloudflare] [104.21.32.1] [cloudflare] [221.018156ms] [Cloudflare,HTTP/3]
+https://subvocal.company [200] [] [5832] [Subvocal | Silent Speech Glasses] [Netlify] [75.2.60.5] [341.963168ms] [HSTS,Netlify]
+https://api.vexoai.com [200] [] [544] [Vexo] [cloudflare] [216.24.57.18] [461.111376ms] [Cloudflare,HSTS,HTTP/3,Render]
