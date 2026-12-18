@@ -1,0 +1,2 @@
+https://game-platform-assets.nexquence.com [403] [] [605] [ESA] [175.12.98.104] [3.323208938s] [Alibaba Cloud Object Storage Service]
+https://nexo-assets-aliyun.nexquence.com [403] [] [611] [ESA] [175.12.98.84] [3.603486128s] [Alibaba Cloud Object Storage Service]
