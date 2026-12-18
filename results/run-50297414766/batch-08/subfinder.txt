@@ -1,0 +1,9 @@
+auth.tinkertailor.com
+emails.media.ulys.ai
+gateway.tradl.ai
+help.ulys.ai
+pay.tinkertailor.com
+www.pay.tinkertailor.com
+www.tinkertailor.com
+www.tradl.ai
+www.ulys.ai
