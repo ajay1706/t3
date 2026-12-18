@@ -1,0 +1,15 @@
+https://api-dev.mellows.app
+https://api.mellows.app
+https://assets-dev.mellows.app
+https://assets.mellows.app
+https://auth.mess.vn
+https://dev.mellows.app
+https://live.mess.vn
+https://mail.mess.vn
+https://mellows.app
+https://meny.in
+https://mess.vn
+https://webmail.mess.vn
+https://www.mellows.app
+https://www.meny.in
+https://www.mess.vn
