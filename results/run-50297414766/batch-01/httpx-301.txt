@@ -1,0 +1,2 @@
+https://almighty-campus.com [301] [https://www.almighty-campus.com/] [0] [Pepyaka] [185.230.63.171] [233.012109ms] [HSTS,React,Wix]
+https://allarahealth.com [301] [https://www.allarahealth.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [312.05669ms] [Cloudflare,HSTS,HTTP/3]

@@ -1,0 +1,6 @@
+https://assets.nova-stg.allarahealth.com [403] [] [111] [AmazonS3] [18.238.171.127] [cloudfront] [261.737251ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://desktop-updates.nova-dev.allarahealth.com [403] [] [111] [AmazonS3] [13.225.61.52] [cloudfront] [271.235039ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://desktop-updates.nova.allarahealth.com [403] [] [111] [AmazonS3] [65.9.148.86] [cloudfront] [297.691487ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://assets.nova-dev.allarahealth.com [403] [] [111] [AmazonS3] [18.238.132.70] [cloudfront] [300.364889ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://assets.nova.allarahealth.com [403] [] [111] [AmazonS3] [3.161.225.122] [cloudfront] [311.628242ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://tools.allarahealth.com [403] [] [589] [Signing in…] [] [108.138.159.122] [cloudfront] [822.182125ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
