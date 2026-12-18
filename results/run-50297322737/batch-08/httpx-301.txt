@@ -1,0 +1,2 @@
+https://www.vivahapp.in [301] [https://vivahapp.in/] [162] [301 Moved Permanently] [GitHub.com] [185.199.111.153] [184.300519ms] [Fastly,GitHub Pages,Varnish]
+https://www.twynapp.co.uk [301] [https://twynapp.co.uk/] [0] [cloudflare] [185.158.133.1] [422.626531ms] [Cloudflare,Cloudflare Bot Management,HSTS]
