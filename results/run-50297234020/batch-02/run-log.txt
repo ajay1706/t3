@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:43:38 UTC 2026
+[+] Run ID: 50297234020
+[+] Batch name: batch-02
+[+] Batch targets:
+mythflow.app
+novelaistudio.com
+novelgpt.ai
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:45:13 UTC 2026
+[+] HTTPX input count: 17
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:45:15 UTC 2026
+[+] httpx line count: 7
+[+] Batch completed: Fri Dec 18 12:45:15 UTC 2026
