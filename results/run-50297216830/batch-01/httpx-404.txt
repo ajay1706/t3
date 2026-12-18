@@ -1,0 +1,5 @@
+https://doc-img.folotoy.com [404] [] [27517] [Not Found] [cloudflare] [104.21.69.54] [cloudflare] [195.882424ms] [Cloudflare,Cloudflare Browser Insights]
+https://files.folotoy.com [404] [] [27517] [Not Found] [cloudflare] [104.21.69.54] [cloudflare] [217.462417ms] [Cloudflare,Cloudflare Browser Insights]
+https://image.folotoy.com [404] [] [27517] [Not Found] [cloudflare] [104.21.69.54] [cloudflare] [263.790407ms] [Cloudflare,Cloudflare Browser Insights]
+https://api.voice.kheelona.com [404] [] [98] [] [13.205.54.166] [710.714278ms] [HSTS]
+https://auth.voice.kheelona.com [404] [] [19] [] [13.205.54.166] [724.566775ms]
