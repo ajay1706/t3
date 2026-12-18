@@ -1,0 +1,13 @@
+api.guppshupp.com
+apis.guppshupp.com
+app.guppshupp.com
+cms.guppshupp.com
+cpanel.guppshupp.com
+link.guppshupp.com
+livekit.guppshupp.com
+mail.guppshupp.com
+webdisk.guppshupp.com
+webmail.guppshupp.com
+www.apis.guppshupp.com
+www.guppshupp.com
+www.holaapp.in
