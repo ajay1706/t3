@@ -1,0 +1,2 @@
+https://beta.gigi.co [308] [https://app.gigi.co/] [20] [Google Frontend] [108.177.98.121] [google] [143.886241ms] [Google Cloud,Google Cloud Load Balancing,Google Cloud Trace]
+https://www.gigi.co [308] [https://gigi.co/] [15] [Vercel] [216.150.16.1] [104.198238ms] [HSTS,Vercel]
