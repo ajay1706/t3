@@ -1,0 +1,4 @@
+https://go.hellohaven.ai [301] [https://hellohaven.ai/] [0] [cloudflare] [172.67.68.160] [cloudflare] [55.720127ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://my.hellohaven.ai [301] [https://hellohaven.ai/] [0] [cloudflare] [104.26.7.28] [cloudflare] [254.586235ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://www.hellohaven.ai [301] [https://hellohaven.ai/] [0] [cloudflare] [104.26.7.28] [cloudflare] [290.522386ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+http://be.iamalive.app [301] [https://be.iamalive.app/] [0] [cloudflare] [104.21.11.117] [cloudflare] [554.780441ms] [Cloudflare,Fly.io,HTTP/3]

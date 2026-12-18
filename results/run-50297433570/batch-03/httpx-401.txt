@@ -1,0 +1,2 @@
+https://brain.hellohaven.ai [401] [] [41] [cloudflare] [104.26.7.28] [cloudflare] [58.891194ms] [Amazon ALB,Amazon Web Services,Cloudflare,Model Context Protocol]
+https://agent.hellohaven.ai [401] [] [41] [cloudflare] [172.67.68.160] [cloudflare] [68.770019ms] [Amazon ALB,Amazon Web Services,Cloudflare,Model Context Protocol]

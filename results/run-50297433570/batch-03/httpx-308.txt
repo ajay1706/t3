@@ -1,0 +1,2 @@
+https://iamalive.app [308] [https://www.iamalive.app/] [1283] [308 Permanent Redirect] [cloudflare] [172.67.165.254] [cloudflare] [70.861382ms] [Cloudflare]
+https://ramada.iamalive.app [308] [https://www.iamalive.app/] [15] [cloudflare] [104.21.11.117] [cloudflare] [175.74715ms] [Cloudflare,HSTS,HTTP/3,Vercel]

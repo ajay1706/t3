@@ -1,0 +1,2 @@
+https://articuler.ai [301] [https://www.articuler.ai:443/] [134] [301 Moved Permanently] [awselb/2.0] [35.174.219.78] [113.165538ms] [Amazon ELB,Amazon Web Services]
+https://cobalt-prod.creedom.ai [301] [https://cobalt-prod.creedom.ai/] [169] [301 Moved Permanently] [nginx/1.26.3] [34.93.45.126] [891.344184ms] [Nginx:1.26.3]
