@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:46:02 UTC 2026
+[+] Run ID: 50297286933
+[+] Batch name: batch-01
+[+] Batch targets:
+cotomo.ai
+dilzy.in
+flaiapp.com.tw
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:48:18 UTC 2026
+[+] HTTPX input count: 37
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:48:39 UTC 2026
+[+] httpx line count: 22
+[+] Batch completed: Fri Dec 18 12:48:39 UTC 2026
