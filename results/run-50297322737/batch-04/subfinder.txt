@@ -1,0 +1,11 @@
+agent.lamu.life
+email.mail.meetabby.ai
+mail.lamu.life
+pay.lamu.life
+stg-support.memotia.com
+support.memotia.com
+www.lamu.life
+www.meetabby.ai
+www.memotia.com
+www.pay.lamu.life
+www.support.memotia.com
