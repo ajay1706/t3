@@ -1,0 +1,3 @@
+https://shop.velocitytraining.ai [301] [https://velocitytraining.ai] [167] [301 Moved Permanently] [cloudflare] [104.21.94.236] [cloudflare] [54.838705ms] [Cloudflare,HTTP/3]
+https://velocitytraining.ai [301] [https://www.velocitytraining.ai/] [0] [cloudflare] [23.227.38.65] [213.498308ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://www.wonderscent.com [301] [https://wonderscent.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.2.172] [cloudflare] [113.868888ms] [Cloudflare]
