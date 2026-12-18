@@ -1,0 +1,6 @@
+https://crm-dev.kwikpic.in [307] [https://crm-dev.kwikpic.in/login/?redirect=/] [18] [nginx/1.18.0 (Ubuntu)] [65.0.83.113] [729.695742ms] [Nginx:1.18.0,Ubuntu]
+https://crm.kwikpic.in [307] [/login/?redirect=/] [18] [nginx/1.18.0 (Ubuntu)] [35.154.147.50] [744.924321ms] [Nginx:1.18.0,Ubuntu]
+https://www.dev.krikey.ai [307] [/password] [9] [] [143.204.160.62] [cloudfront] [196.197313ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]
+https://www.edudev.krikey.ai [307] [/password] [9] [] [3.163.24.119] [cloudfront] [199.060658ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]
+https://devalpha.krikey.ai [307] [/password] [9] [] [3.169.173.93] [cloudfront] [2.264780514s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://www.devalpha.krikey.ai [307] [/password] [9] [] [52.85.129.59] [cloudfront] [2.369149948s] [Amazon CloudFront,Amazon Web Services,HTTP/3]

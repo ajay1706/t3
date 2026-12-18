@@ -1,0 +1,7 @@
+https://api.sandboxtest.krikey.ai [404] [] [548] [404 Not Found] [] [44.223.139.182] [228.427618ms] [HSTS]
+https://apiedu.dev.krikey.ai [404] [] [548] [404 Not Found] [] [32.192.13.170] [323.484311ms] [HSTS]
+https://api.dev.krikey.ai [404] [] [241] [] [32.192.13.170] [334.811428ms] [HSTS]
+https://api.krikey.ai [404] [] [241] [] [52.71.205.9] [359.463239ms] [HSTS]
+https://api.edudev.krikey.ai [404] [] [241] [] [44.223.139.182] [360.03481ms] [HSTS]
+https://apitestprod.krikey.ai [404] [] [146] [404 Not Found] [] [52.71.205.9] [418.465587ms] [HSTS]
+https://www.ghost.krikey.ai [404] [] [1733] [Domain error] [openresty] [146.75.43.7] [fastly] [266.046232ms] [Nginx,OpenResty,Varnish]

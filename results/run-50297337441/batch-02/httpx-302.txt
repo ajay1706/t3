@@ -1,0 +1,1 @@
+https://edudev.krikey.ai [302] [https://www.edudev.krikey.ai/] [0] [] [3.163.24.116] [cloudfront] [252.535383ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
