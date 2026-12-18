@@ -1,0 +1,6 @@
+https://app.gathertrip.com [302] [https://app.gathertrip.com/dashboard] [390] [Redirecting to https://app.gathertrip.com/dashboard] [cloudflare] [103.133.1.1] [9.023548844s] [Cloudflare,Cloudflare Bot Management,HTTP/3,Inertia.js]
+https://capig.vairi.app [302] [/auth/login/] [0] [cloudflare] [172.67.179.42] [cloudflare] [400.890735ms] [Cloudflare,Google Cloud,Google Cloud CDN,Google Cloud Trace,HSTS,HTTP/3]
+https://careers.lifebonder.com [302] [/login/?next=/] [0] [nginx] [129.151.214.8] [696.645136ms] [Nginx]
+https://email.goculture.ai [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [76.223.17.250] [167.7483ms] [Amazon ELB,Amazon Web Services]
+https://grafana.pocodot.ai [302] [/login] [29] [] [34.142.188.239] [683.474677ms] [HTTP/3]
+https://trufriend.ai [302] [/newyork/] [0] [cloudflare] [172.67.219.112] [cloudflare] [72.318948ms] [Cloudflare,HTTP/3]
