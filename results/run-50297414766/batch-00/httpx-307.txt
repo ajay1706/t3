@@ -1,0 +1,2 @@
+https://pitayacore.alice.com.br [307] [/login] [6] [envoy] [35.219.200.6] [google] [154.871471ms] [Envoy,Google Cloud,Google Cloud CDN,Google Cloud Trace,HSTS,HTTP/3]
+https://brand-os.alice.com.br [307] [/login?next=%2F] [15] [envoy] [35.219.200.194] [google] [2.853926667s] [Envoy,Google Cloud,Google Cloud CDN,Google Cloud Trace,HSTS,HTTP/3]
