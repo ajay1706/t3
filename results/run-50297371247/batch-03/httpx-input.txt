@@ -1,0 +1,15 @@
+api.koliva.ai
+auth.koliva.ai
+beta.heyrosie.ai
+blog.heyrosie.ai
+heyrosie.ai
+honeygram.app
+koliva.ai
+media.koliva.ai
+memories.heyrosie.ai
+web.honeygram.app
+www.beta.heyrosie.ai
+www.heyrosie.ai
+www.honeygram.app
+www.koliva.ai
+www.memories.heyrosie.ai
