@@ -1,0 +1,3 @@
+https://menta.social [301] [/pt] [89] [Google Frontend] [199.36.158.100] [145.891386ms] [Firebase,Google Cloud,Google Cloud Load Balancing,Google Cloud Trace,HSTS,HTTP/3]
+https://www.menta.social [301] [https://menta.social/] [36] [] [199.36.158.100] [254.915534ms] [Firebase,HTTP/3]
+http://api-stg.lifebonder.com [301] [https://api-stg.lifebonder.com/] [0] [] [4.207.165.127] [176.072019ms]
