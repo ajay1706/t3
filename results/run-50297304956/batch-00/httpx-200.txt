@@ -1,0 +1,8 @@
+https://link.couplesgpt.ai [200] [] [1043] [SMTP2GO] [] [97.107.135.178] [305.899173ms] [HSTS]
+https://elesa.app [200] [] [22422] [Elesa — Better conversations, better relationships] [Netlify] [75.2.60.5] [334.568145ms] [HSTS,Netlify]
+https://store.decodelove.com [200] [] [130119] [Decode Love] [cloudflare] [23.227.38.74] [382.305021ms] [Cloudflare,Google Tag Manager,HSTS,HTTP/3,Klaviyo,Shopify]
+https://www.decodelove.com [200] [] [60786] [Decode Love | AI Relationship Coach for Couples] [AmazonS3] [143.204.1.99] [cloudfront] [519.23956ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,Google Tag Manager,HSTS]
+https://test.couplesgpt.ai [200] [] [43] [nginx/1.24.0 (Ubuntu)] [195.201.105.60] [603.495205ms] [Express,Nginx:1.24.0,Node.js,Ubuntu]
+https://affiliates.couplesgpt.ai [200] [] [15574] [CouplesGPT Affiliates — 35% lifetime] [nginx/1.24.0 (Ubuntu)] [167.235.15.242] [703.285733ms] [Express,Nginx:1.24.0,Node.js,Ubuntu]
+https://staging.couplesgpt.ai [200] [] [55544] [CouplesGPT — AI Couples Therapy] [nginx/1.24.0 (Ubuntu)] [136.243.79.178] [767.046015ms] [Express,Nginx:1.24.0,Node.js,Socket.io,Ubuntu]
+https://couplesgpt.ai [200] [] [55424] [CouplesGPT — AI Couples Therapy] [nginx/1.24.0 (Ubuntu)] [167.235.15.242] [800.481916ms] [Express,Nginx:1.24.0,Node.js,Socket.io,Ubuntu]

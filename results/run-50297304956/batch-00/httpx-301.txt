@@ -1,0 +1,4 @@
+https://decodelove.com [301] [https://www.decodelove.com/] [0] [CloudFront] [3.163.24.53] [cloudfront] [95.899506ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://www.elesa.app [301] [https://elesa.app/] [33] [Netlify] [13.52.188.95] [247.381515ms] [HSTS,Netlify]
+http://autodiscover.elesa.app [301] [https://autodiscover.elesa.app/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.56] [26.297938ms] [Microsoft HTTPAPI:2.0]
+https://www.couplesgpt.ai [301] [https://couplesgpt.ai/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [136.243.79.178] [680.10803ms] [Nginx:1.24.0,Ubuntu]

@@ -1,0 +1,2 @@
+https://app.decodelove.com [307] [/login] [16548] [Decode Love] [] [52.200.159.151] [273.769192ms] [Amazon ALB,Amazon Web Services,HSTS,Next.js,Node.js,React,Webpack]
+https://s3.couplesgpt.ai [307] [https://s3-console.couplesgpt.ai] [68] [nginx/1.24.0 (Ubuntu)] [167.235.15.242] [608.231515ms] [Amazon Web Services,HSTS,Nginx:1.24.0,Ubuntu]
