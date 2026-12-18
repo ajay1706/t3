@@ -1,0 +1,5 @@
+https://admin.agent.pally.com [301] [https://admin.pally.com/] [0] [cloudflare] [172.67.69.235] [cloudflare] [69.565711ms] [Cloudflare,HSTS,HTTP/3]
+https://my.pally.com [301] [https://app.pally.com/] [0] [cloudflare] [104.26.8.234] [cloudflare] [73.896422ms] [Cloudflare,HSTS,HTTP/3]
+https://shared.pally.com [301] [https://app.pally.com/] [0] [cloudflare] [104.26.9.234] [cloudflare] [78.961459ms] [Cloudflare,HSTS,HTTP/3]
+https://www.pally.com [301] [https://pally.com/] [0] [cloudflare] [104.26.9.234] [cloudflare] [120.915735ms] [Cloudflare,HSTS,HTTP/3]
+https://www.pocodot.ai [301] [https://pocodot.ai/] [0] [Caddy] [34.142.188.239] [653.146636ms] [Caddy,HTTP/3]
