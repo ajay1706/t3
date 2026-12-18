@@ -1,0 +1,7 @@
+http://autodiscover.elesa.app [301] [https://autodiscover.elesa.app/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.56] [26.297938ms] [Microsoft HTTPAPI:2.0]
+http://diary.emopi.app [301] [https://diary.emopi.app/] [534] [301 Moved Permanently] [cloudflare] [104.21.30.71] [cloudflare] [23.371728ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://decodelove.com [301] [https://www.decodelove.com/] [0] [CloudFront] [3.163.24.53] [cloudfront] [95.899506ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://emopi.app [301] [https://www.emopi.app/] [167] [301 Moved Permanently] [cloudflare] [172.67.172.59] [cloudflare] [96.309074ms] [Cloudflare]
+https://www.couplesgpt.ai [301] [https://couplesgpt.ai/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [136.243.79.178] [680.10803ms] [Nginx:1.24.0,Ubuntu]
+https://www.elesa.app [301] [https://elesa.app/] [33] [Netlify] [13.52.188.95] [247.381515ms] [HSTS,Netlify]
+https://www.inthemiddle.ai [301] [https://inthemiddle.ai/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [206.189.59.177] [346.290738ms] [Nginx:1.24.0,Ubuntu]
