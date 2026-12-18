@@ -1,0 +1,1 @@
+https://act3.koyal.ai [302] [https://v3.koyal.ai/] [154] [302 Found] [nginx/1.28.3 (Ubuntu)] [100.63.77.164] [257.981277ms] [Nginx:1.28.3,Ubuntu]
