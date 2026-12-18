@@ -1,0 +1,1 @@
+https://www.friendato.ai [301] [https://friendato.ai/] [0] [cloudflare] [185.158.133.1] [1.064785262s] [Cloudflare,Cloudflare Bot Management,HSTS]
