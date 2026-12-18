@@ -1,0 +1,2 @@
+https://staging.story.com [403] [] [5196] [Just a moment...] [cloudflare] [172.67.71.65] [cloudflare] [87.57246ms] [Cloudflare]
+https://videos.story.com [403] [] [111] [AmazonS3] [99.84.203.41] [cloudfront] [334.674021ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
