@@ -1,0 +1,7 @@
+api.veeza.ai
+dev.veeza.ai
+id.veeza.ai
+links.hi.veeza.ai
+staging.veeza.ai
+veeza.ai
+www.veeza.ai

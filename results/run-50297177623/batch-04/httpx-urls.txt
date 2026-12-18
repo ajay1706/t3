@@ -1,0 +1,7 @@
+https://api.veeza.ai
+https://dev.veeza.ai
+https://id.veeza.ai
+https://links.hi.veeza.ai
+https://staging.veeza.ai
+https://veeza.ai
+https://www.veeza.ai
