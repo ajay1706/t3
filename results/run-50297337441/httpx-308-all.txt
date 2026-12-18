@@ -1,0 +1,2 @@
+https://kwikpic.in [301] [https://www.kwikpic.in/] [308] [301 Moved Permanently] [Apache/2.4.52 (Ubuntu)] [3.108.125.174] [721.68707ms] [Apache HTTP Server:2.4.52,Ubuntu]
+https://mememates.org [308] [https://www.mememates.org/] [15] [Vercel] [216.150.1.1] [347.730767ms] [HSTS,Vercel]
