@@ -1,0 +1,7 @@
+https://pongbotsports.com [301] [https://store.pongbotsports.com/] [24] [nginx] [35.215.122.174] [102.313585ms] [Nginx]
+http://mail.pongbotsports.com [301] [https://mail.pongbotsports.com/] [24] [nginx] [35.215.122.174] [17.112967ms] [Nginx]
+https://www.pongbotsports.com [301] [https://store.pongbotsports.com/] [24] [nginx] [35.215.122.174] [112.71037ms] [Nginx]
+https://www.community.pongbotsports.com [301] [https://store.pongbotsports.com/] [24] [nginx] [35.215.122.174] [126.451091ms] [Nginx]
+http://community.pongbotsports.com [301] [https://store.pongbotsports.com/] [24] [nginx] [35.215.122.174] [20.886573ms] [Nginx]
+https://powerup.money [301] [https://www.powerup.money/] [26] [] [52.66.68.130] [753.583182ms] [HSTS]
+https://prod-blogbackend.powerup.money [301] [https://www.powerup.money/blog] [0] [Apache] [13.202.177.125] [796.412022ms] [Apache HTTP Server]
