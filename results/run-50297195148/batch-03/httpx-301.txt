@@ -1,0 +1,1 @@
+https://www.yana.ai [301] [https://yana.ai/] [0] [cloudflare] [104.21.64.54] [cloudflare] [395.949079ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
