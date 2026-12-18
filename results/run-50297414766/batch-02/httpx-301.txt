@@ -1,0 +1,2 @@
+https://www.botfood.ai [301] [https://botfood.ai/] [0] [CloudFront] [52.85.132.53] [cloudfront] [138.716091ms] [Amazon CloudFront,Amazon Web Services]
+https://www.cybopal.com [301] [https://cybopal.com/] [0] [cloudflare] [23.227.38.74] [177.945851ms] [Cloudflare,HSTS,HTTP/3,Shopify]
