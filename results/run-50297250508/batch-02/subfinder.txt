@@ -1,0 +1,8 @@
+auth.neverend.app
+gamegen.playground.google
+mail.playground.google
+pay.neverend.app
+www.minicade.net
+www.neverend.app
+www.pay.neverend.app
+www.playground.google
