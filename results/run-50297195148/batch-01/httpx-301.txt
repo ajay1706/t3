@@ -1,0 +1,4 @@
+https://www.imperfect.co [301] [https://imperfect.co/] [167] [301 Moved Permanently] [cloudflare] [104.21.39.115] [cloudflare] [108.145683ms] [Cloudflare]
+https://www.loosn.ai [301] [https://loosn.ai/] [162] [301 Moved Permanently] [nginx] [154.53.40.50] [149.699647ms] [Nginx]
+https://go.imperfect.co [301] [https://imperfect.co/] [15] [Vercel] [66.33.60.66] [167.482691ms] [HSTS,Vercel]
+https://www.kabuni.com [301] [https://kabuni.com/] [0] [cloudflare] [185.158.133.1] [382.206961ms] [Cloudflare,Cloudflare Bot Management,HSTS]

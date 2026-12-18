@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:41:52 UTC 2026
+[+] Run ID: 50297195148
+[+] Batch name: batch-01
+[+] Batch targets:
+imperfect.co
+kabuni.com
+loosn.ai
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:43:40 UTC 2026
+[+] HTTPX input count: 53
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:44:01 UTC 2026
+[+] httpx line count: 29
+[+] Batch completed: Fri Dec 18 12:44:01 UTC 2026
