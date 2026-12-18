@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:49:07 UTC 2026
+[+] Run ID: 50297371247
+[+] Batch name: batch-04
+[+] Batch targets:
+manga-memo.com
+memorias.in
+prismapp.in
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:50:50 UTC 2026
+[+] HTTPX input count: 17
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:51:11 UTC 2026
+[+] httpx line count: 15
+[+] Batch completed: Fri Dec 18 12:51:11 UTC 2026
