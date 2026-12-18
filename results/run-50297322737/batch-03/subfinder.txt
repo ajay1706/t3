@@ -1,0 +1,8 @@
+api.heyfuture.site
+auth.hello-juno.com
+google.hello-juno.com
+mail.hello-juno.com
+signals.hello-juno.com
+track.hello-juno.com
+www.hello-juno.com
+www.heyfuture.site
