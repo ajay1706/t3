@@ -1,0 +1,3 @@
+https://desktop-download-stg.flowtica.ai [403] [] [113] [UploadServer] [8.233.139.19] [155.160183ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://download.flowtica.ai [403] [] [113] [UploadServer] [34.149.230.153] [234.486074ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://trust.flowtica.ai [403] [] [5187] [Just a moment...] [cloudflare] [104.18.5.130] [cloudflare] [107.431389ms] [Cloudflare,Cloudflare Bot Management,HSTS]

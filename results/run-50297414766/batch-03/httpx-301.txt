@@ -1,0 +1,5 @@
+https://flowtica.ai [301] [https://www.flowtica.ai/] [0] [cloudflare] [23.227.38.65] [90.782044ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://mystic27.getlucie.ai [301] [https://27wishes.getlucie.ai/] [0] [cloudflare] [104.21.36.80] [cloudflare] [64.35343ms] [Cloudflare,HTTP/3]
+https://go.getlucie.ai [301] [https://getlucie.ai/] [15] [Vercel] [66.33.60.66] [340.712011ms] [HSTS,Vercel]
+https://www.getlucie.ai [301] [https://getlucie.ai/] [167] [301 Moved Permanently] [cloudflare] [172.67.190.102] [cloudflare] [54.663669ms] [Cloudflare]
+https://links.crisp.getlucie.ai [301] [https://crisp.email/] [162] [301 Moved Permanently] [nginx] [172.65.225.161] [cloudflare] [640.396824ms] [HSTS,Nginx]
