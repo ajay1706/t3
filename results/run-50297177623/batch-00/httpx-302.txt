@@ -1,0 +1,2 @@
+https://dola.com [302] [https://www.dola.com/] [136] [302 Found] [TLB] [23.213.230.10] [476.972271ms] [HSTS]
+https://www.dola.com [302] [https://www.dola.com/chat/] [136] [302 Found] [TLB] [23.44.175.37] [495.809941ms] [HSTS]
