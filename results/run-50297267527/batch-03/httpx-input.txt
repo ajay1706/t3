@@ -1,0 +1,15 @@
+ai-server.petos.one
+api-direct.peekopals.com
+app.peekopals.com
+app.petos.one
+download.petos.one
+otherday.ai
+peekopals.com
+petos-web-custom-pet.petos.one
+petos.one
+server.peekopals.com
+staging.app.petos.one
+staging.petos.one
+www.otherday.ai
+www.peekopals.com
+www.petos.one
