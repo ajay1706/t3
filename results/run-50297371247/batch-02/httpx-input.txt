@@ -1,0 +1,13 @@
+agent.gentoon.ai
+auth.gentoon.ai
+bot.heyflare.app
+community.heyflare.app
+frenzz.ai
+gentoon.ai
+heyflare.app
+link.heyflare.app
+links.heyflare.app
+n8n.heyflare.app
+www.frenzz.ai
+www.gentoon.ai
+www.heyflare.app

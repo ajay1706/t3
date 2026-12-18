@@ -1,0 +1,4 @@
+https://frenzz.ai [307] [https://www.frenzz.ai/] [15] [Vercel] [216.150.1.1] [313.413597ms] [HSTS,Vercel]
+https://www.heyflare.app [307] [https://heyflare.app/] [15] [Vercel] [216.150.16.1] [338.754778ms] [HSTS,Vercel]
+https://www.gentoon.ai [307] [/en] [15] [Vercel] [76.76.21.22] [675.579879ms] [HSTS,Vercel]
+https://gentoon.ai [307] [https://www.gentoon.ai/] [15] [Vercel] [216.150.1.1] [1.161981327s] [HSTS,Vercel]
