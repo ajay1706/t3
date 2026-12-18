@@ -1,0 +1,2 @@
+https://delphi.co [308] [https://www.delphi.co/] [15] [Vercel] [64.239.109.129] [80.585715ms] [HSTS,Vercel]
+https://content.delphi.co [308] [https://www.delphi.co/] [15] [Vercel] [64.239.109.1] [99.663091ms] [HSTS,Vercel]
