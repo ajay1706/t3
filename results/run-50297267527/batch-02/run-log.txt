@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:45:19 UTC 2026
+[+] Run ID: 50297267527
+[+] Batch name: batch-02
+[+] Batch targets:
+moltagotchi.app
+momoselfcare.com
+nexworld.wiki
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:47:19 UTC 2026
+[+] HTTPX input count: 7
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:47:21 UTC 2026
+[+] httpx line count: 6
+[+] Batch completed: Fri Dec 18 12:47:21 UTC 2026
