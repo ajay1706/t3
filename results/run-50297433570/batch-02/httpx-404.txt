@@ -1,0 +1,2 @@
+https://cdn.daletlabs.com [404] [] [0] [] [150.171.109.151] [209.602229ms] [Azure,Azure Front Door]
+https://landing.getkyndred.com [404] [] [1227] [Project deleted] [cloudflare] [185.158.133.1] [316.504591ms] [Cloudflare,Cloudflare Bot Management,HSTS]

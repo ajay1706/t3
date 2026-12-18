@@ -1,0 +1,4 @@
+https://www.getcallie.care [301] [https://getcallie.care/] [0] [cloudflare] [185.158.133.1] [274.695504ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://www.daletlabs.com [301] [https://daletlabs.com/] [0] [] [9.234.75.165] [303.827567ms]
+https://himms.getcallie.care [301] [https://himss.getcallie.care/] [0] [cloudflare] [185.158.133.1] [308.279279ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://family.getcallie.care [301] [https://getcallie.care/] [0] [cloudflare] [185.158.133.1] [382.072646ms] [Cloudflare,Cloudflare Bot Management,HSTS]
