@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:49:22 UTC 2026
+[+] Run ID: 50297371247
+[+] Batch name: batch-00
+[+] Batch targets:
+aspectapp.xyz
+banza.in
+bond.now
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:51:22 UTC 2026
+[+] HTTPX input count: 31
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:51:24 UTC 2026
+[+] httpx line count: 29
+[+] Batch completed: Fri Dec 18 12:51:24 UTC 2026

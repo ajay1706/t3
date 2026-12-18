@@ -1,0 +1,2 @@
+https://pulse.banza.in [302] [https://pulse.banza.in/dashboard] [154] [302 Found] [nginx/1.24.0 (Ubuntu)] [54.169.101.202] [553.855652ms] [Nginx:1.24.0,Ubuntu]
+https://shelf.banza.in [302] [/login] [0] [] [52.76.190.70] [567.115037ms] [HTTP/3]
