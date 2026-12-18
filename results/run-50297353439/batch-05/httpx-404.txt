@@ -1,0 +1,7 @@
+https://api.teameigen.com [404] [] [63] [] [34.120.199.243] [119.718746ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://api.staging.teameigen.com [404] [] [63] [] [8.233.87.182] [139.819289ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://api.studio.teameigen.com [404] [] [37] [cloudflare] [172.64.149.246] [cloudflare] [178.218336ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://link.mail.teamily.ai [404] [] [0] [] [34.98.83.137] [320.529679ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://p.teamily.ai [404] [] [105] [cloudflare] [172.66.169.73] [cloudflare] [360.484578ms] [Cloudflare,HSTS]
+https://static-test.teamily.ai [404] [] [548] [404 Not Found] [BunnyCDN-TX1-1343] [212.102.40.120] [533.942908ms] [Bunny,HSTS]
+https://static.teamily.ai [404] [] [146] [404 Not Found] [BunnyCDN-HOU1-893] [37.19.216.130] [556.157581ms] [Bunny,HSTS]
