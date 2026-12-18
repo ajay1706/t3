@@ -1,0 +1,2 @@
+https://cdnavatar.sync-app.talktosync.com [403] [] [111] [AmazonS3] [13.249.30.34] [cloudfront] [99.36982ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://cdnavatar.sync-app-dev.talktosync.com [403] [] [111] [AmazonS3] [108.138.85.4] [cloudfront] [131.870461ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
