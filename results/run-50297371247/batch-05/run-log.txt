@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:56:03 UTC 2026
+[+] Run ID: 50297371247
+[+] Batch name: batch-05
+[+] Batch targets:
+starring-us.web.app
+stori.day
+togetherlens.app
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:58:29 UTC 2026
+[+] HTTPX input count: 11
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:58:34 UTC 2026
+[+] httpx line count: 11
+[+] Batch completed: Fri Dec 18 12:58:34 UTC 2026
