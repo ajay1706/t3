@@ -1,0 +1,1 @@
+https://www.planfit.ai [301] [https://planfit.ai/] [0] [] [13.35.78.67] [cloudfront] [264.712121ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]

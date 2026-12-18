@@ -1,0 +1,2 @@
+https://www.lovon.app [308] [https://lovon.app/] [15] [Vercel] [76.76.21.61] [169.800566ms] [HSTS,Vercel]
+https://planfit.ai [308] [/en] [3] [] [13.35.78.67] [cloudfront] [272.913312ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
