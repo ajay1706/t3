@@ -1,0 +1,2 @@
+https://yoitoki.jp [307] [/ja] [3] [cloudflare] [104.18.15.30] [cloudflare] [228.371963ms] [Cloudflare,HSTS]
+https://www.yoitoki.jp [307] [/ja] [3] [cloudflare] [104.18.15.30] [cloudflare] [630.378974ms] [Cloudflare,HSTS]
