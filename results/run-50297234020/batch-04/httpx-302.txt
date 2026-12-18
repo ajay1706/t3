@@ -1,0 +1,1 @@
+https://staging.tale-forge.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.tale-forge.com%2F&nonce=d29dc63d635180162402c0e68b68ab89b88da245de6d92c1596a3a749784d183] [263] [Vercel] [216.150.16.1] [209.206535ms] [HSTS,Vercel]

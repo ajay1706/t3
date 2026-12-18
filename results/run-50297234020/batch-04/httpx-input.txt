@@ -1,0 +1,14 @@
+api.usevyra.com
+app.usevyra.com
+elink732.mail.usevyra.com
+links.mail.usevyra.com
+newsletter.usevyra.com
+pay.usevyra.com
+staging.tale-forge.com
+tale-forge.com
+tiktok-media.usevyra.com
+usevyra.com
+v2-api.usevyra.com
+www.pay.usevyra.com
+www.tale-forge.com
+www.usevyra.com
