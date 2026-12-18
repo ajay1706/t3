@@ -1,0 +1,14 @@
+[+] Batch started: Fri Dec 18 12:45:18 UTC 2026
+[+] Run ID: 50297267527
+[+] Batch name: batch-00
+[+] Batch targets:
+ai.townstory.io
+darlin.ai
+heyclicky.com
+[+] Running subfinder...
+[+] Subfinder completed: Fri Dec 18 12:47:11 UTC 2026
+[+] HTTPX input count: 57
+[+] Running httpx...
+[+] httpx completed: Fri Dec 18 12:47:32 UTC 2026
+[+] httpx line count: 31
+[+] Batch completed: Fri Dec 18 12:47:32 UTC 2026

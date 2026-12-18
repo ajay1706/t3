@@ -1,0 +1,2 @@
+https://heyclicky.com [307] [https://www.heyclicky.com/] [15] [Vercel] [216.150.1.1] [63.318814ms] [HSTS,Vercel]
+https://ai.townstory.io [307] [/en] [4223] [Vercel] [76.76.21.164] [201.155662ms] [HSTS,Vercel]
