@@ -1,0 +1,8 @@
+http://autodiscover.sav.money [301] [https://autodiscover.sav.money/] [0] [Microsoft-HTTPAPI/2.0] [40.105.118.104] [8.050357ms] [Microsoft HTTPAPI:2.0]
+https://gold.sav.money [301] [http://sav.money/gold] [56] [ip-10-123-124-91.ec2.internal] [15.197.225.128] [168.510754ms]
+https://urunn.com [301] [https://www.urunn.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [213.742675ms] [Cloudflare,HSTS,HTTP/3]
+https://customersupport.sav.money [301] [https://customersupport.sav.money/portal/en/kb] [0] [ZGS] [136.143.190.74] [492.192477ms] [HSTS,Java]
+https://resources.sav.money [301] [https://sav.money/] [266] [301 Moved Permanently] [Apache] [34.54.116.47] [647.365464ms] [Apache HTTP Server,Google Cloud,Google Cloud CDN,HTTP/3]
+https://www.tombot.com [301] [https://tombot.com/] [0] [cloudflare] [23.227.38.74] [136.569393ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+http://api-bop-staging.sav.money [301] [https://api-bop-staging.sav.money:443/] [0] [] [34.107.242.145] [5.313639ms]
+http://extension.sav.money [301] [https://extension.sav.money:443/] [0] [] [34.120.180.162] [8.938687ms]
