@@ -1,0 +1,2 @@
+https://logs.dev.wildzebra.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [54.192.55.73] [cloudfront] [157.566903ms] [Amazon CloudFront,Amazon Web Services]
+https://logs.wildzebra.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [3.168.40.34] [cloudfront] [165.759069ms] [Amazon CloudFront,Amazon Web Services]
