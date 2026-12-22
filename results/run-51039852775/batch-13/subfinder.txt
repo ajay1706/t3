@@ -1,0 +1,9 @@
+blog.xaman.app
+cdn.xaman.app
+community.xaman.app
+help.xaman.app
+new.xaman.app
+order.xaman.app
+webflow-proxy-cdn.xaman.app
+webflow.xaman.app
+www.xaman.app

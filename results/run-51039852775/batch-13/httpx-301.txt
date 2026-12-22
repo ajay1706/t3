@@ -1,0 +1,2 @@
+https://www.xaman.app [301] [https://xaman.app/] [167] [301 Moved Permanently] [cloudflare] [104.26.4.118] [cloudflare] [75.934227ms] [Cloudflare]
+https://blog.xaman.app [301] [https://xaman.app/blog] [167] [301 Moved Permanently] [cloudflare] [104.26.4.118] [cloudflare] [81.161748ms] [Cloudflare]
