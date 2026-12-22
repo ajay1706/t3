@@ -1,0 +1,8 @@
+https://training.irisdating.com [200] [] [11436] [Iris] [AmazonS3] [3.169.252.86] [cloudfront] [160.297032ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,Google Analytics,Google Tag Manager]
+https://dl.irisdating.com [200] [] [39667] [] [151.101.1.195] [fastly] [173.423185ms] [Firebase,HTTP/3]
+https://www.irisdating.com [200] [] [432130] [Iris Dating | AI Dating App to Match and Date Online] [Squarespace] [198.185.159.145] [175.300749ms] [Google Analytics,HSTS,Squarespace,Squarespace Commerce,Stimulus,parallax.js]
+https://stage.inpairs.io [200] [] [434623] [inpairs] [cloudflare] [172.66.0.96] [cloudflare] [242.015873ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HTTP/3,Next.js,Node.js,React,Webpack]
+https://www.inpairs.io [200] [] [244580] [inpairs] [Vercel] [66.33.60.130] [288.001537ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://eq.irisdating.com [200] [] [59111] [EQ - Dating and Relationship Advice] [openresty] [151.101.163.7] [fastly] [294.527791ms] [Ghost:6.84,Google Ads,Google Ads Conversion Tracking,Google Analytics,Google Hosted Libraries,Nginx,Node.js,OpenResty,Typed.js,Varnish,jQuery CDN,jQuery:3.5.0,jsDelivr]
+https://www.intellidate.com.br [200] [] [16113] [IntelliDate — Encontramos o par perfeito para você] [AmazonS3] [52.222.205.26] [cloudfront] [470.507246ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://apps.irisdating.com [200] [] [214] [apps Title] [AmazonS3] [3.161.242.48] [cloudfront] [1.148134327s] [Amazon CloudFront,Amazon S3,Amazon Web Services]

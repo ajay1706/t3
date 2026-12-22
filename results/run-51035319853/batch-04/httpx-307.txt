@@ -1,0 +1,4 @@
+https://bi.irisdating.com [307] [https://www.irisdating.com] [0] [openresty] [44.230.115.150] [370.182616ms] [HSTS,Nginx,OpenResty]
+https://lab.inpairs.io [307] [/login] [15] [Vercel] [216.150.16.1] [379.306798ms] [HSTS,Vercel]
+https://monitoring.inpairs.io [307] [/login] [10328] [inpairs Monitoring] [Vercel] [216.150.16.193] [840.154178ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://app.intellidate.com.br [307] [/signup] [56960] [IntelliDate] [] [18.238.132.41] [cloudfront] [2.964079923s] [Amazon CloudFront,Amazon Web Services,Next.js,Node.js,React,Webpack]

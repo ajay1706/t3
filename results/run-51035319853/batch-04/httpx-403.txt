@@ -1,0 +1,3 @@
+https://staging.inpairs.io [403] [] [342] [nginx] [45.55.192.200] [317.859901ms] [Nginx]
+https://api.staging.inpairs.io [403] [] [342] [nginx] [45.55.192.200] [328.38262ms] [Nginx]
+https://api.intellidate.com.br [403] [] [42] [] [44.194.81.182] [401.593067ms]

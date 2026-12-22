@@ -1,0 +1,3 @@
+http://autodiscover.inpairs.io [301] [https://autodiscover.inpairs.io/] [0] [Microsoft-HTTPAPI/2.0] [52.96.22.184] [1.853601ms] [Microsoft HTTPAPI:2.0]
+https://irisdating.com [301] [https://www.irisdating.com/] [0] [Squarespace] [198.185.159.144] [222.897687ms] [HSTS,Squarespace,Squarespace Commerce]
+https://intellidate.com.br [301] [https://www.intellidate.com.br/] [0] [CloudFront] [52.222.205.26] [cloudfront] [497.349865ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
