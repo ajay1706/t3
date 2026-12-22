@@ -1,0 +1,7 @@
+https://beta.aries.com [403] [] [21] [cloudflare] [172.66.153.97] [cloudflare] [126.529122ms] [Cloudflare,HTTP/3]
+https://gitlab.codebase.aries.com [403] [] [118] [403 Forbidden] [awselb/2.0] [52.205.241.134] [233.952409ms] [Amazon ELB,Amazon Web Services]
+https://oidc.codebase.aries.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [18.155.192.104] [cloudfront] [57.287373ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://downloads.aries.com [403] [] [111] [cloudflare] [172.66.153.97] [cloudflare] [335.111698ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,HSTS,HTTP/3]
+https://staff.aries.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [18.239.199.50] [cloudfront] [36.514988ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://staging.aries.com [403] [] [21] [cloudflare] [104.20.29.189] [cloudflare] [90.078474ms] [Cloudflare,HTTP/3]
+https://jenkins.coolqq.com [403] [] [850] [nginx/1.24.0 (Ubuntu)] [124.174.109.31] [1.189044558s] [Java,Jenkins:2.580.1,Nginx:1.24.0,Ubuntu]

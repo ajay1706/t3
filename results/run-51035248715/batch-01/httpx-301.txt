@@ -1,0 +1,4 @@
+https://future.aries.com [301] [https://aries.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.153.97] [cloudflare] [46.4459ms] [Cloudflare,HTTP/3]
+https://aries.com [301] [https://www.aries.com/] [0] [cloudflare] [104.20.29.189] [cloudflare] [380.839976ms] [Cloudflare,HTTP/3]
+https://try.aries.com [301] [https://aries.com/] [15] [Vercel] [66.33.60.66] [120.823872ms] [HSTS,Vercel]
+https://soon.aries.com [301] [https://www.soon.aries.com/] [0] [Squarespace] [198.49.23.144] [313.864182ms] [HSTS,Squarespace,Squarespace Commerce]
