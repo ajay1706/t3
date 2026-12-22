@@ -1,0 +1,2 @@
+https://app.unyfy.co.in [302] [https://api.unyfy.co.in/open/] [505] [302 Found] [cloudflare] [104.21.90.185] [cloudflare] [667.83365ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://sup-cstr.unyfy.co.in [302] [https://sup-cstr.unyfy.co.in/staff/login?next=/] [505] [302 Found] [cloudflare] [104.21.90.185] [cloudflare] [682.068387ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

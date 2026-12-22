@@ -1,0 +1,5 @@
+https://autoconfig.unyfy.co.in [200] [] [126] [nginx] [34.120.251.119] [258.075178ms] [Google Cloud,Google Cloud CDN,HTTP/3,Nginx]
+https://autodiscover.unyfy.co.in [200] [] [126] [nginx] [34.120.251.119] [284.953302ms] [Google Cloud,Google Cloud CDN,HTTP/3,Nginx]
+https://sara.iagenes.com.br [200] [] [210924] [SARA | Assistente Pessoal de IA no WhatsApp - Finanças, Projetos e Documentos] [Vercel] [66.33.60.130] [384.813821ms] [Google Tag Manager,HSTS,Vercel]
+https://fhrms.unyfy.co.in [200] [] [6639] [Dashboard — Unyfy Finance] [cloudflare] [185.158.133.1] [695.684487ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://unyfy.co.in [200] [] [212667] [Unyfy AI: Automatic Expense Tracker & Money Manager for India] [cloudflare] [172.67.203.211] [cloudflare] [866.366149ms] [Cloudflare,Cloudflare Browser Insights,Google Analytics,Google Tag Manager,HTTP/3,Razorpay]

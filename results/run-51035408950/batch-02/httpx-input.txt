@@ -1,0 +1,17 @@
+api-dev.unyfy.co.in
+api.organizae.io
+api.unyfy.co.in
+app.unyfy.co.in
+autoconfig.unyfy.co.in
+autodiscover.unyfy.co.in
+crm.unyfy.co.in
+cs.crm.unyfy.co.in
+dev.unyfy.co.in
+fhrms.unyfy.co.in
+finance.unyfy.co.in
+organizae.io
+sara.iagenes.com.br
+sup-cstr.unyfy.co.in
+unyfy.co.in
+www.organizae.io
+www.unyfy.co.in

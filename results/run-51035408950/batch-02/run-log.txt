@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 22 10:42:03 UTC 2026
+[+] Run ID: 51035408950
+[+] Batch name: batch-02
+[+] Batch targets:
+organizae.io
+sara.iagenes.com.br
+unyfy.co.in
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 22 10:43:35 UTC 2026
+[+] HTTPX input count: 17
+[+] Running httpx...
+[+] httpx completed: Tue Dec 22 10:43:56 UTC 2026
+[+] httpx line count: 13
+[+] Batch completed: Tue Dec 22 10:43:56 UTC 2026
