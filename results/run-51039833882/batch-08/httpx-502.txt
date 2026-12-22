@@ -1,0 +1,4 @@
+https://blockscout-backend.testnet.payy.network [502] [] [332] [502 Server Error] [] [34.117.252.91] [61.022651ms] [HTTP/3]
+https://blockscout.testnet.payy.network [502] [] [332] [502 Server Error] [] [34.36.2.70] [60.687157ms] [HTTP/3]
+https://faucet.prenet.payy.network [502] [] [332] [502 Server Error] [] [35.201.107.120] [63.48891ms] [HTTP/3]
+https://validators.mainnet.payy.network [502] [] [332] [502 Server Error] [] [35.244.252.204] [54.592862ms] [HTTP/3]
