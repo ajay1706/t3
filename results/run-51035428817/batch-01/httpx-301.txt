@@ -1,0 +1,3 @@
+https://www.getsense.ai [301] [https://getsense.ai/] [35] [Netlify] [18.208.88.157] [250.901787ms] [HSTS,Netlify]
+http://autodiscover.familymind.ai [301] [https://autodiscover.familymind.ai/] [0] [Microsoft-HTTPAPI/2.0] [52.96.122.104] [42.632516ms] [Microsoft HTTPAPI:2.0]
+https://www.familymind.ai [301] [https://familymind.ai/] [169] [301 Moved Permanently] [nginx/1.30.5] [51.21.75.153] [652.318706ms] [Nginx:1.30.5]
