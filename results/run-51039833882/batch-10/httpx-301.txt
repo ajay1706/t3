@@ -1,0 +1,4 @@
+https://blog.safepal.com [301] [https://www.safepal.com/en/blog/] [167] [301 Moved Permanently] [cloudflare] [104.18.30.199] [cloudflare] [61.155828ms] [Cloudflare,HSTS]
+https://academy.solflare.com [301] [https://www.solflare.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.37.33] [cloudflare] [63.072997ms] [Cloudflare]
+https://buy.safepal.com [301] [https://www.safepal.com/en/store] [167] [301 Moved Permanently] [cloudflare] [104.18.30.199] [cloudflare] [84.679848ms] [Cloudflare,HSTS]
+https://sorted.io [301] [https://www.sorted.io/] [37] [Netlify] [75.2.60.5] [72.44063ms] [HSTS,Netlify]
