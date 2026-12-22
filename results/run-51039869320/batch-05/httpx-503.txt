@@ -1,0 +1,3 @@
+https://lndhub.getalby.com [503] [] [567] [Application Error] [Heroku] [99.83.217.1] [325.314665ms]
+https://sign.foundation.xyz [503] [] [190] [503 Service Temporarily Unavailable] [] [34.31.74.8] [98.332436ms] [HSTS]
+https://wallets.getalby.com [503] [] [567] [Application Error] [Heroku] [15.197.129.158] [382.07994ms]
