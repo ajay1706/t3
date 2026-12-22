@@ -1,0 +1,2 @@
+http://autodiscover.tonmeet.com [502] [] [552] [502 Bad Gateway] [nginx] [193.168.47.249] [3.170919925s] [Nginx]
+http://autoconfig.tonmeet.com [502] [] [150] [502 Bad Gateway] [nginx] [193.168.47.249] [2.900843085s] [Nginx]

@@ -1,0 +1,16 @@
+http://autoconfig.tonmeet.com
+http://autodiscover.tonmeet.com
+http://shop.unio.date
+https://app.unio.date
+https://diner.unio.date
+https://email.hello.unio.date
+https://email.preprod.unio.date
+https://mail.unio.date
+https://perso.unio.date
+https://tonmeet.com
+https://unio.date
+https://webmail.unio.date
+https://wemet.dating
+https://www.tonmeet.com
+https://www.unio.date
+https://www.wemet.dating
