@@ -1,0 +1,3 @@
+https://activity-api.braavos.app [403] [] [42] [] [52.85.129.102] [cloudfront] [199.938442ms] [Amazon CloudFront,Amazon Web Services]
+https://price.braavos.app [403] [] [42] [] [18.238.217.127] [cloudfront] [297.445047ms] [Amazon CloudFront,Amazon Web Services]
+https://api.braavos.app [403] [] [42] [] [3.163.175.74] [cloudfront] [1.182308429s] [Amazon CloudFront,Amazon Web Services]
