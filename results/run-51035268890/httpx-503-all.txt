@@ -1,0 +1,6 @@
+https://api.miyakiki.friendify.jp [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [100.28.19.104] [67.68463ms] [Amazon ELB,Amazon Web Services]
+https://message.miyakiki.friendify.jp [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [44.199.14.115] [116.774169ms] [Amazon ELB,Amazon Web Services]
+https://open-api-useast1a.tiktok.com [503] [] [280] [Error] [AkamaiGHost] [23.221.227.222] [2.836443109s]
+https://shortdrama.tiktok.com [503] [] [449] [Something went wrong.] [TLB] [23.204.136.110] [2.9521141s] [HSTS]
+https://tracking.infobip.account.tiktok.com [503] [] [107] [] [18.198.163.56] [4.350360474s]
+https://tracking.infobip.service.tiktok.com [503] [] [107] [] [18.198.163.56] [4.339303547s]

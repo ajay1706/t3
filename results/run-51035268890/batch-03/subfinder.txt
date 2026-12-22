@@ -1,0 +1,7 @@
+admin.photodump.ai
+app.photodump.ai
+docs.photodump.ai
+mcp.photodump.ai
+pics.picspot.io
+www.photodump.ai
+www.picha.fun

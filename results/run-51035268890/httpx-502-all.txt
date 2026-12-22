@@ -1,0 +1,4 @@
+https://adsinsightslab.tiktok.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [3.170.3.39] [cloudfront] [4.061910009s] [Amazon CloudFront,Amazon Web Services]
+https://gma.tiktok.com [502] [] [148] [502 Bad Gateway] [TLB] [23.199.55.33] [8.294444272s]
+https://livesend.tiktok.com [502] [] [148] [502 Bad Gateway] [TLB] [2.18.67.23] [2.746357747s] [HSTS]
+https://music.tiktok.com [502] [] [148] [502 Bad Gateway] [TLB] [23.205.106.7] [4.139655244s] [HSTS]

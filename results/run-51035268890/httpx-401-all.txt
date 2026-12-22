@@ -1,0 +1,4 @@
+https://api.airswap.ai [401] [] [12] [nginx/1.28.1] [161.35.14.86] [283.978295ms] [Basic,HSTS,Nginx:1.28.1]
+https://api.buff.friendify.jp [401] [] [20] [] [52.72.33.32] [180.536829ms]
+https://labs.ci.dev.platform.friendify.jp [401] [] [144] [401 Authorization Required] [awselb/2.0] [54.82.108.155] [55.202303ms] [Amazon ELB,Amazon Web Services]
+https://labs.ci.prod.platform.friendify.jp [401] [] [144] [401 Authorization Required] [awselb/2.0] [44.217.217.162] [60.723041ms] [Amazon ELB,Amazon Web Services]
