@@ -1,0 +1,2 @@
+https://grafana.gridplus.io [302] [/login] [29] [cloudflare] [172.67.193.149] [cloudflare] [332.635853ms] [Cloudflare,HTTP/3]
+https://affiliate.gridplus.io [302] [https://affiliate.gridplus.io/inactive] [0] [cloudflare] [104.21.41.207] [cloudflare] [470.166355ms] [Cloudflare,HSTS,HTTP/3]
