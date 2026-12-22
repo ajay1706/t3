@@ -1,0 +1,4 @@
+http://autodiscover.bespokeaistylist.com [301] [https://autodiscover.bespokeaistylist.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.91.56] [26.353402ms] [Microsoft HTTPAPI:2.0]
+https://bespokeaistylist.com [301] [https://www.bespokeaistylist.com/] [0] [cloudflare] [172.66.0.96] [cloudflare] [246.647423ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://instagram.bespokeaistylist.com [301] [https://www.instagram.com] [60] [ip-10-124-5-191.us-west-2.compute.internal] [15.197.225.128] [257.172099ms]
+https://gmb.bespokeaistylist.com [301] [https://share.google] [55] [ip-10-124-5-63.us-west-2.compute.internal] [3.33.251.168] [297.059061ms]
