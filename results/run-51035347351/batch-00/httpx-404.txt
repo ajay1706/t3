@@ -1,0 +1,6 @@
+https://internal-ai-influence.beautyplus.com [404] [] [343] [cloudflare] [104.18.24.81] [cloudflare] [132.213466ms] [Cloudflare]
+https://home.beautyplus.com [404] [] [36] [APISIX/2.13.3] [20.212.214.85] [577.138067ms] [Apache APISIX:2.13.3]
+https://newbeee-api.beautyplus.com [404] [] [343] [cloudflare] [104.18.24.81] [cloudflare] [130.242462ms] [Cloudflare]
+https://login.cb.beautyplus.com [404] [] [36] [APISIX/2.13.3] [20.212.214.85] [594.572055ms] [Apache APISIX:2.13.3]
+https://purchase.cb.beautyplus.com [404] [] [36] [APISIX/2.13.3] [20.212.214.85] [585.678002ms] [Apache APISIX:2.13.3]
+https://titan-h5.beautyplus.com [404] [] [367] [AliyunOSS] [156.225.111.19] [1.209007235s] [Alibaba Cloud Object Storage Service]

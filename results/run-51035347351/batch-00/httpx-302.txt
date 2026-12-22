@@ -1,0 +1,2 @@
+https://admin.beautyplus.com [302] [/auth/login] [1866] [美图后台管理系统] [Tengine] [129.146.23.201] [209.266429ms] [Bootstrap:3.3.5,Envoy,Tengine,jQuery:1.11.3]
+https://support.beautyplus.com [302] [https://feedback.pixocial.com/o/home?client_id=1300000019&language=en] [0] [] [129.146.23.201] [143.66008ms]

@@ -1,0 +1,5 @@
+https://betaapi.data.beautyplus.com [502] [] [332] [502 Server Error] [] [34.98.109.82] [215.115383ms] [HTTP/3]
+https://app.beautyplus.com [502] [] [332] [502 Server Error] [] [35.190.48.54] [260.047261ms] [HTTP/3]
+https://feature.beautyplus.com [502] [] [332] [502 Server Error] [] [34.149.153.47] [251.501062ms] [HTTP/3]
+https://image-editor.beautyplus.com [502] [] [154] [502 Bad Gateway] [APISIX/2.13.3] [20.212.214.85] [1.669996304s] [Apache APISIX:2.13.3]
+https://passport.beautyplus.com [502] [] [16] [cloudflare] [104.18.24.81] [cloudflare] [1.364842135s] [Cloudflare]

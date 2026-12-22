@@ -1,0 +1,8 @@
+https://design.beautyplus.com [301] [https://www.beautyplus.com] [166] [301 Moved Permanently] [APISIX/2.13.3] [129.146.182.252] [201.280444ms] [Apache APISIX:2.13.3]
+https://jp.beautyplus.com [301] [https://www.beautyplus.com:443/ja/] [0] [] [35.186.198.110] [77.732979ms] [HTTP/3]
+https://pre.xyz.beautyplus.com [301] [https://pre.xyz.airbrush.com] [166] [301 Moved Permanently] [APISIX/2.13.3] [129.146.70.139] [81.719495ms] [Apache APISIX:2.13.3]
+https://studio.beautyplus.com [301] [https://www.beautyplus.com] [166] [301 Moved Permanently] [cloudflare] [104.18.24.81] [cloudflare] [326.403057ms] [Cloudflare]
+http://web.beautyplus.com [301] [https://web.beautyplus.com/] [0] [] [34.149.87.45] [78.994634ms] [Google Cloud,Google Cloud CDN,React,Wix]
+https://www.afroavatar.com [301] [https://afroavatar.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.211.212] [cloudflare] [89.715894ms] [Cloudflare]
+https://www.jp.beautyplus.com [301] [https://www.beautyplus.com:443/ja/] [0] [] [35.186.198.110] [43.794425ms] [HTTP/3]
+https://xyz.beautyplus.com [301] [https://xyz.airbrush.com/] [166] [301 Moved Permanently] [APISIX/2.13.3] [129.146.182.252] [119.487334ms] [Apache APISIX:2.13.3]
