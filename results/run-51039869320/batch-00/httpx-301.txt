@@ -1,0 +1,2 @@
+https://www.bitcoin-safe.org [301] [https://bitcoin-safe.org/] [529] [301 Moved Permanently] [cloudflare] [172.67.134.192] [cloudflare] [165.016033ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HSTS,HTTP/3,Varnish]
+https://www.bitbox.swiss [301] [https://bitbox.swiss/] [530] [301 Moved Permanently] [cloudflare] [104.26.1.40] [cloudflare] [685.926177ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]

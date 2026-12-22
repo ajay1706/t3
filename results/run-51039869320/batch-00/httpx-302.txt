@@ -1,0 +1,6 @@
+https://pay.bitcoin-safe.org [302] [https://pay.bitcoin-safe.org/login?ReturnUrl=%2F] [0] [cloudflare] [104.21.6.111] [cloudflare] [595.313696ms] [Cloudflare,HSTS,HTTP/3]
+https://go.bitbox.swiss [302] [/login] [28] [cloudflare] [104.26.1.40] [cloudflare] [680.702578ms] [Cloudflare,HSTS,HTTP/3]
+https://btcpay.bitbox.swiss [302] [https://btcpay.bitbox.swiss/login?ReturnUrl=%2F] [0] [cloudflare] [104.26.0.40] [cloudflare] [699.203882ms] [Cloudflare,HSTS,HTTP/3]
+https://blog.bitbox.swiss [302] [/en/] [0] [cloudflare] [104.26.0.40] [cloudflare] [733.730756ms] [Cloudflare,HSTS,HTTP/3]
+https://contact.bitbox.swiss [302] [/en/contact/] [0] [cloudflare] [172.67.68.208] [cloudflare] [753.322129ms] [Cloudflare,HSTS,HTTP/3]
+https://shop.bitbox.swiss [302] [/en/] [0] [cloudflare] [104.26.0.40] [cloudflare] [717.817852ms] [Cloudflare,HSTS,HTTP/3]
