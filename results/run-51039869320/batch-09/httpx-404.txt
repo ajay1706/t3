@@ -1,0 +1,2 @@
+https://mta-sts.sparrowwallet.com [404] [] [146] [404 Not Found] [nginx] [198.13.159.126] [560.520142ms] [HSTS,Nginx]
+https://code.sparrowwallet.com [404] [] [548] [404 Not Found] [nginx] [198.13.159.126] [607.698803ms] [HSTS,Nginx]

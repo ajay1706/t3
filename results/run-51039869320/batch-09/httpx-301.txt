@@ -1,0 +1,4 @@
+https://donate.seedsigner.com [301] [https://seedsigner.com/donate-now] [795] [301 Moved Permanently] [LiteSpeed] [82.180.175.21] [272.126153ms] [HTTP/3,Hostinger,LiteSpeed]
+https://www.sparrowwallet.com [301] [https://sparrowwallet.com/] [162] [301 Moved Permanently] [nginx] [198.13.159.126] [570.323177ms] [HSTS,Nginx]
+https://www.seedsigner.com [301] [https://seedsigner.com/] [0] [hcdn] [88.222.222.60] [3.196036914s] [HSTS,HTTP/3,Hostinger,Hostinger CDN,PHP:8.5.14]
+https://www.satochip.io [301] [https://satochip.io/] [0] [] [46.105.204.27] [3.355578207s] [HSTS,PHP:8.4]
