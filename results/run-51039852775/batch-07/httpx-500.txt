@@ -1,0 +1,2 @@
+https://rpc.fogo.nightly.app [500] [] [173] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [818.851574ms] [Nginx:1.18.0,Ubuntu]
+https://status.price.api.nightly.app [500] [] [24] [cloudflare] [104.21.16.1] [cloudflare] [635.666629ms] [Cloudflare,HTTP/3]
