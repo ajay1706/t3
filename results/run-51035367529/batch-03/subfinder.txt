@@ -1,0 +1,14 @@
+api.socialdiff.net
+api.tensor.art
+c.tensor.art
+canvas.tensor.art
+comfy.tensor.art
+dev-api.tensor.art
+dev.tensor.art
+docs-tams.tensor.art
+img.socialdiff.net
+rest.socialdiff.net
+tams-docs.tensor.art
+tams.tensor.art
+www.socialdiff.net
+www.tensor.art
