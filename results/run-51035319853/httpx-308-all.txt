@@ -1,0 +1,8 @@
+http://status.ashqua.com [308] [https://status.ashqua.com/] [0] [Caddy] [147.45.154.244] [360.320191ms] [Caddy]
+http://welcome.bachelorapp.net [308] [https://welcome.bachelorapp.net/] [14] [Vercel] [216.150.1.129] [1.055920425s] [Vercel]
+https://inpairs.io [308] [https://www.inpairs.io/] [15] [Vercel] [76.76.21.21] [316.867801ms] [HSTS,Vercel]
+https://spring.dating [308] [https://www.spring.dating/] [15] [Vercel] [76.76.21.21] [173.974539ms] [HSTS,Vercel]
+https://www.bachelorapp.net [308] [https://bachelorapp.net/] [15] [Vercel] [216.150.1.1] [9.127608162s] [HSTS,Vercel]
+https://www.lumeapp.eu [308] [https://lumeapp.eu/] [15] [cloudflare] [172.67.140.155] [cloudflare] [272.607275ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://www.shaadimitraapp.com [308] [https://shaadimitraapp.com/] [15] [Vercel] [216.150.1.193] [126.441855ms] [HSTS,Vercel]
+https://www.wemet.dating [308] [https://wemet.dating/] [21] [Fly/4477299af (2026-12-18)] [66.241.125.37] [861.204619ms] [Fly.io,HSTS]

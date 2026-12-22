@@ -1,0 +1,4 @@
+https://matomo.bachelorapp.net [503] [] [11] [awselb/2.0] [13.197.112.238] [3.344959721s] [Amazon ELB,Amazon Web Services]
+https://tempchat.bachelorapp.net [503] [] [256] [503 Service Unavailable] [Google Frontend] [142.251.219.147] [google] [3.249871203s] [Google Cloud,Google Cloud Load Balancing]
+https://www.matomo.bachelorapp.net [503] [] [11] [awselb/2.0] [3.115.219.197] [2.350283339s] [Amazon ELB,Amazon Web Services]
+https://xmpp.shaadi.com [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [34.233.229.190] [211.613899ms] [Amazon ELB,Amazon Web Services]
