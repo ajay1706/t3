@@ -1,0 +1,2 @@
+https://api.meetaimi.com [404] [] [75] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [820.14246ms] [HSTS,Nginx:1.24.0,Ubuntu]
+https://test.meetaimi.com [404] [] [75] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [1.083620989s] [HSTS,Nginx:1.24.0,Ubuntu]
