@@ -1,0 +1,3 @@
+https://partners.tiktok.com [307] [https://partners.tiktok.com/pc/en?rid=pf2va1d2vb] [0] [TLB] [23.221.227.206] [4.371328726s] [HSTS]
+https://share.snapchat.com [307] [https://www.snapchat.com/download?sp=MEDIA_SHARE] [48] [API Gateway] [3.162.103.58] [cloudfront] [3.143084984s] [Amazon CloudFront,Amazon Web Services,Envoy,HSTS]
+https://tsr16-normal-useast1a.tiktok.com [307] [https://bytedance.feishu.cn/wiki/wikcnaGQUIvx73B7tps2fv51n4b] [0] [TLB] [2.18.67.8] [1.589515413s] [HSTS]
