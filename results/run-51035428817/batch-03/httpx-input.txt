@@ -1,0 +1,9 @@
+api-dev.nomads-official.com
+api.nomads-official.com
+api.textmilo.ai
+nomads-official.com
+textmilo.ai
+traveldeck.ai
+www.nomads-official.com
+www.textmilo.ai
+www.traveldeck.ai
