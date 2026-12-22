@@ -1,0 +1,6 @@
+https://coolwallet.io [301] [https://www.coolwallet.io/] [0] [cloudflare] [23.227.38.65] [235.884091ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://cypherock.com [301] [http://www.cypherock.com/] [536] [301 Moved Permanently] [cloudflare] [172.67.145.16] [cloudflare] [579.642571ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://shop.cypherock.com [301] [http://store.cypherock.com] [536] [301 Moved Permanently] [cloudflare] [104.21.73.137] [cloudflare] [601.924722ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://store.cypherock.com [301] [https://www.cypherock.com] [536] [301 Moved Permanently] [cloudflare] [104.21.73.137] [cloudflare] [501.663851ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://www.coldcard.com [301] [https://coldcard.com/] [529] [301 Moved Permanently] [cloudflare] [172.67.145.90] [cloudflare] [656.06202ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://update.cypherock.com [301] [https://update.cypherock.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.145.16] [cloudflare] [25.616826ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
