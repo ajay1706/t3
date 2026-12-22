@@ -1,0 +1,8 @@
+https://docs.perawallet.app [301] [https://docs.perawallet.app/introduction/] [162] [301 Moved Permanently] [cloudflare] [104.20.44.87] [cloudflare] [231.741505ms] [Cloudflare,HSTS,HTTP/3]
+https://onramp.perawallet.app [301] [https://perawallet.app] [170] [301 Moved Permanently] [nginx/1.31.10] [52.0.210.44] [147.807493ms] [Nginx:1.31.10]
+https://www.mainnet-v2-staging.kevin.perawallet.app [301] [https://mainnet-v2-staging.kevin.perawallet.app/] [162] [301 Moved Permanently] [nginx] [44.209.190.192] [170.334092ms] [Nginx]
+https://www.mainnet-v2.kevin.perawallet.app [301] [https://mainnet-v2.kevin.perawallet.app/] [162] [301 Moved Permanently] [nginx] [52.207.85.158] [3.144921046s] [Nginx]
+https://www.perawallet.app [301] [https://perawallet.app/] [167] [301 Moved Permanently] [cloudflare] [172.66.175.54] [cloudflare] [124.106623ms] [Cloudflare,HSTS,HTTP/3]
+https://www.oisy.com [301] [https://oisy.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.197.6] [cloudflare] [2.075048093s] [Cloudflare]
+https://www.testnet-v2-staging.kevin.perawallet.app [301] [https://testnet-v2-staging.kevin.perawallet.app/] [162] [301 Moved Permanently] [nginx] [3.224.152.208] [184.486817ms] [Nginx]
+https://www.testnet-v2.kevin.perawallet.app [301] [https://testnet-v2.kevin.perawallet.app/] [162] [301 Moved Permanently] [nginx] [52.72.29.144] [173.096886ms] [Nginx]

@@ -1,0 +1,5 @@
+https://b-node-mainnet.chain.perawallet.app [302] [https://nodely.io/swagger/index.html?url=/swagger/api/4160/algod.oas3.yml] [142] [302 Found] [cloudflare] [172.66.175.54] [cloudflare] [403.445049ms] [Cloudflare,HSTS,HTTP/3]
+https://indexer-mainnet.chain.perawallet.app [302] [https://nodely.io/swagger/index.html?url=/swagger/api/4160/indexer.oas3.yml] [142] [302 Found] [cloudflare] [104.20.44.87] [cloudflare] [151.505312ms] [Cloudflare,HSTS,HTTP/3]
+https://indexer-testnet.chain.perawallet.app [302] [https://nodely.io/swagger/index.html?url=/swagger/api/4160/indexer.oas3.yml] [142] [302 Found] [cloudflare] [172.66.175.54] [cloudflare] [200.939826ms] [Cloudflare,HSTS,HTTP/3]
+https://node-mainnet.chain.perawallet.app [302] [https://nodely.io/swagger/index.html?url=/swagger/api/4160/algod.oas3.yml] [142] [302 Found] [cloudflare] [104.20.44.87] [cloudflare] [182.664652ms] [Cloudflare,HSTS,HTTP/3]
+https://node-testnet.chain.perawallet.app [302] [https://nodely.io/swagger/index.html?url=/swagger/api/4160/algod.oas3.yml] [142] [302 Found] [cloudflare] [172.66.175.54] [cloudflare] [292.49914ms] [Cloudflare,HSTS,HTTP/3]
