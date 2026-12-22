@@ -1,0 +1,7 @@
+https://auth.newdays.ai [302] [https://newdays.ai/] [41] [cloudflare] [104.18.43.182] [cloudflare] [283.119885ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://dev.store.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev.store.neer.my%2F&nonce=ef6cdd8dfd500f65f4d7fc1f574cb5aa84c7dcb0512f426f8eb61e17a4b639fa] [263] [Vercel] [66.33.60.129] [328.413219ms] [HSTS,Vercel]
+https://release.store.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Frelease.store.neer.my%2F&nonce=0ff2b4733da907b89a7b7175d04272afc292c91958c2d3fba5fa50487ba692d7] [263] [Vercel] [66.33.60.35] [290.796882ms] [HSTS,Vercel]
+https://release.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Frelease.neer.my%2F&nonce=5c920f7a2cb1942d564cbf21c183a72fa14049adf8638a44ce57d7f45b5d1cbc] [263] [Vercel] [216.150.1.1] [411.363066ms] [HSTS,Vercel]
+https://release.store-admin.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Frelease.store-admin.neer.my%2F&nonce=4b89e444b52ee527a62de91b740b0e67db8dba37514b0f2f4ce4018d211fb396] [263] [Vercel] [76.76.21.241] [476.201907ms] [HSTS,Vercel]
+https://dev.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev.neer.my%2F&nonce=db1517fe59e8a293e0e5c9ae10d12b8cdddf9ae0161ce8199b9532b5351299c4] [263] [Vercel] [216.150.1.193] [492.078076ms] [HSTS,Vercel]
+https://dev.store-admin.neer.my [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev.store-admin.neer.my%2F&nonce=2407fc3f983496ace5257ac11f227530132f10015e6868d8e85e394d26665605] [263] [Vercel] [66.33.60.194] [520.52248ms] [HSTS,Vercel]

@@ -1,0 +1,2 @@
+https://newdays.ai [308] [https://www.newdays.ai/] [59] [Framer/e134670] [31.43.161.6] [209.316135ms] [Framer Sites,HSTS,HTTP/3,React]
+https://app.staging.newdays.ai [308] [https://app.newdays.ai/] [15] [Vercel] [76.76.21.98] [491.126201ms] [HSTS,Vercel]

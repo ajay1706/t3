@@ -1,0 +1,2 @@
+https://cdn.newdays.ai [403] [] [111] [AmazonS3] [3.167.152.15] [cloudfront] [354.125869ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://cdn-test.newdays.ai [403] [] [111] [AmazonS3] [18.172.134.84] [cloudfront] [371.329981ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
