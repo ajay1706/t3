@@ -1,0 +1,1 @@
+https://www.getellai.com [301] [https://getellai.com/] [0] [cloudflare] [185.158.133.1] [506.745361ms] [Cloudflare,Cloudflare Bot Management,HSTS]
