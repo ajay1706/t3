@@ -1,0 +1,7 @@
+https://ardi.flymedia.ai [307] [/auth/login?next=%2F] [15] [Vercel] [216.150.1.1] [73.350309ms] [HSTS,Vercel]
+https://control.flymedia.ai [307] [/sign-in] [13913] [Fly Control] [Vercel] [216.150.1.193] [233.083366ms] [Amazon S3,Amazon Web Services,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://dashboard.ferry.health [307] [/tasks] [6] [cloudflare] [104.18.0.6] [cloudflare] [291.260097ms] [Amazon S3,Amazon Web Services,Cloudflare,HSTS]
+https://signin.ferry.health [307] [https://auth.ferry.health/user_management/initiate_login?context=&client_id=client_01JVQTFE87EPDJDF0KPEY022RH] [66453] [Sign in] [cloudflare] [104.18.35.233] [cloudflare] [133.671357ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://maestro.flymedia.ai [307] [/api/auth/signin?callbackUrl=https%3A%2F%2Fmaestro.flymedia.ai%2F] [15] [Vercel] [216.150.1.193] [270.391077ms] [HSTS,Vercel]
+https://payday.flymedia.ai [307] [/sign-in] [15] [Vercel] [216.150.1.193] [903.51651ms] [HSTS,Vercel]
+https://housing.flymedia.ai [307] [/login] [15] [Vercel] [216.150.1.129] [1.318553168s] [HSTS,Vercel]
