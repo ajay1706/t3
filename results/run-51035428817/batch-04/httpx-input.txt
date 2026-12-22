@@ -1,0 +1,12 @@
+abc.tripoh.com
+admin-dev.tripoh.com
+admin.tripoh.com
+api-dev.tripoh.com
+api.tripoh.com
+mail.tripoh.com
+tripoh.com
+weatherstyle.app
+wrdb.site
+www.tripoh.com
+www.weatherstyle.app
+www.wrdb.site

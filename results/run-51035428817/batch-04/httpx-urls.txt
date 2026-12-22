@@ -1,0 +1,11 @@
+http://mail.tripoh.com
+https://admin-dev.tripoh.com
+https://admin.tripoh.com
+https://api-dev.tripoh.com
+https://api.tripoh.com
+https://tripoh.com
+https://weatherstyle.app
+https://wrdb.site
+https://www.tripoh.com
+https://www.weatherstyle.app
+https://www.wrdb.site
