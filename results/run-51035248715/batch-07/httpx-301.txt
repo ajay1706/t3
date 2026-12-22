@@ -1,0 +1,4 @@
+https://noonwake.ai [301] [https://noonwake.ai/us] [167] [301 Moved Permanently] [cloudflare] [172.66.42.215] [cloudflare] [49.274339ms] [Cloudflare]
+https://starot.noonwake.ai [301] [https://starot.ai/] [33] [cloudflare] [172.66.41.41] [cloudflare] [330.341033ms] [Cloudflare,HTTP/3]
+https://www.prepia.com [301] [https://prepia.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.67.241] [cloudflare] [61.040036ms] [Cloudflare]
+http://va-origin-commerce.noonwake.ai [301] [https://va-origin-commerce.noonwake.ai/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [47.85.198.42] [125.572634ms] [Nginx:1.24.0,Ubuntu]
