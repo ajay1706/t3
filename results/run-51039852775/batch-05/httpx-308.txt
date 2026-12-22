@@ -1,0 +1,1 @@
+https://mydoge.com [308] [https://www.mydoge.com/] [15] [cloudflare] [104.20.22.84] [cloudflare] [91.228364ms] [Cloudflare,HSTS,Vercel]

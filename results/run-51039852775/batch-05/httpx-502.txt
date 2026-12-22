@@ -1,0 +1,6 @@
+https://canton.meteorwallet.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [135.181.118.8] [614.977042ms] [Nginx:1.24.0,Ubuntu]
+https://app.canton.meteorwallet.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [135.181.118.8] [842.605784ms] [Nginx:1.24.0,Ubuntu]
+https://oauth.meteorwallet.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [37.27.122.2] [410.722269ms] [Nginx:1.24.0,Ubuntu]
+https://mainnet.canton.meteorwallet.app [502] [] [568] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [135.181.118.8] [599.679403ms] [Nginx:1.24.0,Ubuntu]
+https://testnet.canton.meteorwallet.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [37.27.140.231] [583.209592ms] [Nginx:1.24.0,Ubuntu]
+https://playground.sdk.canton.meteorwallet.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [135.181.118.8] [978.776744ms] [Nginx:1.24.0,Ubuntu]
