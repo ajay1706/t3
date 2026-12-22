@@ -1,0 +1,2 @@
+https://campaign-staging.getwinkapp.com [302] [/KFE5J61YMZ] [0] [cloudflare] [104.21.32.1] [cloudflare] [453.971154ms] [Cloudflare,HTTP/3]
+https://campaign.getwinkapp.com [302] [/KFE5J61YMZ] [0] [cloudflare] [104.21.32.1] [cloudflare] [480.419835ms] [Cloudflare,HTTP/3]
