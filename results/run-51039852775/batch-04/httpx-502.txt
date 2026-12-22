@@ -1,0 +1,3 @@
+https://lcd-zetachain.keplr.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [129.212.222.38] [8.504509765s] [Nginx:1.24.0,Ubuntu]
+https://rpc-zetachain.keplr.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [129.212.222.38] [446.91898ms] [Nginx:1.24.0,Ubuntu]
+https://tools-staging.lobstr.co [502] [] [16] [cloudflare] [104.20.40.233] [cloudflare] [148.889345ms] [Cloudflare]
