@@ -1,0 +1,2 @@
+https://dnswatcher.security.ledger.com [302] [https://github.com/pages/auth?nonce=f6fe58f4-0c92-42d8-939a-1a9b88866303&page_id=44095931&path=Lw] [138] [302 Found] [GitHub.com] [185.199.109.153] [213.902663ms] [Fastly,GitHub Pages,Varnish]
+https://download.live.ledger.com [302] [https://download.live.ledger.com/index.html] [0] [cloudflare] [104.18.34.152] [cloudflare] [58.286027ms] [Cloudflare,Cloudflare Bot Management]
