@@ -1,0 +1,1 @@
+https://go.begin.is [302] [https://begin.is/download] [40] [Netlify] [18.208.88.157] [214.350183ms] [HSTS,Netlify]
