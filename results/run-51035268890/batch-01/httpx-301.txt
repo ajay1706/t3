@@ -1,0 +1,3 @@
+http://autodiscover.getstarrd.app [301] [https://autodiscover.getstarrd.app/] [0] [Microsoft-HTTPAPI/2.0] [52.96.32.184] [11.688804ms] [Microsoft HTTPAPI:2.0]
+https://timeline.friendify.jp [301] [https://rememberai.friendify.jp:443/] [134] [301 Moved Permanently] [] [54.86.51.125] [48.288314ms] [HSTS]
+https://www.firstvibe.app [301] [https://firstvibe.app/] [57] [cloudflare] [104.21.16.1] [cloudflare] [463.821474ms] [Cloudflare]

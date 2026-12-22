@@ -1,0 +1,6 @@
+https://api.bonsai.friendify.jp [404] [] [75] [maintenanceai-demo] [52.22.72.5] [55.095254ms]
+https://api.scrap.friendify.jp [404] [] [0] [] [32.199.54.183] [85.364558ms]
+https://api.remember.friendify.jp [404] [] [75] [] [98.90.222.19] [232.972578ms]
+https://message.remember.friendify.jp [404] [] [19] [] [18.233.121.157] [49.734614ms]
+https://rememberai.friendify.jp [404] [] [9] [] [100.59.128.121] [100.765916ms] [HSTS]
+https://pay.getstarrd.app [404] [] [1009] [Pay Link Not Found] [] [100.49.0.246] [264.315421ms]
