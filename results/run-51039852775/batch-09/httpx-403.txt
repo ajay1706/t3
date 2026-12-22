@@ -1,0 +1,2 @@
+https://static.salmonwallet.io [403] [] [263] [AmazonS3] [99.86.101.97] [cloudfront] [307.670658ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://cdn.salmonwallet.io [403] [] [111] [AmazonS3] [3.163.158.79] [cloudfront] [383.759107ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
