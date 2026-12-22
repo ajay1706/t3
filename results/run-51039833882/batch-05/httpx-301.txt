@@ -1,0 +1,3 @@
+https://www.gemwallet.com [301] [https://gemwallet.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.1.14] [cloudflare] [124.914088ms] [Cloudflare,HSTS,HTTP/3]
+https://link.foxwallet.com [301] [https://foxwallet.com/download] [545] [301 Moved Permanently] [cloudflare] [104.21.37.106] [cloudflare] [653.737665ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.foxwallet.com [301] [https://foxwallet.com/] [0] [cloudflare] [104.21.37.106] [cloudflare] [686.993979ms] [Cloudflare,HSTS,HTTP/3,PHP:8.3.36,Polylang]
