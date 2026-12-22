@@ -1,0 +1,5 @@
+app.usgen.live
+cdn.usgen.live
+media.vidmeme.app
+usgen.live
+vidmeme.app
