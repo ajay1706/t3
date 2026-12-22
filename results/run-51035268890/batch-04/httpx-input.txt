@@ -1,0 +1,11 @@
+api.pixrapp.com
+app.remnis.com.br
+cp.pixrapp.com
+crm.pixrapp.com
+media.plstag.me
+pixrapp.com
+plstag.me
+remnis.com.br
+www.pixrapp.com
+www.plstag.me
+www.remnis.com.br

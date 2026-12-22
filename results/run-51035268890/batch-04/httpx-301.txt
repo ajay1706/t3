@@ -1,0 +1,3 @@
+https://www.remnis.com.br [301] [https://remnis.com.br/] [37] [] [199.36.158.100] [280.534369ms] [Firebase,HSTS,HTTP/3]
+https://www.pixrapp.com [301] [https://pixrapp.com/] [17] [cloudflare] [172.67.135.209] [cloudflare] [400.120796ms] [Cloudflare,HTTP/3]
+https://remnis.com.br [301] [/pt/] [19] [] [199.36.158.100] [407.392312ms] [Firebase,HSTS,HTTP/3]
