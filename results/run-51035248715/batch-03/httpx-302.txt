@@ -1,0 +1,4 @@
+https://getstride.com [302] [https://www.getstride.com/global/] [143] [302 Found] [cloudflare] [172.66.159.145] [cloudflare] [110.59763ms] [Cloudflare]
+https://account.getstride.com [302] [https://account.getstride.com/authentication/oauth/authorize?client_id=66e87ab4-b1e4-45c4-acfb-34df8aaf2ec3&locale=en-GB&nonce=f3b068a6-2a77-4332-85c0-4ec0e0891d60&redirect_uri=https%3A%2F%2Faccount.getstride.com%2Fcallback&response_type=code&scope=openid+email+customer-account-api%3Afull&state=hWNKZpZb7uWk6RpewltW0YZa] [0] [cloudflare] [23.227.38.74] [336.469112ms] [Cloudflare,HSTS,HTTP/3]
+https://my.getstride.com [302] [/login/] [0] [cloudflare] [172.66.159.145] [cloudflare] [490.785603ms] [Cloudflare,Microsoft ASP.NET]
+https://www.getstride.com [302] [https://www.getstride.com/global/] [143] [302 Found] [cloudflare] [172.66.159.145] [cloudflare] [53.196159ms] [Cloudflare]

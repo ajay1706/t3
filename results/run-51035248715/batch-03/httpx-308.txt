@@ -1,0 +1,3 @@
+http://mail.getlucida.com [308] [https://mail.getlucida.com/] [0] [] [31.43.160.6] [54.431019ms] [HSTS,HTTP/3]
+https://www.getlucida.com [308] [https://getlucida.com/] [58] [Framer/e134670] [31.43.160.6] [123.65366ms] [Framer Sites,HSTS,HTTP/3,React]
+https://www.huddle.so [308] [https://huddle.so/] [15] [Vercel] [64.29.17.65] [257.572007ms] [HSTS,Vercel]

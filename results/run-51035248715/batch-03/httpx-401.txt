@@ -1,0 +1,2 @@
+https://join-qa.getlucida.com [401] [] [574] [401 Authorization Required] [nginx] [54.75.229.207] [386.358955ms] [Basic,HSTS,Nginx]
+https://app-qa.getlucida.com [401] [] [172] [401 Authorization Required] [nginx] [52.211.216.231] [410.985178ms] [Amazon S3,Amazon Web Services,Basic,HSTS,Nginx]
