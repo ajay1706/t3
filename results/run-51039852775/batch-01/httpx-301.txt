@@ -1,0 +1,3 @@
+https://www.daedaluswallet.io [301] [https://daedaluswallet.io/] [167] [301 Moved Permanently] [cloudflare] [104.21.2.96] [cloudflare] [2.087678076s] [Cloudflare]
+https://www.defly.app [301] [https://defly.app/] [266] [301 Moved Permanently] [cloudflare] [104.26.11.94] [cloudflare] [9.648311582s] [Cloudflare,HSTS,HTTP/3]
+http://www.bifrostwallet.com [301] [https://www.bifrostwallet.com:443/] [0] [] [35.244.200.60] [2.307612532s]
