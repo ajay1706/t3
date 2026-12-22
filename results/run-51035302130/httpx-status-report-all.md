@@ -1,0 +1,156 @@
+# Final HTTPX Status Report
+
+Run ID: 51035302130
+Generated at: Tue Dec 22 10:45:42 UTC 2026
+
+Total HTTPX lines: 128
+Total live URLs: 128
+
+## 200
+http://community.datsme.io [200] [] [0] [Caddy] [3.109.8.202] [443.573646ms] [Caddy]
+http://www.community.datsme.io [200] [] [0] [Caddy] [3.109.8.202] [483.463748ms] [Caddy]
+https://admin.datsme.io [200] [] [7159] [One moment, please...] [Apache] [118.139.182.3] [776.735698ms] [Apache HTTP Server]
+https://agents.hypeapp.me [200] [] [8622] [Paperclip] [] [34.133.228.33] [246.567401ms] [Express,HSTS,HTTP/3,Node.js]
+https://ai.vermutapp.com [200] [] [17825] [Laravel] [nginx] [134.199.191.19] [531.38453ms] [Nginx]
+https://aiimii.ai [200] [] [333999] [Aiimii — Stop endless swiping. AI finds your people, privately.] [cloudflare] [104.21.32.30] [cloudflare] [390.562383ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://api.vermutapp.com [200] [] [19307] [Laravel] [cloudflare] [172.67.206.130] [cloudflare] [504.161572ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://api.zokara.ai [200] [] [18] [] [13.59.238.65] [1.219817172s] [HSTS]
+https://app-staging.reach-ai.world [200] [] [1547] [Reach AI (Dev)] [nginx/1.29.8] [136.110.0.73] [785.192901ms] [HTTP/3,Nginx:1.29.8]
+https://app.enjoymeeting.com [200] [] [67409] [인조이미팅 — 취미로 만나는 글로벌 친구] [cloudflare] [172.66.47.163] [cloudflare] [564.895943ms] [Cloudflare,HTTP/3]
+https://app.hmu.life [200] [] [24780] [Your social agent | HMU] [cloudflare] [172.67.160.245] [cloudflare] [356.003462ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3,Next.js,Node.js,React,Webpack]
+https://app.meetandmore.com [200] [] [7551] [Meet & More] [] [199.36.158.100] [241.207075ms] [Bootstrap,Firebase,HSTS,HTTP/3,Razorpay]
+https://app.reach-ai.world [200] [] [1547] [Reach AI (Dev)] [nginx/1.29.6] [34.142.243.73] [719.521542ms] [HTTP/3,Nginx:1.29.6]
+https://app.tablesix.fun [200] [] [16103] [サービス休止のお知らせ | tablesix] [Vercel] [216.150.16.129] [789.531547ms] [HSTS,Vercel]
+https://askout.me [200] [] [45733] [AskOut (askout.me) - Swipe Plans, Not Profiles | Find Friends & Social Activities] [nginx/1.24.0 (Ubuntu)] [64.227.163.223] [880.663269ms] [Google Analytics,Nginx:1.24.0,Ubuntu,parallax.js]
+https://backend.vermutapp.com [200] [] [17834] [Laravel] [nginx] [201.79.72.221] [370.479127ms] [Nginx]
+https://backendai.vermutapp.com [200] [] [17848] [Laravel] [nginx] [209.38.183.106] [531.942581ms] [Laravel,Nginx,PHP]
+https://chat-test.octopie.ai [200] [] [18] [nginx/1.22.1] [108.61.75.30] [827.045519ms] [Nginx:1.22.1]
+https://chat.octopie.ai [200] [] [18] [nginx/1.14.1] [43.130.52.33] [267.255149ms] [Nginx:1.14.1]
+https://comune.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [740.185409ms] [Nginx]
+https://datsme.io [200] [] [7227] [One moment, please...] [Apache] [118.139.182.3] [798.432852ms] [Apache HTTP Server]
+https://dev.tablesix.fun [200] [] [16103] [サービス休止のお知らせ | tablesix] [Vercel] [216.150.16.1] [611.624573ms] [HSTS,Vercel]
+https://go.vostrolifenetwork.com [200] [] [17335] [VOSTRO Life Network] [] [199.36.158.100] [301.042403ms] [Firebase,HSTS,HTTP/3]
+https://hmu.life [200] [] [42581] [HMU App – Chat, Meet People and Make New Friends] [cloudflare] [104.21.15.3] [cloudflare] [292.415188ms] [Azure,Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3,Next.js,Node.js,React,Webpack]
+https://hypeapp.me [200] [] [172674] [Hype: Make Friends in Dubai & Cairo | AI Hangout App] [cloudflare] [104.21.89.77] [cloudflare] [666.862223ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Next.js,Node.js,React,Webpack]
+https://magento.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [711.081234ms] [Nginx]
+https://mail.comune.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [1.13121311s] [Nginx]
+https://mail.datsme.io [200] [] [7128] [One moment, please...] [Apache] [118.139.182.3] [791.307483ms] [Apache HTTP Server]
+https://mcp.stillhuman.care [200] [] [1325] [StillHuman for AI assistants] [cloudflare] [172.67.129.20] [cloudflare] [185.291222ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://meetaimi.com [200] [] [55856] [AI觅官网｜不用左滑右滑，AI 帮你找对象、找搭子] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [1.528324691s] [Nginx:1.24.0,Ubuntu]
+https://member.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [847.529147ms] [Nginx]
+https://nearbytraveler.org [200] [] [48569] [Nearby Traveler — Meet Travelers & Locals in Real Time | Free Social Travel App] [cloudflare] [216.24.57.1] [441.785602ms] [Cloudflare,Google Analytics,HSTS,HTTP/3,OneSignal,Render]
+https://nowmap.cn [200] [] [26965] [Zup!｜AI 实时线下组局] [nginx] [47.95.5.77] [1.356113939s] [Nginx]
+https://octopie.ai [200] [] [4387] [OctoSay - AI that gets you, matches you.] [nginx/1.14.1] [43.130.52.33] [256.80634ms] [Nginx:1.14.1]
+https://omeet.io [200] [] [104100] [Omeet: Make Friends Abroad | Expats, Locals & Solo Travelers] [cloudflare] [104.21.15.211] [cloudflare] [246.544281ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://partners.hypeapp.me [200] [] [2834] [Hype Partners] [Google Frontend] [192.179.22.121] [google] [878.247098ms] [Google Cloud,Google Cloud Load Balancing]
+https://portal.enjoymeeting.com [200] [] [33990] [EnjoyMeeting Community Portal — Japan & Korea Cultural Exchange] [nginx] [162.43.118.34] [864.998818ms] [Nginx]
+https://preprodapi.vermutapp.com [200] [] [17850] [Laravel] [nginx] [209.38.183.106] [557.231098ms] [Laravel,Nginx,PHP]
+https://reach-ai.world [200] [] [11867] [Reach | Find Your Next Activity Partner] [nginx/1.31.9] [34.142.243.73] [970.860343ms] [HTTP/3,Nginx:1.31.9]
+https://rebridgex.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [839.419996ms] [Nginx]
+https://reharu.jp [200] [] [191628] [Re.haru（リハル） - もう一度、あの頃の青春を | 青春エンターテイメントアプリ] [Vercel] [216.150.1.1] [382.725993ms] [HSTS,Vercel]
+https://sahnvox.sunevfor.com [200] [] [8234] [Sahnvox — Live Debate Platform] [Vercel] [216.198.79.65] [537.846232ms] [HSTS,Vercel]
+https://setto.sg [200] [] [4566] [Setto — Meet Real People at Small Group Meetups in Singapore & Beyond] [cloudflare] [172.67.197.5] [cloudflare] [401.286134ms] [Cloudflare,Cloudflare Browser Insights,Google Analytics,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://smtp.mail.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [1.03096468s] [Nginx]
+https://sosyalliginmedyasi.com [200] [] [34406] [Voco — Sosyalliğin Medyası] [Vercel] [216.150.16.193] [351.119973ms] [HSTS,Vercel]
+https://staging.reach-ai.world [200] [] [11867] [Reach | Find Your Next Activity Partner] [nginx/1.31.9] [136.110.0.73] [738.43859ms] [HTTP/3,Nginx:1.31.9]
+https://static.www.octopie.ai [200] [] [4387] [OctoSay - AI that gets you, matches you.] [nginx/1.14.1] [43.169.15.148] [735.377547ms] [Nginx:1.14.1]
+https://stillhuman.care [200] [] [147685] [StillHuman: Free Friendship App for Adults & Private Journal] [cloudflare] [172.67.129.20] [cloudflare] [258.928578ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://sure-space.com [200] [] [67793] [SureSpace: Friendship & Networking App for Dubai] [cloudflare] [160.153.0.178] [95.832741ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://vostrolifenetwork.com [200] [] [17486] [VOSTRO | La tua vita sociale, organizzata con l'AI] [cloudflare] [198.202.211.1] [87.016133ms] [Cloudflare,Google Font API,Google Hosted Libraries,HSTS,HTTP/3,Webflow,jQuery:3.5.1]
+https://webapi.vermutapp.com [200] [] [17831] [Laravel] [nginx] [67.207.72.8] [536.225817ms] [Nginx]
+https://worlduu.com [200] [] [320624] [Worlduu — find local events worldwide, meet people, talk across languages] [Vercel] [76.76.21.21] [687.816766ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://www.aiimii.ai [200] [] [333999] [Aiimii — Stop endless swiping. AI finds your people, privately.] [cloudflare] [104.21.32.30] [cloudflare] [403.633711ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.askout.me [200] [] [45761] [AskOut (askout.me) - Swipe Plans, Not Profiles | Find Friends & Social Activities] [nginx/1.24.0 (Ubuntu)] [64.227.163.223] [826.573488ms] [Google Analytics,Nginx:1.24.0,Ubuntu,parallax.js]
+https://www.datsme.io [200] [] [7116] [One moment, please...] [Apache] [118.139.182.3] [907.284245ms] [Apache HTTP Server]
+https://www.intrst.in [200] [] [47166] [intrst | Find Your People] [Vercel] [64.29.17.65] [218.116507ms] [HSTS,Vercel]
+https://www.meetandmore.com [200] [] [65610] [Meet & More] [Vercel] [216.198.79.1] [283.215378ms] [HSTS,Vercel]
+https://www.member.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [1.005397326s] [Nginx]
+https://www.nemaclub.com [200] [] [1757969] [Best Mental Health App of India | Nema Club+] [cloudflare] [172.66.3.8] [cloudflare] [194.765873ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,Lodash,React,Wix]
+https://www.octopie.ai [200] [] [4387] [OctoSay - AI that gets you, matches you.] [nginx/1.14.1] [43.130.52.33] [307.269923ms] [Nginx:1.14.1]
+https://www.omeet.io [200] [] [104100] [Omeet: Make Friends Abroad | Expats, Locals & Solo Travelers] [cloudflare] [104.21.15.211] [cloudflare] [190.548305ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.reach-ai.world [200] [] [11867] [Reach | Find Your Next Activity Partner] [nginx/1.31.9] [34.142.243.73] [1.090815865s] [HTTP/3,Nginx:1.31.9]
+https://www.rebridgex.enjoymeeting.com [200] [] [678] [無効なURLです] [nginx] [162.43.118.34] [1.288675391s] [Nginx]
+https://www.sure-space.com [200] [] [67793] [SureSpace: Friendship & Networking App for Dubai] [cloudflare] [160.153.0.178] [91.192205ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.tablesix.fun [200] [] [55604] [tablesix(テーブルシックス)| 初対面の6人で夜ご飯を食べよう！] [Vercel] [216.150.1.193] [478.697368ms] [HSTS,Vercel]
+https://www.twine-app.com [200] [] [25678] [Twine App | Find friends for everything] [cloudflare] [34.202.203.47] [554.053378ms] [Cloudflare,Google Font API,Google Hosted Libraries,HSTS,HTTP/3,jQuery:3.5.1]
+https://yaracircle.app [200] [] [54305] [YaraCircle - Find Your Orbit | Connect, Chat & Make Real Friends] [cloudflare] [172.67.138.246] [cloudflare] [275.668163ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://zokara.ai [200] [] [157139] [ZOKARA Hangouts | Make Friends & Meet New People] [cloudflare] [160.153.0.58] [182.719706ms] [Bootstrap,Cloudflare,Cloudflare Bot Management,Elementor:4.4.4,Google Analytics,HTTP/3,MySQL,PHP,Redux Framework:4.5.20,Site Kit:1.194.0,WordPress:7.1.5,Yoast SEO Premium:29.1,Yoast SEO:29.1,jQuery,jQuery Migrate]
+
+## 301
+https://en.nemaclub.com [301] [https://www.nemaclub.com/] [0] [cloudflare] [162.159.143.12] [cloudflare] [174.679157ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,React,Wix]
+https://hi.nemaclub.com [301] [https://www.nemaclub.com/hi] [0] [cloudflare] [172.66.3.8] [cloudflare] [233.398425ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,React,Wix]
+https://nemaclub.com [301] [https://www.nemaclub.com/] [0] [Pepyaka] [185.230.63.186] [266.86236ms] [HSTS,React,Wix]
+https://ricomen.website [301] [https://www.ricomen.website/] [167] [301 Moved Permanently] [cloudflare] [162.159.128.70] [cloudflare] [47.03404ms] [Cloudflare,HTTP/3]
+https://sunevfor.com [301] [/tr] [15] [Vercel] [216.198.79.1] [303.538202ms] [HSTS,Vercel]
+https://twine-app.com [301] [https://www.twine-app.com/] [166] [301 Moved Permanently] [] [75.2.70.75] [493.452995ms] [HSTS]
+https://vermutapp.com [301] [https://www.vermutapp.com/] [529] [301 Moved Permanently] [cloudflare] [104.21.69.80] [cloudflare] [376.947964ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.hmu.life [301] [https://hmu.life/] [167] [301 Moved Permanently] [cloudflare] [172.67.160.245] [cloudflare] [384.93625ms] [Cloudflare]
+https://www.hypeapp.me [301] [https://hypeapp.me/] [167] [301 Moved Permanently] [cloudflare] [104.21.89.77] [cloudflare] [161.754817ms] [Cloudflare]
+https://www.meetaimi.com [301] [https://meetaimi.com/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [2.30860364s] [Nginx:1.24.0,Ubuntu]
+https://www.nearbytraveler.org [301] [https://nearbytraveler.org/] [62] [cloudflare] [216.24.57.16] [174.855126ms] [Cloudflare,HTTP/3]
+https://www.vostrolifenetwork.com [301] [https://vostrolifenetwork.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [139.846045ms] [Cloudflare,HSTS,HTTP/3]
+https://www.zokara.ai [301] [https://zokara.ai/] [0] [cloudflare] [160.153.0.58] [1.646427047s] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+
+## 302
+http://api-dev.omeet.io [302] [https://api-dev.omeet.io/] [0] [Google Frontend] [209.85.200.121] [google] [178.352136ms] [Google Cloud,Google Cloud Load Balancing,Google Cloud Trace]
+http://dev-api.omeet.io [302] [https://dev-api.omeet.io/] [0] [Google Frontend] [142.250.177.83] [google] [176.197622ms] [Google Cloud,Google Cloud Load Balancing,Google Cloud Trace]
+https://enjoymeeting.com [302] [https://enjoymeeting.com/en] [211] [302 Found] [nginx] [162.43.118.34] [723.520638ms] [Nginx]
+https://explore.hypeapp.me [302] [https://hypeapp.me/download] [0] [cloudflare] [104.21.89.77] [cloudflare] [109.039925ms] [Cloudflare,HTTP/3]
+https://meet.hmu.life [302] [https://meet.hmu.life/oauth/welcome] [0] [cloudflare] [172.67.160.245] [cloudflare] [134.79433ms] [Cloudflare,HTTP/3]
+https://r.reach-ai.world [302] [https://reach-ai.world/] [0] [] [34.142.243.73] [828.041162ms] [HSTS,HTTP/3,Model Context Protocol]
+https://www.enjoymeeting.com [302] [https://www.enjoymeeting.com/en] [215] [302 Found] [nginx] [162.43.118.34] [850.08042ms] [Nginx]
+
+## 307
+https://admin.reharu.jp [307] [/login] [15] [Vercel] [216.150.16.129] [844.56262ms] [HSTS,Vercel]
+https://intrst.in [307] [https://www.intrst.in/] [15] [Vercel] [216.198.79.1] [340.84229ms] [HSTS,Vercel]
+https://meetandmore.com [307] [https://www.meetandmore.com/] [15] [Vercel] [216.198.79.1] [160.151215ms] [HSTS,Vercel]
+https://partner.reharu.jp [307] [/partner-login] [15] [Vercel] [216.150.16.193] [680.189086ms] [HSTS,Vercel]
+https://partners.vermutapp.com [307] [/es] [3] [cloudflare] [172.67.206.130] [cloudflare] [386.604436ms] [Cloudflare,HTTP/3]
+https://preprod.vermutapp.com [307] [/es/barcelona?lang=es] [21] [cloudflare] [104.21.69.80] [cloudflare] [620.618502ms] [Cloudflare,HTTP/3]
+https://studio.hypeapp.me [307] [/auth] [5] [nginx/1.22.1] [136.71.222.159] [265.700621ms] [HTTP/3,Nginx:1.22.1]
+https://www.sosyalliginmedyasi.com [307] [https://sosyalliginmedyasi.com/] [15] [Vercel] [64.29.17.66] [270.580176ms] [HSTS,Vercel]
+https://www.vermutapp.com [307] [/es/new-york-ny-us?lang=es] [26] [cloudflare] [172.67.206.130] [cloudflare] [606.103446ms] [Cloudflare,HTTP/3]
+
+## 308
+https://tablesix.fun [308] [https://www.tablesix.fun/] [15] [Vercel] [216.150.16.193] [133.89214ms] [HSTS,Vercel]
+https://www.worlduu.com [308] [https://worlduu.com/] [15] [Vercel] [76.76.21.21] [396.213416ms] [HSTS,Vercel]
+
+## 401
+https://omni.hypeapp.me [401] [] [765] [Hype Studio] [] [136.71.222.159] [169.564337ms] [HTTP/3]
+
+## 403
+https://assets.vermutapp.com [403] [] [146] [403 Forbidden] [nginx] [129.212.195.177] [332.571288ms] [Nginx]
+https://db.vermutapp.com [403] [] [146] [403 Forbidden] [nginx] [201.79.72.221] [379.898814ms] [Nginx]
+https://download.octopie.ai [403] [] [153] [403 Forbidden] [nginx/1.22.1] [108.61.75.30] [255.611766ms] [Nginx:1.22.1]
+https://img-test.cdn.octopie.ai [403] [] [453] [tencent-cos] [43.169.15.148] [1.063495845s] [Amazon Web Services]
+https://img.cdn.octopie.ai [403] [] [453] [tencent-cos] [43.169.15.148] [626.584604ms] [Amazon Web Services]
+https://www.ricomen.website [403] [] [5136] [Just a moment...] [cloudflare] [162.159.129.70] [cloudflare] [84.909733ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+
+## 404
+https://api-staging.reach-ai.world [404] [] [72] [] [136.110.0.73] [752.15147ms] [HSTS,HTTP/3,Model Context Protocol]
+https://api.aiimii.ai [404] [] [75] [cloudflare] [172.67.182.92] [cloudflare] [340.955273ms] [Cloudflare,HSTS,HTTP/3]
+https://api.askout.me [404] [] [9] [nginx/1.24.0 (Ubuntu)] [64.227.163.223] [824.922168ms] [Nginx:1.24.0,Ubuntu]
+https://api.meetaimi.com [404] [] [75] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [820.14246ms] [HSTS,Nginx:1.24.0,Ubuntu]
+https://api.omeet.io [404] [] [63] [Google Frontend] [142.250.188.179] [google] [384.550265ms] [Express,Google Cloud,Google Cloud Load Balancing,Google Cloud Trace,HSTS,Node.js]
+https://api.reach-ai.world [404] [] [72] [] [34.142.243.73] [777.475415ms] [HSTS,HTTP/3,Model Context Protocol]
+https://backend.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.131267389s] [Amazon ELB,Amazon Web Services]
+https://blog.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.254233491s] [Amazon ELB,Amazon Web Services]
+https://editor.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.173491086s] [Amazon ELB,Amazon Web Services]
+https://frientimacy.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.150935701s] [Amazon ELB,Amazon Web Services]
+https://images.setto.sg [404] [] [27150] [Not Found] [cloudflare] [104.21.13.23] [cloudflare] [624.513222ms] [Cloudflare]
+https://mail.sosyalliginmedyasi.com [404] [] [107] [Vercel] [216.150.1.129] [273.263087ms] [HSTS,Vercel]
+https://search.vermutapp.com [404] [] [25] [nginx] [146.190.176.167] [335.647648ms] [Nginx]
+https://stats.askout.me [404] [] [9] [nginx/1.24.0 (Ubuntu)] [64.227.163.223] [834.526797ms] [Nginx:1.24.0,Ubuntu]
+https://test.meetaimi.com [404] [] [75] [nginx/1.24.0 (Ubuntu)] [114.132.60.133] [1.083620989s] [HSTS,Nginx:1.24.0,Ubuntu]
+https://www-test.octopie.ai [404] [] [139] [Error] [nginx/1.22.1] [108.61.75.30] [853.163423ms] [Express,Nginx:1.22.1,Node.js]
+https://www.backend.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.202641713s] [Amazon ELB,Amazon Web Services]
+https://www.blog.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.242974259s] [Amazon ELB,Amazon Web Services]
+https://www.editor.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.371350399s] [Amazon ELB,Amazon Web Services]
+https://www.frientimacy.datsme.io [404] [] [0] [awselb/2.0] [13.232.158.103] [1.199533111s] [Amazon ELB,Amazon Web Services]
+
+## 500
+
+## 502
+
+## 503
+
