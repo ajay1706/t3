@@ -1,0 +1,2 @@
+https://www.mywallet.io [301] [https://mywallet.io/] [35] [Netlify] [13.52.188.95] [158.892374ms] [HSTS,Netlify]
+https://beta.mywallet.io [301] [https://web-beta.mywallet.io/] [166] [301 Moved Permanently] [openresty] [3.124.197.120] [575.862825ms] [HSTS,Nginx,OpenResty]
