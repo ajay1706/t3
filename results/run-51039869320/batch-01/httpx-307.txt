@@ -1,0 +1,6 @@
+https://dashboard.mainnet.blink.sv [307] [/api/auth/signin?callbackUrl=%2F] [32] [] [34.70.145.127] [221.738128ms] [HSTS]
+https://dashboard.blink.sv [307] [/api/auth/signin?callbackUrl=%2F] [32] [] [34.70.145.127] [297.703422ms] [HSTS]
+https://dashboard.staging.blink.sv [307] [/api/auth/signin?callbackUrl=%2F] [32] [] [34.148.140.242] [495.235799ms] [HSTS]
+https://pay.blink.sv [307] [/setuppwa] [8050] [Blink Cash Register] [] [34.70.145.127] [242.777921ms] [C3.js,HSTS,Next.js,Node.js,React,Webpack]
+https://pay.mainnet.blink.sv [307] [/setuppwa] [8050] [Blink Cash Register] [] [34.70.145.127] [235.650461ms] [C3.js,HSTS,Next.js,Node.js,React,Webpack]
+https://pay.staging.blink.sv [307] [/setuppwa] [8050] [Blink Cash Register] [] [34.148.140.242] [662.025728ms] [C3.js,HSTS,Next.js,Node.js,React,Webpack]
