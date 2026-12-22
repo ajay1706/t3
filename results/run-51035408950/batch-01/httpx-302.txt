@@ -1,0 +1,2 @@
+https://mcp.getaster.co [302] [https://search.ai.cloudflare.com/?api-url=https%3A%2F%2Fmcp.getaster.co%2F] [0] [cloudflare] [172.67.178.20] [cloudflare] [508.404003ms] [Cloudflare,HSTS,HTTP/3]
+https://dev.horde.no [302] [/.auth/login/aad?post_login_redirect_uri=/] [0] [] [150.171.109.183] [596.554182ms] [Azure,Azure Front Door]

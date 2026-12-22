@@ -1,0 +1,6 @@
+https://horde.no [200] [] [170255] [Horde - Bli sjef i egen økonomi] [] [150.171.110.211] [200.867017ms] [Azure,Azure Front Door,Google Tag Manager,HSTS]
+https://app.horde.no [200] [] [2095] [Horde] [cloudflare] [162.159.140.159] [cloudflare] [417.952153ms] [Cloudflare,HSTS,HTTP/3]
+https://muneemji.app [200] [] [77740] [Expense Tracker & Budget App India | MuneemJi — Personal Finance Assistant] [cloudflare] [66.71.220.1] [437.237829ms] [Cloudflare,Envoy]
+https://wealth.muneemji.app [200] [] [78002] [WEALTH by MuneemJi — AI-Powered Stock & Mutual Fund Research for India] [cloudflare] [66.71.220.1] [517.655912ms] [Cloudflare,Envoy,Google Tag Manager,Next.js,Node.js,React,Webpack]
+https://status.getaster.co [200] [] [242342] [Aster - AI Assistant status] [] [167.235.220.62] [755.777553ms] [Google Ads,Google Ads Conversion Tracking,Google Analytics,HSTS,Stimulus]
+https://munshiji.muneemji.app [200] [] [60524] [MunshiJi by MuneemJi — Voice-Powered CRM] [cloudflare] [66.71.220.1] [2.62627028s] [Cloudflare,Envoy,Next.js,Node.js,React,Webpack]
