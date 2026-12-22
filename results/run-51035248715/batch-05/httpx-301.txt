@@ -1,0 +1,1 @@
+https://www.mallow.fr [301] [https://mallow.fr/] [0] [cloudflare] [23.227.38.74] [127.201939ms] [Cloudflare,HSTS,HTTP/3,Shopify]
