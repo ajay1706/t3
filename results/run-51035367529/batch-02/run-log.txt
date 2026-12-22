@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 22 10:40:42 UTC 2026
+[+] Run ID: 51035367529
+[+] Batch name: batch-02
+[+] Batch targets:
+jammable.com
+korusmusic.co
+piclumen.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 22 10:42:15 UTC 2026
+[+] HTTPX input count: 63
+[+] Running httpx...
+[+] httpx completed: Tue Dec 22 10:42:17 UTC 2026
+[+] httpx line count: 32
+[+] Batch completed: Tue Dec 22 10:42:17 UTC 2026
