@@ -1,0 +1,2 @@
+https://www.pogl.com [308] [https://pogl.com/] [15] [Vercel] [216.150.1.129] [84.102004ms] [HSTS,Vercel]
+https://zybernow.com [308] [https://www.zybernow.com/] [15] [Vercel] [216.198.79.1] [276.530509ms] [HSTS,Vercel]

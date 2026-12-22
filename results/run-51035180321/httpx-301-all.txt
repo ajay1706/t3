@@ -1,0 +1,6 @@
+https://athenamatchmaking.com [301] [https://www.athenamatchmaking.com] [68] [ip-10-124-4-7.us-west-2.compute.internal] [15.197.225.128] [263.822485ms]
+https://linecook.com [301] [https://www.linecook.com/] [0] [CloudFront] [52.85.132.100] [cloudfront] [57.112491ms] [Amazon CloudFront,Amazon Web Services]
+https://play.pogl.com [301] [https://pogl.com/] [15] [Vercel] [216.150.1.193] [106.145237ms] [HSTS,Vercel]
+https://www.doppel.im [301] [https://doppel.im/] [162] [301 Moved Permanently] [nginx] [47.245.11.64] [655.588084ms] [Nginx]
+https://www.grufie.com [301] [https://grufie.com/] [529] [301 Moved Permanently] [cloudflare] [104.21.88.23] [cloudflare] [769.811543ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://www.moree.world [301] [https://moree.world/] [35] [] [199.36.158.100] [178.47168ms] [Firebase,HTTP/3]

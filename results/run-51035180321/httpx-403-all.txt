@@ -1,0 +1,7 @@
+https://api-origin.dev.linecook.com [403] [] [9] [awselb/2.0] [13.58.95.109] [324.848368ms] [Amazon ELB,Amazon Web Services]
+https://api-origin.prod.linecook.com [403] [] [9] [awselb/2.0] [77.112.44.148] [271.869226ms] [Amazon ELB,Amazon Web Services]
+https://marketing-assets.linecook.com [403] [] [111] [AmazonS3] [65.8.20.45] [cloudfront] [235.502221ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://media.prod.linecook.com [403] [] [111] [AmazonS3] [18.238.96.50] [cloudfront] [242.574617ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://static-assets.prod.linecook.com [403] [] [111] [AmazonS3] [99.84.41.32] [cloudfront] [253.831217ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://static.mumble.kr [403] [] [111] [AmazonS3] [3.169.173.116] [cloudfront] [743.962833ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://static.pogl.com [403] [] [2334] [403 Forbidden] [BunnyCDN-WA1-1431] [79.127.221.146] [414.647753ms] [Bunny]
