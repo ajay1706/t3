@@ -1,0 +1,6 @@
+https://ellipal.com [301] [https://www.ellipal.com/] [0] [cloudflare] [23.227.38.32] [131.879641ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://docs.electrum.org [301] [https://electrum.readthedocs.io/] [0] [cloudflare] [104.21.91.204] [cloudflare] [510.758345ms] [Cloudflare,HSTS,HTTP/3]
+https://go.dcentwallet.com [301] [https://dcentwallet.com] [58] [nginx] [67.199.248.13] [177.790818ms] [HSTS,HTTP/3,Nginx]
+https://notary.electrum.org [301] [https://notary.electrum.org/n] [169] [301 Moved Permanently] [nginx/1.26.3] [195.201.207.61] [522.890823ms] [Nginx:1.26.3]
+https://userguide.dcentwallet.com [301] [https://support.dcentwallet.com/getting-started] [0] [CloudFront] [52.85.129.32] [cloudfront] [62.165806ms] [Amazon CloudFront,Amazon Web Services]
+http://cosigner.electrum.org [301] [https://cosigner.electrum.org/] [178] [301 Moved Permanently] [nginx] [88.198.54.148] [331.19575ms] [HSTS,Nginx]

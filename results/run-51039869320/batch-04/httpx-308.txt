@@ -1,0 +1,2 @@
+https://discover.ellipal.com [403] [] [308] [403 Forbidden] [openresty] [38.60.178.87] [1.99024813s] [Nginx,OpenResty]
+https://dicovertest.ellipal.com [403] [] [308] [403 Forbidden] [openresty] [38.60.178.82] [4.099316263s] [Nginx,OpenResty]
