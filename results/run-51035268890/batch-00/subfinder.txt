@@ -1,0 +1,12 @@
+api.airswap.ai
+auth-stage.bfisland.com
+auth.bfisland.com
+dev.airswap.ai
+jn.airswap.ai
+pay.airswap.ai
+quiz.airswap.ai
+www.airswap.ai
+www.bfisland.com
+www.bntrry.com
+www.pay.airswap.ai
+www.quiz.airswap.ai

@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 22 10:38:01 UTC 2026
+[+] Run ID: 51035268890
+[+] Batch name: batch-00
+[+] Batch targets:
+airswap.ai
+bfisland.com
+bntrry.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 22 10:39:36 UTC 2026
+[+] HTTPX input count: 15
+[+] Running httpx...
+[+] httpx completed: Tue Dec 22 10:39:39 UTC 2026
+[+] httpx line count: 11
+[+] Batch completed: Tue Dec 22 10:39:39 UTC 2026

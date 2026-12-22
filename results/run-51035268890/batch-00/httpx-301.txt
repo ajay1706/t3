@@ -1,0 +1,2 @@
+https://bfisland.com [301] [https://www.bfisland.com/] [0] [Varnish] [151.101.66.114] [fastly] [193.418734ms] [Varnish]
+https://www.bntrry.com [301] [https://bntrry.com/] [34] [Netlify] [98.84.224.111] [252.562294ms] [HSTS,Netlify]

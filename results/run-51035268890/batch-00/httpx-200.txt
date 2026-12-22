@@ -1,0 +1,5 @@
+https://www.bfisland.com [200] [] [173234] [BF Island - AI Image Generator Built for Group Chat] [nginx] [140.248.146.114] [fastly] [249.414697ms] [HSTS,Nginx,React,Varnish]
+https://quiz.airswap.ai [200] [] [145759] [Web Funnels for mobile apps] [cloudflare] [104.26.3.7] [cloudflare] [386.524493ms] [Cloudflare,Cloudflare Browser Insights]
+https://dev.airswap.ai [200] [] [577] [PhotoShield] [nginx/1.28.0] [157.230.59.112] [411.149077ms] [HSTS,Nginx:1.28.0]
+https://bntrry.com [200] [] [22752] [Bntrry] [Netlify] [75.2.60.5] [410.824559ms] [HSTS,Netlify]
+https://airswap.ai [200] [] [1268] [AirSwap.ai - Discover Photos from Friends] [nginx/1.28.1] [161.35.14.86] [456.186499ms] [HSTS,Nginx:1.28.1]

@@ -1,0 +1,3 @@
+https://auth.bfisland.com [302] [https://bfisland.com/] [43] [cloudflare] [172.64.144.74] [cloudflare] [175.28194ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://auth-stage.bfisland.com [302] [https://bfisland.com/] [43] [cloudflare] [172.64.144.74] [cloudflare] [242.207581ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://jn.airswap.ai [302] [/hub/] [0] [nginx/1.28.0] [157.230.59.112] [317.089769ms] [HSTS,Nginx:1.28.0]
