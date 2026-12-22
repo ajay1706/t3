@@ -1,0 +1,5 @@
+http://bytes.bluewallet.io [308] [https://bytes.bluewallet.io:8445/] [0] [Caddy] [65.109.99.229] [321.229628ms] [Caddy]
+http://electrumz.bluewallet.io [308] [https://electrumz.bluewallet.io:8443/] [0] [Caddy] [134.122.78.233] [271.328225ms] [Caddy]
+http://electrum1.bluewallet.io [308] [https://electrum1.bluewallet.io/] [0] [Caddy] [65.109.99.229] [322.491024ms] [Caddy]
+http://electrum2.bluewallet.io [308] [https://electrum2.bluewallet.io:444/] [0] [Caddy] [65.109.99.229] [323.306523ms] [Caddy]
+http://electrum3.bluewallet.io [308] [https://electrum3.bluewallet.io/] [0] [Caddy] [65.109.99.229] [316.729471ms] [Caddy]
