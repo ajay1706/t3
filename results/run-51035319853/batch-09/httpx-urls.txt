@@ -1,0 +1,7 @@
+http://api.stg.wings.dating
+http://modir.prd.wings.dating
+http://modir.stg.wings.dating
+https://api.wings.dating
+https://modir.wings.dating
+https://wings.dating
+https://www.wings.dating
