@@ -1,0 +1,3 @@
+https://chat.sendshort.ai [308] [https://chat.sendshort.ai/] [0] [cloudflare] [104.21.32.93] [cloudflare] [104.810472ms] [Cloudflare,HSTS,HTTP/3]
+https://app.sendshort.ai [308] [/home] [15] [Vercel] [216.150.16.193] [135.728663ms] [HSTS,Vercel]
+https://staging.sendshort.ai [308] [/home] [15] [Vercel] [216.150.1.193] [396.262954ms] [HSTS,Vercel]
