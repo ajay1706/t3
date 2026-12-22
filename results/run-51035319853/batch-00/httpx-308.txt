@@ -1,0 +1,3 @@
+http://status.ashqua.com [308] [https://status.ashqua.com/] [0] [Caddy] [147.45.154.244] [360.320191ms] [Caddy]
+http://welcome.bachelorapp.net [308] [https://welcome.bachelorapp.net/] [14] [Vercel] [216.150.1.129] [1.055920425s] [Vercel]
+https://www.bachelorapp.net [308] [https://bachelorapp.net/] [15] [Vercel] [216.150.1.1] [9.127608162s] [HSTS,Vercel]

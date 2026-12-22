@@ -1,0 +1,2 @@
+https://beta-admin.bachelorapp.net [401] [] [0] [CloudFront] [65.8.54.57] [cloudfront] [105.292621ms] [Amazon CloudFront,Amazon Web Services,Basic]
+https://connect.ashqua.com [401] [] [12] [cloudflare] [104.26.14.57] [cloudflare] [644.271409ms] [Cloudflare,Envoy]

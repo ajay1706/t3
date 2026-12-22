@@ -1,0 +1,4 @@
+http://ev.ashqua.com [301] [https://ev.ashqua.com/] [0] [cloudflare] [172.67.69.225] [cloudflare] [1.423099155s] [Cloudflare]
+https://new.bachelorapp.net [301] [https://welcome.bachelorapp.net/] [15] [Vercel] [216.150.16.193] [6.075948419s] [HSTS,Vercel]
+https://wi.bachelorapp.net [301] [https://www.wi.bachelorapp.net/] [0] [Pepyaka] [34.149.87.45] [9.119737711s] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3,React,Wix]
+http://yulearn.ai-exodus.com [301] [https://yulearn.ai-exodus.com/] [167] [301 Moved Permanently] [CloudFront] [65.8.180.32] [cloudfront] [44.846304ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]

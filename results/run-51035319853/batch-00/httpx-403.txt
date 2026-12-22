@@ -1,0 +1,2 @@
+https://beta-dev.bachelorapp.net [403] [] [9] [awselb/2.0] [54.168.39.165] [357.893786ms] [Amazon ELB,Amazon Web Services]
+https://webhook.csops.bachelorapp.net [403] [] [0] [awselb/2.0] [52.197.137.32] [1.361466397s] [Amazon ELB,Amazon Web Services]
