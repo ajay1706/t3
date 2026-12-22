@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 22 10:41:24 UTC 2026
+[+] Run ID: 51035408950
+[+] Batch name: batch-00
+[+] Batch targets:
+anoteiapp.com.br
+controlei.app
+expensebit.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 22 10:42:57 UTC 2026
+[+] HTTPX input count: 34
+[+] Running httpx...
+[+] httpx completed: Tue Dec 22 10:42:59 UTC 2026
+[+] httpx line count: 9
+[+] Batch completed: Tue Dec 22 10:42:59 UTC 2026

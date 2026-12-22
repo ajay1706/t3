@@ -1,0 +1,2 @@
+https://www.controlei.app [307] [https://controlei.app/] [15] [Vercel] [216.198.79.1] [247.617011ms] [HSTS,Vercel]
+https://controlei.app [307] [/go] [17591] [Controlei: controle financeiro pelo WhatsApp com IA] [Vercel] [216.198.79.1] [963.361596ms] [HSTS,Vercel]
