@@ -1,0 +1,3 @@
+https://www.gerowallet.io [301] [https://gerowallet.io/] [22] [cloudflare] [104.21.86.81] [cloudflare] [699.213499ms] [Cloudflare,HSTS,HTTP/3]
+http://mobile.gerowallet.io [301] [https://mobile.gerowallet.io/] [534] [301 Moved Permanently] [cloudflare] [104.21.86.81] [cloudflare] [33.333369ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://grafana.gerowallet.io [301] [https://grafana.gerowallet.io/] [534] [301 Moved Permanently] [cloudflare] [172.67.216.235] [cloudflare] [34.783712ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
