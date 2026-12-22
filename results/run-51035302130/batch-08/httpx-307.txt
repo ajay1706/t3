@@ -1,0 +1,3 @@
+https://partners.vermutapp.com [307] [/es] [3] [cloudflare] [172.67.206.130] [cloudflare] [386.604436ms] [Cloudflare,HTTP/3]
+https://preprod.vermutapp.com [307] [/es/barcelona?lang=es] [21] [cloudflare] [104.21.69.80] [cloudflare] [620.618502ms] [Cloudflare,HTTP/3]
+https://www.vermutapp.com [307] [/es/new-york-ny-us?lang=es] [26] [cloudflare] [172.67.206.130] [cloudflare] [606.103446ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,16 @@
+https://ai.vermutapp.com
+https://api.vermutapp.com
+https://assets.vermutapp.com
+https://backend.vermutapp.com
+https://backendai.vermutapp.com
+https://db.vermutapp.com
+https://go.vostrolifenetwork.com
+https://partners.vermutapp.com
+https://preprod.vermutapp.com
+https://preprodapi.vermutapp.com
+https://search.vermutapp.com
+https://vermutapp.com
+https://vostrolifenetwork.com
+https://webapi.vermutapp.com
+https://www.vermutapp.com
+https://www.vostrolifenetwork.com

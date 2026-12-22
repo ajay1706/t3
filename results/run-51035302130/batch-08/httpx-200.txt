@@ -1,0 +1,8 @@
+https://vostrolifenetwork.com [200] [] [17486] [VOSTRO | La tua vita sociale, organizzata con l'AI] [cloudflare] [198.202.211.1] [87.016133ms] [Cloudflare,Google Font API,Google Hosted Libraries,HSTS,HTTP/3,Webflow,jQuery:3.5.1]
+https://go.vostrolifenetwork.com [200] [] [17335] [VOSTRO Life Network] [] [199.36.158.100] [301.042403ms] [Firebase,HSTS,HTTP/3]
+https://backend.vermutapp.com [200] [] [17834] [Laravel] [nginx] [201.79.72.221] [370.479127ms] [Nginx]
+https://api.vermutapp.com [200] [] [19307] [Laravel] [cloudflare] [172.67.206.130] [cloudflare] [504.161572ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://ai.vermutapp.com [200] [] [17825] [Laravel] [nginx] [134.199.191.19] [531.38453ms] [Nginx]
+https://backendai.vermutapp.com [200] [] [17848] [Laravel] [nginx] [209.38.183.106] [531.942581ms] [Laravel,Nginx,PHP]
+https://webapi.vermutapp.com [200] [] [17831] [Laravel] [nginx] [67.207.72.8] [536.225817ms] [Nginx]
+https://preprodapi.vermutapp.com [200] [] [17850] [Laravel] [nginx] [209.38.183.106] [557.231098ms] [Laravel,Nginx,PHP]

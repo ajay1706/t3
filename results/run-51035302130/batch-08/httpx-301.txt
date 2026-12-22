@@ -1,0 +1,2 @@
+https://vermutapp.com [301] [https://www.vermutapp.com/] [529] [301 Moved Permanently] [cloudflare] [104.21.69.80] [cloudflare] [376.947964ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.vostrolifenetwork.com [301] [https://vostrolifenetwork.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [139.846045ms] [Cloudflare,HSTS,HTTP/3]
