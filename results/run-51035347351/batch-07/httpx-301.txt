@@ -1,0 +1,1 @@
+https://www.yesand.ai [301] [https://yesand.ai/] [15] [Vercel] [216.150.1.193] [152.956707ms] [HSTS,Vercel]
