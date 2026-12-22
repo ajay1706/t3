@@ -1,0 +1,3 @@
+https://checkout-admin.exodus.com [307] [/login] [15] [cloudflare] [172.64.151.44] [cloudflare] [241.48103ms] [Cloudflare,HSTS,Vercel]
+https://checkout.exodus.com [307] [/pay/not-found] [34769] [Exodus Checkout] [cloudflare] [172.64.151.44] [cloudflare] [336.920036ms] [Cloudflare,HSTS,Vercel]
+https://checkout-dashboard.exodus.com [307] [/sign-in] [15] [cloudflare] [172.64.151.44] [cloudflare] [448.842152ms] [Cloudflare,HSTS,Vercel]
