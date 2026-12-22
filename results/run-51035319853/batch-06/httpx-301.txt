@@ -1,0 +1,4 @@
+https://www.rumors.app [301] [https://rumors.app/] [167] [301 Moved Permanently] [cloudflare] [104.26.10.181] [cloudflare] [130.047197ms] [Cloudflare,HSTS]
+https://autoconfig.rumors.app [301] [https://privateemail.com/] [0] [cloudflare] [172.67.70.45] [cloudflare] [311.850023ms] [Cloudflare,HSTS]
+https://mail.rumors.app [301] [https://privateemail.com/] [0] [cloudflare] [172.67.70.45] [cloudflare] [327.475342ms] [Cloudflare,HSTS]
+https://autodiscover.rumors.app [301] [https://privateemail.com/] [0] [cloudflare] [104.26.10.181] [cloudflare] [348.065269ms] [Cloudflare,HSTS]
