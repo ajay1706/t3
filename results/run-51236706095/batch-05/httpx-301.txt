@@ -1,0 +1,3 @@
+https://news.predict.fun [301] [https://predict.fun/news] [167] [301 Moved Permanently] [cloudflare] [104.26.14.7] [cloudflare] [85.786908ms] [Cloudflare]
+https://pred.app [301] [https://www.pred.app:443/] [0] [] [34.49.61.46] [48.89158ms] [HTTP/3]
+https://predictex.com [301] [https://www.predictex.com/] [0] [AmazonS3] [18.238.109.95] [cloudfront] [2.071296668s] [Amazon CloudFront,Amazon S3,Amazon Web Services]
