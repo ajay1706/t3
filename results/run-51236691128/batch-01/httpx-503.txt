@@ -1,0 +1,2 @@
+https://tracking.send010.mail.bitget.com [503] [] [107] [] [18.198.163.56] [432.379855ms]
+https://tracking.mail.test.bitget.com [503] [] [107] [] [18.198.163.56] [530.288728ms]
