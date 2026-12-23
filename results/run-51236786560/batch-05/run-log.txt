@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:43:25 UTC 2026
+[+] Run ID: 51236786560
+[+] Batch name: batch-05
+[+] Batch targets:
+paragraph.com
+peakd.com
+rarible.com
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:45:06 UTC 2026
+[+] HTTPX input count: 1066
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:46:07 UTC 2026
+[+] httpx line count: 624
+[+] Batch completed: Wed Dec 23 03:46:07 UTC 2026
