@@ -1,0 +1,2 @@
+https://applink.dtcpay.com [301] [https://dtcpayment.com:443/] [134] [301 Moved Permanently] [] [184.30.150.79] [1.117755028s] [HTTP/3]
+http://pocket.family.co [301] [https://pocket.family.co/] [528] [301 Moved Permanently] [cloudflare] [104.18.23.205] [cloudflare] [33.80968ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]

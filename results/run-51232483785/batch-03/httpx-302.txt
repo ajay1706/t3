@@ -1,0 +1,1 @@
+https://auth.dtcpay.com [302] [https://dtcpay.com/] [41] [cloudflare] [172.64.144.74] [cloudflare] [309.120321ms] [Auth0,Cloudflare,HSTS,HTTP/3]
