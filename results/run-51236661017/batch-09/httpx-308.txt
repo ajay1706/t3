@@ -1,0 +1,3 @@
+https://docs.pacifica.fi [308] [/pacifica/readme] [0] [cloudflare] [104.21.39.243] [cloudflare] [207.464572ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://phoenix.trade [308] [https://www.phoenix.trade/] [15] [Vercel] [64.239.109.1] [75.856493ms] [HSTS,Vercel]
+https://docs.paradex.trade [308] [/home] [0] [cloudflare] [104.26.1.110] [cloudflare] [308.612795ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]

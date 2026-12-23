@@ -1,0 +1,4 @@
+https://app.phoenix.trade [307] [https://www.phoenix.trade/] [15] [Vercel] [66.33.60.193] [53.092206ms] [HSTS,Vercel]
+https://alpha-test.pacifica.fi [307] [https://test-app.pacifica.fi/] [15] [Vercel] [66.33.60.66] [191.630203ms] [HSTS,Vercel]
+https://pacifica.fi [307] [https://www.pacifica.fi/] [15] [cloudflare] [104.21.39.243] [cloudflare] [115.38554ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://frontend-console.pacifica.fi [307] [/signin] [5584] [Announcement Admin] [Vercel] [216.150.1.193] [631.182101ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
