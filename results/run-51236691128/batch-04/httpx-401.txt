@@ -1,0 +1,2 @@
+https://app.bydfi.com [401] [] [56] [cloudflare] [104.18.36.18] [cloudflare] [267.324094ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://promote.bydfi.com [401] [] [56] [cloudflare] [172.64.151.238] [cloudflare] [239.487313ms] [Cloudflare,Cloudflare Bot Management,HSTS]

@@ -1,0 +1,2 @@
+https://futures.bydfi.com [308] [/futures/BTC_USDT] [17] [cloudflare] [172.64.151.238] [cloudflare] [178.479151ms] [Cloudflare,Cloudflare Bot Management,Express,HSTS,Node.js]
+https://futures.testnet.bydfi.com [308] [/futures/BTC_USDT] [17] [cloudflare] [172.64.151.238] [cloudflare] [243.871031ms] [Cloudflare,Cloudflare Bot Management,Express,Node.js]

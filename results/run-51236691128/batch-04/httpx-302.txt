@@ -1,0 +1,4 @@
+https://m.bybit.com [302] [https://www.bybit.com/] [0] [AkamaiGHost] [23.214.22.101] [1.145866851s] [Akamai,Akamai Bot Manager,HTTP/3]
+https://partner.bydfi.com [302] [https://bydfi.com/] [142] [302 Found] [openresty] [3.113.90.169] [370.641999ms] [HSTS,Nginx,OpenResty]
+https://s.bydfi.com [302] [https://www.bydfi.com] [0] [cloudflare] [172.64.151.238] [cloudflare] [233.803271ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://notice.coinup.io [302] [https://notice.coinup.io/hc] [0] [cloudflare] [216.198.54.6] [1.235303805s] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
