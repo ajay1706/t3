@@ -1,0 +1,5 @@
+https://help.sx.bet [302] [https://help.sx.bet/en/] [0] [cloudflare] [172.66.171.139] [cloudflare] [392.435359ms] [Cloudflare,HTTP/3]
+https://portal.sx.bet [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fportal.sx.bet%2F&nonce=be7434986021a4b7e868d2043cdab750466e626c0b03001725b0e22fbac38f10] [263] [cloudflare] [172.66.171.139] [cloudflare] [245.261275ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://portal.toronto.sx.bet [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fportal.toronto.sx.bet%2F&nonce=4eab0fc48b4fdfc8a5b49006a6edc7acaa689d6013bea3aff3feaf38b482cb81] [263] [cloudflare] [104.20.39.210] [cloudflare] [305.146588ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://updates.sx.bet [302] [https://announcekit.app/sx-bet/sx.bet-product-updates/] [70] [] [54.156.83.149] [324.765476ms] [HSTS]
+https://www.portal.sx.bet [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fwww.portal.sx.bet%2F&nonce=6c2115114e808517eff93770818831338220791bebe495c8106196bc9bc3cfb2] [263] [cloudflare] [172.66.171.139] [cloudflare] [274.036732ms] [Cloudflare,HSTS,HTTP/3,Vercel]
