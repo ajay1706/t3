@@ -1,0 +1,6 @@
+https://fin.com [301] [https://www.fin.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.16.91] [cloudflare] [78.547839ms] [Cloudflare]
+https://felixpago.com [301] [https://www.felixpago.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [139.409617ms] [Cloudflare,HTTP/3]
+http://fs-bucket2.fasset.com [301] [https://fs-bucket2.fasset.com/] [528] [301 Moved Permanently] [cloudflare] [104.18.11.67] [cloudflare] [52.534527ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS,HTTP/3]
+http://iownfiles.fasset.com [301] [https://iownfiles.fasset.com/] [528] [301 Moved Permanently] [cloudflare] [104.18.10.67] [cloudflare] [48.096098ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS,HTTP/3]
+http://p.felixpago.com [301] [https://p.felixpago.com/] [59] [] [34.67.241.53] [1.285509861s]
+https://www.fasset.com [301] [https://fasset.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.10.67] [cloudflare] [77.13917ms] [Cloudflare,HSTS,HTTP/3]

@@ -1,0 +1,4 @@
+https://marag.fin.com [502] [] [16] [cloudflare] [104.20.16.91] [cloudflare] [825.689208ms] [Cloudflare]
+https://sandbox.web3.fin.com [502] [] [16] [cloudflare] [172.66.159.241] [cloudflare] [823.802049ms] [Cloudflare]
+https://stage.web3.fin.com [502] [] [16] [cloudflare] [104.20.16.91] [cloudflare] [788.857793ms] [Cloudflare]
+https://web3.fin.com [502] [] [16] [cloudflare] [104.20.16.91] [cloudflare] [775.8302ms] [Cloudflare]
