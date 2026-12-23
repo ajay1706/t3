@@ -1,0 +1,5 @@
+https://app.fragmetric.xyz [302] [/restake] [0] [] [3.169.173.63] [cloudfront] [226.218119ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://help.hyperbeat.org [302] [https://help.hyperbeat.org/en/] [0] [cloudflare] [172.64.150.18] [cloudflare] [578.837805ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://ref.fragmetric.xyz [302] [https://ref.fragmetric.xyz/?rb.routing.mode=proxy&rb.routing.signature=329315] [0] [] [13.248.148.104] [302.483593ms] [HSTS]
+https://www.app.fragmetric.xyz [302] [/restake] [0] [] [3.169.173.63] [cloudfront] [273.773649ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://www.fragmetric.xyz [302] [https://fragmetric.xyz/] [0] [] [3.169.173.97] [cloudfront] [233.104486ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]

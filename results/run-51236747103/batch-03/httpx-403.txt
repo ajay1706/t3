@@ -1,0 +1,2 @@
+https://assets.haedal.xyz [403] [] [1621] [403 Forbidden] [cloudflare] [104.26.5.106] [cloudflare] [616.317825ms] [Cloudflare,Cloudflare Browser Insights]
+http://travel.hyperbeat.org [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [52.85.129.2] [cloudfront] [13.119139ms] [Amazon CloudFront,Amazon Web Services]
