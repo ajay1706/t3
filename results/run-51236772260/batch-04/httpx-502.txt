@@ -1,0 +1,1 @@
+https://realtime-api.dev.defined.fi [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [108.139.10.13] [cloudfront] [38.479541ms] [Amazon CloudFront,Amazon Web Services]
