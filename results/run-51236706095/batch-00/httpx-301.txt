@@ -1,0 +1,6 @@
+https://testnet.blaze.ninja [301] [https://app.blaze.ninja/] [167] [301 Moved Permanently] [cloudflare] [172.67.148.249] [cloudflare] [343.134495ms] [Cloudflare]
+https://www.blaze.ninja [301] [https://blaze.ninja/] [534] [301 Moved Permanently] [cloudflare] [172.67.148.249] [cloudflare] [89.457563ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://metabase.k8s.private.blaze.ninja [301] [https://metabase.k8s.private.blaze.ninja/] [17] [cloudflare] [104.21.29.119] [cloudflare] [320.575883ms] [Cloudflare,HTTP/3]
+http://traefik-dashboard.k8s.private.blaze.ninja [301] [https://traefik-dashboard.k8s.private.blaze.ninja/] [17] [cloudflare] [104.21.29.119] [cloudflare] [324.152481ms] [Cloudflare,HTTP/3]
+http://wildcard.k8s.private.blaze.ninja [301] [https://wildcard.k8s.private.blaze.ninja/] [17] [cloudflare] [104.21.29.119] [cloudflare] [325.0158ms] [Cloudflare,HTTP/3]
+http://www.wildcard.k8s.private.blaze.ninja [301] [https://www.wildcard.k8s.private.blaze.ninja/] [17] [cloudflare] [172.67.148.249] [cloudflare] [323.571171ms] [Cloudflare,HTTP/3]
