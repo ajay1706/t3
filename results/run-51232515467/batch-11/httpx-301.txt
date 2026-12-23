@@ -1,0 +1,2 @@
+https://www.sparksat.app [301] [https://sparksat.app/] [167] [301 Moved Permanently] [cloudflare] [172.67.184.216] [cloudflare] [148.716937ms] [Cloudflare]
+https://www.sideswap.io [301] [https://sideswap.io/] [0] [cloudflare] [172.67.73.227] [cloudflare] [731.075886ms] [Cloudflare]
