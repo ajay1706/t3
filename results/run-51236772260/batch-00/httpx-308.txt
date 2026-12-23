@@ -1,0 +1,2 @@
+https://pro-data-api.bananagun.io [308] [https://pro-data-api.bananagun.io/] [0] [cloudflare] [172.66.150.118] [cloudflare] [314.812388ms] [Cloudflare,HTTP/3]
+https://www.bananagun.io [308] [https://bananagun.io/] [15] [Vercel] [216.150.1.1] [5.180683625s] [HSTS,Vercel]
