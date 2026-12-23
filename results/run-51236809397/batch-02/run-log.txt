@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:35:16 UTC 2026
+[+] Run ID: 51236809397
+[+] Batch name: batch-02
+[+] Batch targets:
+bitcoin.org
+bnbchain.org
+cardano.org
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:36:47 UTC 2026
+[+] HTTPX input count: 1097
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:38:01 UTC 2026
+[+] httpx line count: 228
+[+] Batch completed: Wed Dec 23 03:38:01 UTC 2026

@@ -1,0 +1,3 @@
+https://greenfield.bnbchain.org [307] [/en/] [4] [nginx] [3.171.85.26] [cloudfront] [6.684301655s] [Amazon CloudFront,Amazon Web Services,HSTS,Nginx]
+https://testnet-staking.bnbchain.org [307] [/en/] [4] [nginx] [3.167.56.129] [cloudfront] [664.90538ms] [Amazon CloudFront,Amazon Web Services,Express,HSTS,Nginx,Node.js]
+https://www.bnbchain.org [307] [/en] [3] [nginx] [3.162.125.2] [cloudfront] [488.163243ms] [Amazon CloudFront,Amazon Web Services,HSTS,Nginx]
