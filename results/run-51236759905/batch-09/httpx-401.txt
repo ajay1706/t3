@@ -1,0 +1,2 @@
+https://b2b-card-security-uat.wirexapp.com [401] [] [0] [Kestrel] [50.85.96.96] [503.428197ms] [Kestrel,Microsoft ASP.NET]
+https://b2c-auth.wirexapp.com [401] [] [0] [Kestrel] [20.160.240.27] [508.701999ms] [Kestrel,Microsoft ASP.NET]
