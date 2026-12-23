@@ -1,0 +1,6 @@
+http://3app.wander.gardengarden.wander.app [301] [https://3app.wander.gardengarden.wander.app/] [534] [301 Moved Permanently] [cloudflare] [172.67.146.62] [cloudflare] [48.228757ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://wander.gardengarden.wander.app [301] [https://wander.gardengarden.wander.app/] [534] [301 Moved Permanently] [cloudflare] [172.67.146.62] [cloudflare] [19.921443ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://3app.wander.ukuk.wander.app [301] [https://3app.wander.ukuk.wander.app/] [534] [301 Moved Permanently] [cloudflare] [172.67.146.62] [cloudflare] [102.904363ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://wander.ukuk.wander.app [301] [https://wander.ukuk.wander.app/] [534] [301 Moved Permanently] [cloudflare] [104.21.81.197] [cloudflare] [38.971283ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.specter.solutions [301] [https://specter.solutions/] [41] [Netlify] [52.52.192.191] [157.98327ms] [HSTS,Netlify]
+https://wander.app [301] [https://www.wander.app/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [356.299929ms] [Cloudflare,HSTS,HTTP/3]

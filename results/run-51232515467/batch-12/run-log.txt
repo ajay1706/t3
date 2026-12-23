@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:04:11 UTC 2026
+[+] Run ID: 51232515467
+[+] Batch name: batch-12
+[+] Batch targets:
+specter.solutions
+theya.us
+wander.app
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:05:51 UTC 2026
+[+] HTTPX input count: 73
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:05:54 UTC 2026
+[+] httpx line count: 52
+[+] Batch completed: Wed Dec 23 03:05:54 UTC 2026
