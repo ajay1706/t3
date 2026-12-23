@@ -1,0 +1,2 @@
+https://lcd-zetachain.keplr.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [129.212.222.38] [488.635927ms] [Nginx:1.24.0,Ubuntu]
+https://rpc-zetachain.keplr.app [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [129.212.222.38] [1.478080113s] [Nginx:1.24.0,Ubuntu]
