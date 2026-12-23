@@ -1,0 +1,2 @@
+https://subgraph.jaspervault.io [302] [/subgraphs/name/jaspervault/graphql] [14] [] [137.184.251.54] [711.294686ms] [HTTP/3]
+https://subgraph-prod.jaspervault.io [302] [/subgraphs/name/jaspervault/graphql] [14] [] [137.184.251.54] [734.898816ms] [HTTP/3]
