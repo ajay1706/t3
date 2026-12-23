@@ -1,0 +1,2 @@
+https://link.revolut.com [307] [https://www.revolut.com/business/business-accounts-made-easy] [0] [openresty] [35.167.216.18] [439.026095ms] [HSTS,Nginx,OpenResty]
+https://rdmp.redotpay.com [307] [/en/top-up] [10] [] [23.219.160.105] [744.447005ms] [Akamai,Akamai Bot Manager,HTTP/3]

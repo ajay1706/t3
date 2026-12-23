@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:41:04 UTC 2026
+[+] Run ID: 51236759905
+[+] Batch name: batch-07
+[+] Batch targets:
+redotpay.com
+revolut.com
+strike.me
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:44:06 UTC 2026
+[+] HTTPX input count: 870
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:45:29 UTC 2026
+[+] httpx line count: 171
+[+] Batch completed: Wed Dec 23 03:45:29 UTC 2026
