@@ -1,0 +1,7 @@
+https://buy.mtpelerin.com [301] [https://widget.mtpelerin.com:443/] [134] [301 Moved Permanently] [cloudflare] [172.67.68.164] [cloudflare] [384.095533ms] [Cloudflare]
+https://mtpelerin.com [301] [https://www.mtpelerin.com:443/] [134] [301 Moved Permanently] [cloudflare] [104.26.14.90] [cloudflare] [296.256168ms] [Cloudflare]
+https://sell.mtpelerin.com [301] [https://widget.mtpelerin.com:443/] [134] [301 Moved Permanently] [cloudflare] [104.26.14.90] [cloudflare] [327.938347ms] [Cloudflare]
+http://status.mtpelerin.com [301] [https://status.mtpelerin.com/] [162] [301 Moved Permanently] [nginx] [51.159.191.156] [286.481805ms] [Nginx]
+https://www.minipay.to [301] [https://minipay.to/] [166] [301 Moved Permanently] [cloudflare] [104.18.15.145] [cloudflare] [785.100397ms] [Cloudflare,HSTS]
+http://btc-test-node-1.mtpelerin.com [301] [https://btc-test-node-1.mtpelerin.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.14.90] [cloudflare] [36.714589ms] [Cloudflare]
+http://node-62-210-99-100.mtpelerin.com [301] [https://node-62-210-99-100.mtpelerin.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.68.164] [cloudflare] [32.552244ms] [Cloudflare]
