@@ -1,0 +1,2 @@
+https://content.morfi.markets [503] [] [99] [Vercel] [216.150.1.193] [302.691964ms] [HSTS,Vercel]
+https://pro.mercadobitcoin.com.br [503] [] [19] [cloudflare] [104.17.25.105] [cloudflare] [104.655491ms] [Cloudflare,Cloudflare Bot Management,HSTS]
