@@ -1,0 +1,6 @@
+https://bacchus-asia.deribit.com [301] [https://www.deribit.com] [162] [301 Moved Permanently] [nginx] [46.235.39.12] [598.408671ms] [HSTS,Nginx]
+https://coinw.com [301] [https://www.coinw.com/] [162] [301 Moved Permanently] [] [23.35.218.148] [4.733991888s] [HSTS,HTTP/3]
+https://deribit.com [301] [https://www.deribit.com/] [162] [301 Moved Permanently] [cloudflare] [104.18.4.240] [cloudflare] [596.253148ms] [Cloudflare,HSTS]
+https://static.deribit.com [301] [https://statics.deribit.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.4.240] [cloudflare] [134.283593ms] [Cloudflare]
+https://test.tools.deribit.com [301] [https://test.deribit.com/option-wizard/BTC] [167] [301 Moved Permanently] [cloudflare] [104.18.4.240] [cloudflare] [162.741779ms] [Cloudflare]
+https://tools.deribit.com [301] [https://www.deribit.com/option-wizard/BTC] [167] [301 Moved Permanently] [cloudflare] [104.18.5.240] [cloudflare] [155.543761ms] [Cloudflare]

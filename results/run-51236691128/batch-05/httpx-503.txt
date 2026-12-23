@@ -1,0 +1,7 @@
+https://affiliate-api.coinw.com [503] [] [967] [503 Service Temporarily Unavailable] [cloudflare] [104.18.20.243] [cloudflare] [481.387406ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://prime-api.deribit.com [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [13.135.75.80] [2.503560914s] [Amazon ELB,Amazon Web Services]
+https://probly-ws.coinw.com [503] [] [565] [503 Service Temporarily Unavailable] [cloudflare] [104.18.20.243] [cloudflare] [8.437998819s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://temp-affiliate-api.coinw.com [503] [] [565] [503 Service Temporarily Unavailable] [cloudflare] [104.18.20.243] [cloudflare] [434.595404ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://temp-affiliate.coinw.com [503] [] [565] [503 Service Temporarily Unavailable] [cloudflare] [104.18.20.243] [cloudflare] [457.248092ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://temp-agent.coinw.com [503] [] [565] [503 Service Temporarily Unavailable] [cloudflare] [104.18.21.243] [cloudflare] [404.23182ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://test-proxy.deribit.com [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [3.10.35.175] [418.184152ms] [Amazon ELB,Amazon Web Services]
