@@ -1,0 +1,8 @@
+https://staging.defi.app [301] [https://app.defi.app/] [528] [301 Moved Permanently] [cloudflare] [104.20.20.241] [cloudflare] [98.080364ms] [Cloudflare,Cloudflare Browser Insights]
+https://tos.defi.app [301] [https://docs.google.com/document/d/e/2PACX-1vRTo_7OfJWsfTUhMVRWW-tmKnCflp5lomK30h9ePoL-CBqsnkGlZZq_zXDF-_t62WdS-P1KA4TJcz5r/pub] [528] [301 Moved Permanently] [cloudflare] [172.66.174.158] [cloudflare] [111.997165ms] [Cloudflare,Cloudflare Browser Insights]
+https://www.carbon.inc [301] [https://carbon.inc/] [15] [Vercel] [66.33.60.193] [116.847091ms] [HSTS,Vercel]
+https://www.app.defi.app [301] [https://app.defi.app/] [15] [Vercel] [216.150.16.129] [162.322409ms] [HSTS,Vercel]
+https://www.deri.io [301] [https://deri.io/] [523] [301 Moved Permanently] [cloudflare] [172.66.43.63] [cloudflare] [195.541394ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HSTS,HTTP/3,Varnish]
+https://www.shop.defi.app [301] [https://shop.defi.app/] [0] [] [34.117.223.165] [100.620316ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://www.staging.defi.app [301] [https://app.defi.app/] [528] [301 Moved Permanently] [cloudflare] [104.20.20.241] [cloudflare] [102.906108ms] [Cloudflare,Cloudflare Browser Insights]
+https://www.dev.defi.app [301] [https://dev.defi.app/] [15] [Vercel] [216.150.1.193] [389.94859ms] [HSTS,Vercel]
