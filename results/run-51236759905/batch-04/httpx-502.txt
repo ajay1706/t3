@@ -1,0 +1,1 @@
+https://uat-eks.coinswitch.co [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [18.238.109.124] [cloudfront] [119.399476ms] [Amazon CloudFront,Amazon Web Services]

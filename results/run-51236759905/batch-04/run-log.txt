@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:30:09 UTC 2026
+[+] Run ID: 51236759905
+[+] Batch name: batch-04
+[+] Batch targets:
+coinswitch.co
+gemini.com
+gnosispay.com
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:31:49 UTC 2026
+[+] HTTPX input count: 903
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:33:04 UTC 2026
+[+] httpx line count: 153
+[+] Batch completed: Wed Dec 23 03:33:04 UTC 2026

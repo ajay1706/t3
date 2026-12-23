@@ -1,0 +1,6 @@
+http://bid478l.21417672m.gemini.com [307] [https://policy.hubspot.com/abuse-complaints] [0] [] [158.247.26.99] [111.003912ms]
+https://auth.partners.gnosispay.com [307] [https://auth-api.gnosispay.com/user_management/initiate_login?context=&client_id=client_01K5H6FYHMXB774Q5JR7CD6MWG] [65741] [Sign in] [cloudflare] [104.18.35.233] [cloudflare] [522.175702ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://creditcard.exchange.gemini.com [307] [/credit-card/dashboard] [0] [istio-envoy] [166.117.190.39] [215.887957ms] [Envoy,HSTS,Linkedin Ads,Onfido,PayPal,Very Good Security]
+https://creditcard.gemini.com [307] [/credit-card/dashboard] [0] [istio-envoy] [166.117.190.39] [204.082146ms] [Envoy,HSTS,Linkedin Ads,Onfido,PayPal,Very Good Security]
+https://creditcard.exchange.staging.gemini.com [307] [/credit-card/dashboard] [0] [cloudflare] [104.18.19.178] [cloudflare] [362.88887ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS]
+https://creditcard.staging.gemini.com [307] [/credit-card/dashboard] [0] [cloudflare] [104.18.18.178] [cloudflare] [404.889531ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS]
