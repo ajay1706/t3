@@ -1,0 +1,4 @@
+https://bitgo-express.qfex.com [502] [] [932] [ERROR: The request could not be satisfied] [CloudFront] [13.225.196.7] [cloudfront] [865.29482ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-public-origin-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.162.3.85] [cloudfront] [3.114968964s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-frontend-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.213.21] [cloudfront] [3.726437407s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.213.101] [cloudfront] [5.88589685s] [Amazon CloudFront,Amazon Web Services,HTTP/3]

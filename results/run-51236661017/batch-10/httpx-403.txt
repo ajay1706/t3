@@ -1,0 +1,8 @@
+http://account.polymarket.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [3.161.213.50] [cloudfront] [8.557241ms] [Amazon CloudFront,Amazon Web Services]
+https://auth.qfex.com [403] [] [17] [cloudflare] [172.64.149.246] [cloudflare] [193.464091ms] [Cloudflare,HTTP/3]
+https://app.popdex.xyz [403] [] [5195] [Just a moment...] [cloudflare] [104.18.20.177] [cloudflare] [205.606235ms] [Cloudflare,Cloudflare Bot Management]
+https://assets.perpetuals.polymarket.com [403] [] [111] [AmazonS3] [13.225.196.85] [cloudfront] [608.633775ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://notifications.qfex.com [403] [] [19] [CloudFront] [13.225.196.21] [cloudfront] [271.440943ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://secure.qfex.com [403] [] [17] [cloudflare] [172.64.149.246] [cloudflare] [155.680028ms] [Cloudflare,HTTP/3]
+https://supabase.qfex.com [403] [] [17] [cloudflare] [104.18.38.10] [cloudflare] [79.060819ms] [Cloudflare,HTTP/3]
+https://ws-subscriptions-beta-clob.polymarket.com [403] [] [1946] [ERROR: The request could not be satisfied] [cloudflare] [172.64.153.51] [cloudflare] [4.231417075s] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]

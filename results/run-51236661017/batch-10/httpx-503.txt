@@ -1,0 +1,1 @@
+https://mds.qfex.com [503] [] [95] [CloudFront] [13.225.196.7] [cloudfront] [233.077945ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
