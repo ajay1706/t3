@@ -1,0 +1,4 @@
+https://beta.bullbitcoin.com [302] [https://app.bullbitcoin.com/] [5] [] [172.81.179.20] [112.613414ms]
+https://lnurlv3-2.bullbitcoin.com [302] [https://lnurlv3-2.bullbitcoin.com/welcome/] [5] [] [170.75.166.48] [104.17384ms]
+https://lnurlv3.bullbitcoin.com [302] [https://lnurlv3.bullbitcoin.com/welcome/] [5] [] [170.75.166.48] [171.203802ms]
+https://merchants.bullbitcoin.com [302] [https://merchants.bullbitcoin.com/login?ReturnUrl=%2F] [0] [nginx] [172.81.178.5] [157.507769ms] [HSTS,Nginx]
