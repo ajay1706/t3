@@ -1,0 +1,5 @@
+https://www.macadamia.cash [308] [https://macadamia.cash/] [15] [Vercel] [76.76.21.61] [97.637056ms] [HSTS,Vercel]
+http://electrum2.layerzwallet.com [308] [https://electrum2.layerzwallet.com:50005/] [0] [Caddy] [65.109.99.229] [338.618023ms] [Caddy]
+http://auditor.regtest.macadamia.cash [308] [https://auditor.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [299.008437ms] [Caddy]
+http://management.custom-unit.regtest.macadamia.cash [308] [https://management.custom-unit.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [299.535117ms] [Caddy]
+http://mint.custom-unit.regtest.macadamia.cash [308] [https://mint.custom-unit.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [301.203841ms] [Caddy]

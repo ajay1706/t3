@@ -1,0 +1,1 @@
+https://mint.custom.macadamia.cash [502] [] [0] [Caddy] [178.104.32.64] [481.665432ms] [Caddy,HTTP/3]

@@ -1,0 +1,1 @@
+https://chaos.regtest.macadamia.cash [401] [] [0] [Caddy] [178.104.32.64] [505.439637ms] [Basic,Caddy,HTTP/3]
