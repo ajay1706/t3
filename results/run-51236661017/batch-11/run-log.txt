@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:41:56 UTC 2026
+[+] Run ID: 51236661017
+[+] Batch name: batch-11
+[+] Batch targets:
+reya.xyz
+rise.trade
+sosovalue.com
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:43:34 UTC 2026
+[+] HTTPX input count: 254
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:44:02 UTC 2026
+[+] httpx line count: 93
+[+] Batch completed: Wed Dec 23 03:44:02 UTC 2026
