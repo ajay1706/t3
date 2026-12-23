@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:22:04 UTC 2026
+[+] Run ID: 51236643412
+[+] Batch name: batch-04
+[+] Batch targets:
+onedosh.com
+paybacks.io
+rialto.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:23:36 UTC 2026
+[+] HTTPX input count: 159
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:23:59 UTC 2026
+[+] httpx line count: 53
+[+] Batch completed: Wed Dec 23 03:23:59 UTC 2026

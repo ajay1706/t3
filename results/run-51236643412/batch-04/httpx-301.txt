@@ -1,0 +1,4 @@
+http://autodiscover.onedosh.com [301] [https://autodiscover.onedosh.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.222.200] [2.225058ms] [Microsoft HTTPAPI:2.0]
+https://onedosh.com [301] [https://www.onedosh.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [121.006376ms] [Cloudflare,HSTS,HTTP/3]
+https://rialto.xyz [301] [https://app.rialto.xyz/] [167] [301 Moved Permanently] [cloudflare] [104.21.59.33] [cloudflare] [80.844724ms] [Cloudflare]
+https://www.rialto.xyz [301] [https://app.rialto.xyz/] [167] [301 Moved Permanently] [cloudflare] [172.67.211.240] [cloudflare] [102.702456ms] [Cloudflare]
