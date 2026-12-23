@@ -1,0 +1,2 @@
+https://bridge.zksync.io [200] [] [307] [Redirecting...] [] [199.36.158.100] [107.888047ms] [Firebase,HSTS,HTTP/3]
+https://demoapp.airbender.zksync.io [307] [/thanks-for-playing] [15] [Vercel] [216.150.1.193] [295.59085ms] [HSTS,Vercel]
