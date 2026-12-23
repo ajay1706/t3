@@ -1,0 +1,5 @@
+https://apex.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapex.gum.ag%2F&nonce=b60a1d541bd6415bed5bb9fae23bcf25f96eea106efc7653392deecd1a159ab0] [263] [cloudflare] [172.66.153.192] [cloudflare] [348.262811ms] [Cloudflare,HSTS,Vercel]
+https://claim.jup.ag [302] [https://jup.ag/] [143] [302 Found] [cloudflare] [104.18.43.59] [cloudflare] [78.368028ms] [Cloudflare,HTTP/3]
+https://gum-relay-ops.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fgum-relay-ops.gum.ag%2F&nonce=842c0819113091fdc48639f507d67dea081175a782a2bec41f98b444842c0560] [263] [Vercel] [64.239.109.65] [329.630021ms] [HSTS,Vercel]
+https://lfg.jup.ag [302] [https://jup.ag/] [143] [302 Found] [cloudflare] [104.18.43.59] [cloudflare] [78.722894ms] [Cloudflare,HTTP/3]
+https://staging.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.gum.ag%2F&nonce=72c7e24be229bee16dfff2a7ac75213e9b706d5d95f0da51eef19ac75a83e3bc] [263] [cloudflare] [104.20.30.54] [cloudflare] [391.906741ms] [Cloudflare,HSTS,Vercel]
