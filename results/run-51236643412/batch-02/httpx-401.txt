@@ -1,0 +1,6 @@
+https://rest.nodes.kraken.com [401] [] [65] [cloudflare] [104.16.15.28] [cloudflare] [87.48849ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://rpc.nodes.uat.kraken.com [401] [] [65] [cloudflare] [104.18.40.9] [cloudflare] [62.8695ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://rest.nodes.uat.kraken.com [401] [] [65] [cloudflare] [172.64.147.247] [cloudflare] [174.954988ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://rpc.nodes.kraken.com [401] [] [65] [cloudflare] [104.16.14.28] [cloudflare] [85.731277ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://ws.nodes.kraken.com [401] [] [65] [cloudflare] [104.16.14.28] [cloudflare] [61.915711ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://ws.nodes.uat.kraken.com [401] [] [65] [cloudflare] [172.64.147.247] [cloudflare] [1.125349991s] [Cloudflare,Cloudflare Bot Management,HSTS]
