@@ -1,0 +1,3 @@
+https://beta.aur.us [308] [https://www.aur.us/] [15] [cloudflare] [172.67.141.1] [cloudflare] [340.241757ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+http://www.3500.aur.us [308] [https://www.3500.aur.us/] [14] [cloudflare] [104.21.70.246] [cloudflare] [349.694155ms] [Cloudflare,HTTP/3]
+http://www.thi.aur.us [308] [https://www.thi.aur.us/] [14] [cloudflare] [104.21.70.246] [cloudflare] [600.050442ms] [Cloudflare,HTTP/3]
