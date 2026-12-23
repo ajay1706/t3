@@ -1,0 +1,7 @@
+https://api.gingerwallet.io [301] [https://gingerwallet.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.2.240] [cloudflare] [66.192225ms] [Cloudflare,HTTP/3]
+https://blog.klever.io [301] [https://klever.io/blog/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.193] [cloudflare] [43.51186ms] [Cloudflare,HSTS,HTTP/3]
+https://invite.klever.io [301] [https://klever.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.193] [cloudflare] [65.998498ms] [Cloudflare,HSTS,HTTP/3]
+https://link.klever.io [301] [https://klever.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.193] [cloudflare] [64.181831ms] [Cloudflare,HSTS,HTTP/3]
+https://support.klever.io [301] [https://support.klever.org/] [528] [301 Moved Permanently] [cloudflare] [104.18.12.193] [cloudflare] [88.015595ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://www.gingerwallet.io [301] [https://gingerwallet.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.3.240] [cloudflare] [1.144717972s] [Cloudflare,HTTP/3]
+https://www.klever.io [301] [https://klever.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.13.193] [cloudflare] [1.055064774s] [Cloudflare,HSTS,HTTP/3]
