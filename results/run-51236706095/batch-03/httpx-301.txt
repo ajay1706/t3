@@ -1,0 +1,5 @@
+https://omenx.com [301] [https://www.omenx.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.43.118] [cloudflare] [80.720836ms] [Cloudflare]
+https://myriad.markets [301] [/markets] [0] [cloudflare] [104.18.11.145] [cloudflare] [132.064944ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://mini.myriad.markets [301] [/markets] [0] [cloudflare] [104.18.10.145] [cloudflare] [163.795898ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://beta.omenx.com [301] [https://www.omenx.com:443/] [134] [301 Moved Permanently] [cloudflare] [172.66.43.118] [cloudflare] [206.3441ms] [Cloudflare]
+https://www.magicmarkets.com [301] [https://magicmarkets.com/] [0] [cloudflare] [104.20.36.194] [cloudflare] [125.970026ms] [Cloudflare]

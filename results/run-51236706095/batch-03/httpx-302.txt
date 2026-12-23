@@ -1,0 +1,2 @@
+https://link.myriad.markets [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=link.myriad.markets] [117] [cloudflare] [104.18.10.145] [cloudflare] [115.970674ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://email.omenx.com [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [cloudflare] [172.66.43.118] [cloudflare] [340.733584ms] [Cloudflare]
