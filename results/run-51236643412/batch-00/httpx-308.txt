@@ -1,0 +1,2 @@
+https://www.debifi.com [308] [https://debifi.com:443] [1278] [308 Permanent Redirect] [cloudflare] [172.67.72.50] [cloudflare] [4.675218694s] [Cloudflare,HSTS]
+https://www.travel.crypto.com [308] [https://travel.crypto.com/] [0] [] [150.171.110.148] [2.056980294s] [Azure,Azure Front Door]
