@@ -1,0 +1,6 @@
+https://www.app.takenos.com [301] [https://app.takenos.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.40.218] [cloudflare] [3.068223107s] [Cloudflare,HSTS]
+http://www.business.takenos.com [301] [https://www.business.takenos.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.172.95] [cloudflare] [31.028253ms] [Cloudflare,HSTS]
+http://strongapi.takenos.com [301] [https://strongapi.takenos.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.40.218] [cloudflare] [15.013401ms] [Cloudflare,HSTS]
+http://strong-api.takenos.com [301] [https://strong-api.takenos.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.40.218] [cloudflare] [41.052479ms] [Cloudflare,HSTS]
+https://umamiwallet.com [301] [https://www.umamiwallet.com:443/] [0] [] [34.8.16.142] [9.112153351s] [HTTP/3]
+http://turnstile.takenos.com [301] [https://turnstile.takenos.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.172.95] [cloudflare] [1.076771748s] [Cloudflare]

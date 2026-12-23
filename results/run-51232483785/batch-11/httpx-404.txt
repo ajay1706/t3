@@ -1,0 +1,7 @@
+https://email.takenos.com [404] [] [0] [cloudflare] [104.20.40.218] [cloudflare] [95.258503ms] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS]
+https://auth.umamiwallet.com [404] [] [79] [Vercel] [216.150.1.193] [344.48719ms] [HSTS,Vercel]
+https://info.takenos.com [404] [] [0] [cloudflare] [104.20.40.218] [cloudflare] [87.87038ms] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS]
+https://forms.takenos.com [404] [] [188093] [Tally - Create Beautiful Forms for Free | Unlimited Forms & Submissions] [cloudflare] [104.20.40.218] [cloudflare] [711.232766ms] [Cloudflare,HSTS,Tally]
+https://mta-sts.takenos.com [404] [] [9] [cloudflare] [172.66.172.95] [cloudflare] [96.815118ms] [Cloudflare,HSTS]
+https://novedades.takenos.com [404] [] [0] [cloudflare] [172.66.172.95] [cloudflare] [105.266736ms] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS]
+https://rattlesnake.takenos.com [404] [] [63] [cloudflare] [104.20.40.218] [cloudflare] [74.381938ms] [Cloudflare,HSTS]
