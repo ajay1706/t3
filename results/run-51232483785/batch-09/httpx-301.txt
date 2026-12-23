@@ -1,0 +1,2 @@
+https://sendwave.com [301] [https://www.sendwave.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.26.76] [cloudflare] [70.205929ms] [Cloudflare,HSTS]
+https://www.satergo.com [301] [https://satergo.com/] [162] [301 Moved Permanently] [GitHub.com] [185.199.111.153] [163.754653ms] [Fastly,GitHub Pages,Varnish]
