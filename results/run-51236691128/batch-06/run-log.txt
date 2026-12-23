@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:31:03 UTC 2026
+[+] Run ID: 51236691128
+[+] Batch name: batch-06
+[+] Batch targets:
+flipster.io
+gate.com
+hotcoin.com
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:32:58 UTC 2026
+[+] HTTPX input count: 782
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:34:09 UTC 2026
+[+] httpx line count: 55
+[+] Batch completed: Wed Dec 23 03:34:09 UTC 2026
