@@ -1,0 +1,2 @@
+https://spiko.io [301] [https://www.spiko.io/] [0] [cloudflare] [172.67.72.183] [cloudflare] [136.311426ms] [Cloudflare,HSTS]
+http://api.satsterminal.com [301] [https://api.satsterminal.com/] [0] [] [153.52.255.24] [12.02706ms]

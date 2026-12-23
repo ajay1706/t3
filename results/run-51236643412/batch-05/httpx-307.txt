@@ -1,0 +1,2 @@
+https://satsterminal.com [307] [https://www.satsterminal.com/] [15] [Vercel] [76.76.21.21] [63.616892ms] [HSTS,Vercel]
+https://staging.borrow.satsterminal.com [307] [https://staging.satsterminal.com/] [15] [Vercel] [216.150.1.193] [150.497133ms] [HSTS,Vercel]

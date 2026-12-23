@@ -1,0 +1,4 @@
+https://support.spiko.io [302] [https://support.spiko.io/hc] [0] [cloudflare] [216.198.53.6] [220.797005ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+http://beta.satsterminal.com [302] [https://www.satsterminal.com/] [52] [namecheap-nginx] [162.255.119.103] [140.599185ms] [Nginx]
+http://app.satsterminal.com [302] [https://www.satsterminal.com/] [52] [namecheap-nginx] [162.255.119.103] [143.688665ms] [Nginx]
+http://spark.satsterminal.com [302] [https://www.satsterminal.com/] [52] [namecheap-nginx] [162.255.119.103] [132.702984ms] [Nginx]
