@@ -1,0 +1,7 @@
+https://challenge.xportal.com [200] [] [13319] [xPortal] [Vercel] [216.150.16.129] [78.464936ms] [HSTS,Vercel]
+https://get.xportal.com [200] [] [2112] [Xportal] [cloudflare] [172.66.0.157] [cloudflare] [90.456135ms] [Cloudflare,HSTS,HTTP/3]
+https://uk.xportal.com [200] [] [214709] [xPortal: the ultimate financial super app & crypto wallet] [cloudflare] [198.202.211.1] [102.165002ms] [Cloudflare,Google Analytics,Google Tag Manager,HSTS,HTTP/3,jQuery:3.5.1,jsDelivr]
+https://stats.xportal.com [200] [] [3484] [1 Year. Day 1.] [cloudflare] [104.26.6.129] [cloudflare] [243.571826ms] [Cloudflare]
+https://devnet-stats.xportal.com [200] [] [3484] [1 Year. Day 1.] [cloudflare] [104.26.7.129] [cloudflare] [243.882913ms] [Cloudflare]
+https://staging.xportal.com [200] [] [10] [CloudFront] [3.170.3.127] [cloudfront] [416.344181ms] [Amazon CloudFront,Amazon Web Services]
+https://xportal.com [200] [] [224022] [xPortal - The Crypto Super App] [cloudflare] [198.202.211.1] [41.33724ms] [Branch,Cloudflare,Google Analytics,Google Tag Manager,HSTS,HTTP/3,jQuery:3.5.1,jsDelivr]
