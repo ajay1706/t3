@@ -1,0 +1,1 @@
+https://rpc.synfutures.com [502] [] [507] [ERROR: The request could not be satisfied] [CloudFront] [3.162.174.127] [cloudfront] [453.089806ms] [Amazon CloudFront,Amazon Web Services]
