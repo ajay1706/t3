@@ -1,0 +1,7 @@
+https://api.cow.fi [404] [] [548] [404 Not Found] [] [99.84.203.17] [cloudfront] [221.281737ms] [Amazon CloudFront,Amazon Web Services]
+https://archive.cetus.zone [404] [] [948] [404 Not Found] [Netlify] [98.84.224.111] [396.475926ms] [HSTS,Netlify]
+https://api-sui.cetus.zone [404] [] [30] [] [13.115.61.191] [522.223158ms]
+https://barn.api.cow.fi [404] [] [548] [404 Not Found] [] [3.170.185.90] [cloudfront] [992.699966ms] [Amazon CloudFront,Amazon Web Services]
+https://prices.curve.finance [404] [] [22] [cloudflare] [104.26.9.135] [cloudflare] [208.956308ms] [Cloudflare,HSTS,HTTP/3]
+https://walrus-node-testnet.cetus.zone [404] [] [0] [nginx/1.24.0 (Ubuntu)] [52.54.13.8] [300.031182ms] [Nginx:1.24.0,Ubuntu]
+https://x402.cow.fi [404] [] [139] [Error] [] [3.124.44.129] [3.549447523s]
