@@ -1,0 +1,5 @@
+https://hardware.highlight.xyz [301] [https://hardware.jack.art/] [167] [301 Moved Permanently] [cloudflare] [172.67.192.71] [cloudflare] [69.941181ms] [Cloudflare]
+https://polygon.magiceden.io [301] [https://magiceden.io/polygon] [167] [301 Moved Permanently] [cloudflare] [172.64.148.178] [cloudflare] [74.440848ms] [Cloudflare,HTTP/3]
+https://www.highlight.xyz [301] [https://highlight.xyz/] [0] [cloudflare] [172.67.192.71] [cloudflare] [4.073747361s] [Cloudflare,HTTP/3]
+https://www.magiceden.io [301] [https://magiceden.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.39.78] [cloudflare] [69.648443ms] [Cloudflare,HTTP/3]
+https://www.shop.highlight.xyz [301] [https://shop.highlight.xyz/] [0] [] [34.117.223.165] [128.341748ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
