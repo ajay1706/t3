@@ -1,0 +1,5 @@
+http://e.bitpay.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [18.67.76.12] [cloudfront] [11.107445ms] [Amazon CloudFront,Amazon Web Services]
+https://link.bitpay.com [403] [] [4544] [Attention Required! | Cloudflare] [cloudflare] [104.18.78.118] [cloudflare] [66.462691ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://link.test.bitpay.com [403] [] [4544] [Attention Required! | Cloudflare] [cloudflare] [104.18.79.118] [cloudflare] [83.303589ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+http://notify.bitpay.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [18.67.76.74] [cloudfront] [23.155674ms] [Amazon CloudFront,Amazon Web Services]
+https://zendesk4.bitpay.com [403] [] [17] [cloudflare] [216.198.53.2] [201.429295ms] [Cloudflare]
