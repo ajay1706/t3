@@ -1,0 +1,8 @@
+https://blog.exodus.com [301] [https://www.exodus.com/blog] [167] [301 Moved Permanently] [cloudflare] [172.64.151.44] [cloudflare] [70.621623ms] [Cloudflare,HSTS]
+https://exodus.com [301] [https://www.exodus.com/] [167] [301 Moved Permanently] [cloudflare] [172.64.151.44] [cloudflare] [70.431381ms] [Cloudflare,HSTS]
+https://get.exodus.com [301] [https://www.exodus.com/download] [66] [nginx] [67.199.248.12] [201.61089ms] [HSTS,HTTP/3,Nginx]
+https://help.exodus.com [301] [https://www.exodus.com/support] [167] [301 Moved Permanently] [cloudflare] [172.64.151.44] [cloudflare] [69.146983ms] [Cloudflare,HSTS]
+https://hashpack.app [301] [https://www.hashpack.app/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [273.08059ms] [Cloudflare,HSTS,HTTP/3]
+https://support.exodus.com [301] [https://www.exodus.com/support] [167] [301 Moved Permanently] [cloudflare] [104.18.36.212] [cloudflare] [92.74782ms] [Cloudflare,HSTS]
+https://uk-support.exodus.com [301] [https://www.exodus.com/support] [167] [301 Moved Permanently] [cloudflare] [172.64.151.44] [cloudflare] [2.086093397s] [Cloudflare,HSTS]
+https://xqa-artifacts.ai.exodus.com [301] [https://xqa.ai.exodus.com/artifacts/] [0] [cloudflare] [172.64.154.137] [cloudflare] [431.661767ms] [Cloudflare,HSTS]
