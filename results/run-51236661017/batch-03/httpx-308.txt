@@ -1,0 +1,8 @@
+https://bullet.xyz [308] [https://www.bullet.xyz/] [15] [Vercel] [76.76.21.21] [142.380736ms] [HSTS,Vercel]
+https://derive.xyz [308] [https://www.derive.xyz/] [59] [Framer/e134670] [31.43.161.6] [142.779509ms] [Framer Sites,HSTS,HTTP/3,React]
+https://app.decibel.trade [308] [/trade] [15] [Vercel] [216.150.1.1] [170.74271ms] [HSTS,Vercel]
+https://account.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.16.1] [221.600735ms] [HSTS,Vercel]
+https://drv.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.1.193] [312.843838ms] [HSTS,Vercel]
+https://legacy.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.1.193] [260.030649ms] [HSTS,Vercel]
+https://staging-app.decibel.trade [308] [/trade] [15] [Vercel] [216.150.1.1] [143.687649ms] [HSTS,Vercel]
+https://testnet-app.decibel.trade [308] [/trade] [15] [Vercel] [216.150.16.129] [176.895601ms] [HSTS,Vercel]
