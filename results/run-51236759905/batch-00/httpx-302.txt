@@ -1,0 +1,5 @@
+http://blog.bitflyer.com [302] [https://bitflyer.com/] [143] [302 Found] [cloudflare] [172.66.151.55] [cloudflare] [34.746521ms] [Cloudflare]
+https://blog-jp.bitflyer.com [302] [https://bitflyer.com/] [0] [AkamaiGHost] [23.212.62.213] [177.624058ms] [HSTS]
+https://blog.blockchain.bitflyer.com [302] [https://note.com/cd/sessions?redirect_to=https://blog.blockchain.bitflyer.com/&m=tp58fo3Xd9q/nnUpn5xqKxAXcjxjkirPfwaM0KBuU11QMLnAJxVo1T4K6ao5aYPP] [0] [] [18.176.100.108] [420.753178ms] [Envoy,HSTS]
+https://support-us.bitflyer.com [302] [https://support-us.bitflyer.com/hc] [0] [cloudflare] [216.198.53.6] [182.210516ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://support.bithumb.com [302] [https://support.bithumb.com/hc] [0] [cloudflare] [216.198.54.11] [247.133318ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
