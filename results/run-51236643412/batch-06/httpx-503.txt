@@ -1,0 +1,8 @@
+https://staging-ecs.whop.com [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [100.59.52.1] [1.0598022s] [Amazon ELB,Amazon Web Services]
+https://testbff.youngplatform.com [503] [] [162] [503 Service Temporarily Unavailable] [cloudflare] [104.20.8.133] [cloudflare] [470.688053ms] [Cloudflare,HSTS]
+https://testcoreapi.youngplatform.com [503] [] [564] [503 Service Temporarily Unavailable] [cloudflare] [104.20.8.133] [cloudflare] [459.13432ms] [Cloudflare,HSTS]
+https://testbffm3bot.youngplatform.com [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [16.22.137.53] [1.400709849s] [Amazon ELB,Amazon Web Services]
+https://testapi.youngplatform.com [503] [] [564] [503 Service Temporarily Unavailable] [cloudflare] [104.20.9.133] [cloudflare] [3.453218632s] [Cloudflare,HSTS]
+https://whop-api-canary-staging-v2.whop.com [503] [] [2039] [503 Service Temporarily Unavailable] [cloudflare] [104.18.2.215] [cloudflare] [1.056001132s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+https://whop-api-canary-prod-v2.whop.com [503] [] [2039] [503 Service Temporarily Unavailable] [cloudflare] [104.18.3.215] [cloudflare] [3.058247404s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+https://whop-rails-canary-prod-v2.whop.com [503] [] [1637] [503 Service Temporarily Unavailable] [cloudflare] [104.18.2.215] [cloudflare] [3.052537017s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
