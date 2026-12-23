@@ -1,0 +1,3 @@
+http://bsc.maestrobots.com [301] [https://www.maestrobots.com/bsc] [66] [namecheap-nginx] [162.255.119.36] [116.272584ms] [Nginx]
+http://fourmeme.maestrobots.com [301] [https://www.maestrobots.com/fourmeme] [71] [namecheap-nginx] [162.255.119.36] [116.467811ms] [Nginx]
+http://memescope.maestrobots.com [301] [https://www.maestrobots.com/memescope] [72] [namecheap-nginx] [162.255.119.36] [122.089275ms] [Nginx]
