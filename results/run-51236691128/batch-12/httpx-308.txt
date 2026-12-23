@@ -1,0 +1,2 @@
+https://fapp-mock.xt.com [308] [/default/futures] [16] [] [18.160.181.68] [cloudfront] [695.711181ms] [Amazon CloudFront,Amazon Web Services]
+https://testnet.xt.com [308] [/default/futures] [0] [] [18.160.102.59] [cloudfront] [638.269554ms] [Amazon CloudFront,Amazon Web Services,Express,Node.js]

@@ -1,0 +1,5 @@
+https://accounts.xt.com [302] [https://accounts.xt.com/en] [0] [CloudFront] [99.84.203.35] [cloudfront] [190.11538ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://partner.zoomex.com [302] [https://www.zoomex.com] [142] [302 Found] [] [23.195.81.202] [390.0652ms] [HTTP/3]
+https://labs.xt.com [302] [/mobile/home] [0] [cloudflare] [172.67.136.254] [cloudflare] [980.112265ms] [Cloudflare,HSTS,HTTP/3]
+https://support.xt.com [302] [https://support.xt.com/hc] [0] [cloudflare] [216.198.53.6] [508.500793ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://www.xt.com [302] [https://www.xt.com/en] [0] [CloudFront] [143.204.204.63] [cloudfront] [138.721982ms] [Amazon CloudFront,Amazon Web Services,HSTS]

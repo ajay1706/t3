@@ -1,0 +1,1 @@
+https://ws2-testnet.zoomex.com [503] [] [564] [503 Service Temporarily Unavailable] [Openresty] [18.160.200.66] [cloudfront] [741.876497ms] [Amazon CloudFront,Amazon Web Services,Nginx,OpenResty]
