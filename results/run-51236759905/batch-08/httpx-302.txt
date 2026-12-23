@@ -1,0 +1,7 @@
+https://docs.upbit.com [302] [/kr] [25] [cloudflare] [104.16.241.118] [cloudflare] [188.695008ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,Render]
+https://linkglobal.upbit.com [302] [https://linkglobal.upbit.com/@upbitglobalprod] [0] [fiber] [3.170.3.16] [cloudfront] [396.491135ms] [Amazon CloudFront,Amazon Web Services]
+https://link.upbit.com [302] [https://www.upbit.com] [0] [fiber] [3.162.125.58] [cloudfront] [467.464132ms] [Amazon CloudFront,Amazon Web Services]
+https://support-stg.transak.com [302] [https://support-stg.transak.com/en/] [0] [cloudflare] [104.18.19.63] [cloudflare] [109.716043ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://support.transak.com [302] [https://support.transak.com/en/] [0] [cloudflare] [104.18.18.63] [cloudflare] [145.035225ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://support.wazirx.com [302] [https://support.wazirx.com/hc] [0] [cloudflare] [216.198.54.6] [147.749875ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://support.upbit.com [302] [https://support.upbit.com/hc] [0] [cloudflare] [216.198.54.11] [239.725842ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
