@@ -1,0 +1,2 @@
+https://www.zypto.com [301] [https://zypto.com/] [0] [cloudflare] [172.66.41.42] [cloudflare] [75.078002ms] [Cloudflare,HTTP/3]
+http://devv2.zypto.com [301] [https://devv2.zypto.com/] [528] [301 Moved Permanently] [cloudflare] [172.66.41.42] [cloudflare] [30.88164ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
