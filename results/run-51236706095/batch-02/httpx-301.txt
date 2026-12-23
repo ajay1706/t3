@@ -1,0 +1,5 @@
+https://app.delphi.fyi [301] [https://delphi.fyi/] [167] [301 Moved Permanently] [cloudflare] [104.20.39.126] [cloudflare] [74.353906ms] [Cloudflare]
+https://blog.kalshi.com [301] [https://news.kalshi.com/] [0] [CloudFront] [3.163.158.16] [cloudfront] [123.01914ms] [Amazon CloudFront,Amazon Web Services]
+https://research.kalshi.com [301] [https://kalshi.com/research] [0] [CloudFront] [18.161.6.63] [cloudfront] [234.674741ms] [Amazon CloudFront,Amazon Web Services]
+https://www.delphi.fyi [301] [https://delphi.fyi/] [167] [301 Moved Permanently] [cloudflare] [172.66.165.52] [cloudflare] [54.36106ms] [Cloudflare]
+https://www.shop.kalshi.com [301] [https://shop.kalshi.com/] [0] [] [34.117.223.165] [70.725354ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
