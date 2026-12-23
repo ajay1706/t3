@@ -1,0 +1,2 @@
+https://adawallet.io [500] [] [7231] [Medusa AdaWallet - wallet for Cardano] [cloudflare] [172.67.204.20] [cloudflare] [600.624863ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://bmart.beldex.io [500] [] [547] [500 Internal Server Error] [cloudflare] [172.66.156.242] [cloudflare] [319.784851ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
