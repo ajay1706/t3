@@ -1,0 +1,2 @@
+https://shop.bc-vault.com [301] [https://bc-vault.com/shop/] [709] [301 Moved Permanently] [cloudflare] [104.21.40.79] [cloudflare] [554.017272ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Plesk]
+https://www.bc-vault.com [301] [https://bc-vault.com/] [0] [cloudflare] [172.67.181.120] [cloudflare] [2.377873985s] [Cloudflare,HSTS,HTTP/3,PHP:8.3.38]
