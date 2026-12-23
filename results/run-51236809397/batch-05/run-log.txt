@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:44:13 UTC 2026
+[+] Run ID: 51236809397
+[+] Batch name: batch-05
+[+] Batch targets:
+optimism.io
+polkadot.com
+polygon.technology
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:45:45 UTC 2026
+[+] HTTPX input count: 2634
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:52:32 UTC 2026
+[+] httpx line count: 231
+[+] Batch completed: Wed Dec 23 03:52:32 UTC 2026
