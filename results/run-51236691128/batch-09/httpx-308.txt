@@ -1,0 +1,2 @@
+https://futures.ourbit.com [308] [/exchange] [9] [cloudflare] [104.18.0.241] [cloudflare] [224.712077ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://futures.testnet.ourbit.com [308] [/exchange] [9] [openresty] [3.169.252.33] [cloudfront] [284.346181ms] [Amazon CloudFront,Amazon Web Services,HSTS,Nginx,OpenResty]
