@@ -1,0 +1,2 @@
+https://www.cro.trade [301] [https://cro.trade/] [0] [cloudflare] [172.67.219.3] [cloudflare] [253.950673ms] [Cloudflare,HTTP/3]
+https://www.closer.market [301] [https://closer.market:443/] [501] [301 Moved Permanently] [cloudflare] [172.67.196.91] [cloudflare] [640.738372ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

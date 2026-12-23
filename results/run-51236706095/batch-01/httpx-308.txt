@@ -1,0 +1,4 @@
+https://app-staging.daejin.xyz [308] [/prediction] [15] [Vercel] [216.150.16.193] [191.297901ms] [HSTS,Vercel]
+https://www.daejin.xyz [308] [/prediction] [15] [Vercel] [216.150.1.1] [245.018786ms] [HSTS,Vercel]
+https://daejin.xyz [308] [https://www.daejin.xyz/] [15] [Vercel] [216.150.1.1] [254.374573ms] [HSTS,Vercel]
+https://app-public.daejin.xyz [308] [/prediction] [15] [Vercel] [216.150.16.1] [390.20626ms] [HSTS,Vercel]
