@@ -1,0 +1,8 @@
+https://announcement.coinex.com [302] [https://announcement.coinex.com/hc] [0] [cloudflare] [216.198.54.6] [174.870083ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://coinsbee.com [302] [https://coinsbee.com/en/] [208] [302 Found] [cloudflare] [172.67.69.213] [cloudflare] [299.816059ms] [Cloudflare,HSTS,HTTP/3]
+https://help.coinsbee.com [302] [https://help.coinsbee.com/support/home] [104] [cloudflare] [162.159.140.147] [cloudflare] [225.17269ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS]
+https://git.coinos.io [302] [/npub1w27mc4aa6m0ufe3xs5z3m6qyr52gc0rglept7vqlwx4xeaf72tasnqz70r/relay.coinos.io/coinosv3] [0] [cloudflare] [104.26.11.204] [cloudflare] [354.195275ms] [Cloudflare,HTTP/3]
+https://support.vault.coinex.com [302] [https://support.vault.coinex.com/hc] [0] [cloudflare] [216.198.54.11] [303.743175ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://support.wallet.coinex.com [302] [https://support.wallet.coinex.com/hc] [0] [cloudflare] [216.198.54.11] [298.913071ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://support.coinex.com [302] [https://support.coinex.com/hc] [0] [cloudflare] [216.198.53.11] [668.617149ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://www.coinsbee.com [302] [https://www.coinsbee.com/en/] [212] [302 Found] [cloudflare] [104.26.15.193] [cloudflare] [3.212106138s] [Cloudflare,HSTS,HTTP/3]

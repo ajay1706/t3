@@ -1,0 +1,14 @@
+[+] Batch started: Wed Dec 23 03:30:10 UTC 2026
+[+] Run ID: 51236759905
+[+] Batch name: batch-03
+[+] Batch targets:
+coinex.com
+coinos.io
+coinsbee.com
+[+] Running subfinder...
+[+] Subfinder completed: Wed Dec 23 03:31:47 UTC 2026
+[+] HTTPX input count: 312
+[+] Running httpx...
+[+] httpx completed: Wed Dec 23 03:32:10 UTC 2026
+[+] httpx line count: 43
+[+] Batch completed: Wed Dec 23 03:32:10 UTC 2026
