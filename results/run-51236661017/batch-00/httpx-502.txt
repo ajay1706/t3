@@ -1,0 +1,5 @@
+https://bridge.sui.testnet.aftermath.finance [502] [] [568] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [57.128.64.3] [306.545165ms] [Nginx:1.24.0,Ubuntu]
+https://server-1.aftermath.finance [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [57.128.47.71] [305.527553ms] [Nginx:1.24.0,Ubuntu]
+https://server-4.aftermath.finance [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [57.128.64.3] [300.061291ms] [Nginx:1.24.0,Ubuntu]
+https://server-7.aftermath.finance [502] [] [568] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [51.178.134.23] [318.573737ms] [Nginx:1.18.0,Ubuntu]
+https://validator.sui.testnet.aftermath.finance [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [57.128.64.3] [305.963857ms] [Nginx:1.24.0,Ubuntu]

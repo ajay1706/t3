@@ -1,0 +1,5 @@
+https://docs.aevo.xyz [307] [https://www.aevo.xyz/docs/] [15] [cloudflare] [172.64.147.209] [cloudflare] [84.758854ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [104.26.6.96] [cloudflare] [229.468138ms] [Cloudflare,HSTS]
+http://server-18.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [nginx/1.31.9] [57.129.36.239] [199.732339ms] [HSTS,Nginx:1.31.9]
+https://testnet.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [104.26.7.96] [cloudflare] [219.039196ms] [Cloudflare]
+https://www.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [104.26.7.96] [cloudflare] [237.158033ms] [Cloudflare,HSTS]
