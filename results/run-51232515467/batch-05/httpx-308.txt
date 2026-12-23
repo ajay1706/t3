@@ -1,0 +1,1 @@
+https://freedomwallet.com [308] [https://www.freedomwallet.com/] [15] [Vercel] [216.150.1.193] [195.034945ms] [HSTS,Vercel]
