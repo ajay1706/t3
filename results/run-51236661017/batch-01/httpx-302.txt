@@ -1,0 +1,5 @@
+http://autodiscover.apex.exchange [302] [https://autodiscover-service.mail.us-east-1.awsapps.com:443/] [110] [302 Found] [awselb/2.0] [34.192.177.253] [4.014248ms] [Amazon ELB,Amazon Web Services]
+https://asterdex.com [302] [https://www.asterdex.com/] [138] [302 Found] [] [3.170.42.34] [cloudfront] [572.769258ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://docs.asterdex.com [302] [https://docs.asterdexcorp.com/] [138] [302 Found] [] [3.170.42.34] [cloudfront] [119.497371ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://go.arcus.xyz [302] [https://arcus.xyz] [0] [] [52.6.84.124] [168.380273ms] [HSTS]
+https://news.apex.exchange [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=news.apex.exchange] [116] [nginx] [67.199.248.12] [3.105912745s] [HSTS,HTTP/3,Nginx]
