@@ -1,0 +1,12 @@
+[+] Batch started: Thu Dec 24 10:07:50 UTC 2026
+[+] Run ID: 51562019007
+[+] Batch name: batch-00
+[+] Batch targets:
+arweave.net
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 24 10:08:46 UTC 2026
+[+] HTTPX input count: 13604
+[+] Running httpx...
+[+] httpx completed: Thu Dec 24 10:22:04 UTC 2026
+[+] httpx line count: 12090
+[+] Batch completed: Thu Dec 24 10:22:04 UTC 2026
