@@ -1,0 +1,3 @@
+https://message-api.staging.hellominds.ai [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [54.116.157.205] [759.118963ms] [Amazon ELB,Amazon Web Services]
+https://onboarding-api.hellominds.ai [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [18.180.223.124] [651.824283ms] [Amazon ELB,Amazon Web Services]
+https://portal.aurex.capital [503] [] [99] [Vercel] [216.150.1.1] [43.085872ms] [HSTS,Vercel]
