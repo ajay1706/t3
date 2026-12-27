@@ -1,0 +1,3 @@
+https://trade.vestmarkets.com [307] [https://next.vestmarkets.com/] [15] [Vercel] [64.239.123.1] [237.825682ms] [HSTS,Vercel]
+https://vestmarkets.com [307] [https://www.vestmarkets.com/] [15] [Vercel] [64.239.109.1] [268.792626ms] [HSTS,Vercel]
+https://alpha.vestmarkets.com [307] [https://trade.vestmarkets.com/] [15] [Vercel] [64.239.109.193] [285.191213ms] [HSTS,Vercel]

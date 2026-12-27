@@ -1,0 +1,2 @@
+https://api.vanta.exchange [500] [] [96] [Vercel] [216.198.79.195] [1.505629111s] [HSTS,Vercel]
+https://apiv2.vanta.exchange [500] [] [96] [Vercel] [216.198.79.3] [1.557877575s] [HSTS,Vercel]
