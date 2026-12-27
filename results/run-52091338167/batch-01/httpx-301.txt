@@ -1,0 +1,2 @@
+http://api.somo-codex.somo.xyz [301] [https://api.somo-codex.somo.xyz:443/] [0] [cloudflare] [104.21.56.191] [cloudflare] [52.019419ms] [Cloudflare,HTTP/3]
+https://www.otim.com [301] [https://otim.com/] [15] [Vercel] [216.150.16.129] [72.04159ms] [HSTS,Vercel]

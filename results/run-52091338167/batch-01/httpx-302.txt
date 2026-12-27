@@ -1,0 +1,3 @@
+https://api.taptap.somo.xyz [302] [https://tap.somo.xyz/] [143] [302 Found] [cloudflare] [104.21.56.191] [cloudflare] [117.416603ms] [Cloudflare]
+https://app-staging.otim.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapp-staging.otim.com%2F&nonce=7c5bcea76117502939d037a9a7119f0de5a49e3a382a86ebd65efc66fdefffea] [263] [Vercel] [216.150.16.1] [247.661338ms] [HSTS,Vercel]
+https://pay-staging.otim.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fpay-staging.otim.com%2F&nonce=5abdd2eb43694a2f81f69ac9349802d75bcb509c053d37da5c3ae024e5fc2886] [263] [Vercel] [216.150.1.1] [198.441529ms] [HSTS,Vercel]
