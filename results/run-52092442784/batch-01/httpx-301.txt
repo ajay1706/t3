@@ -1,0 +1,3 @@
+https://www.hibachi.xyz [301] [https://hibachi.xyz/] [167] [301 Moved Permanently] [cloudflare] [104.18.5.102] [cloudflare] [84.895075ms] [Cloudflare,HSTS]
+https://support.hibachi.xyz [301] [https://support.hibachi.xyz/portal/en/newticket] [0] [ZGS] [204.141.42.74] [170.599644ms] [HSTS,Java]
+https://www.furnaceinfra.com [301] [https://furnaceinfra.com/] [0] [cloudflare] [185.158.133.1] [355.647985ms] [Cloudflare,Cloudflare Bot Management,HSTS]
