@@ -1,0 +1,7 @@
+https://www.takeprofittrader.com [308] [https://takeprofittrader.com/] [1283] [308 Permanent Redirect] [cloudflare] [104.18.16.195] [cloudflare] [31.495734ms] [Cloudflare]
+https://www.myfundedfutures.com [308] [https://myfundedfutures.com/] [0] [cloudflare] [104.18.1.14] [cloudflare] [33.998594ms] [Cloudflare,HSTS,HTTP/3]
+http://www.traefik-dev.takeprofittrader.com [308] [https://*.takeprofittrader.com/www.traefik-dev] [1283] [308 Permanent Redirect] [cloudflare] [104.18.17.195] [cloudflare] [11.481455ms] [Cloudflare]
+http://www.platform.takeprofittrader.com [308] [https://*.takeprofittrader.com/www.platform] [1283] [308 Permanent Redirect] [cloudflare] [104.18.17.195] [cloudflare] [16.795585ms] [Cloudflare]
+http://www.ssr.takeprofittrader.com [308] [https://*.takeprofittrader.com/www.ssr] [1283] [308 Permanent Redirect] [cloudflare] [104.18.16.195] [cloudflare] [13.159445ms] [Cloudflare]
+http://www.portainer-dev.takeprofittrader.com [308] [https://*.takeprofittrader.com/www.portainer-dev] [1283] [308 Permanent Redirect] [cloudflare] [104.18.17.195] [cloudflare] [10.898028ms] [Cloudflare]
+http://www.wildcard.takeprofittrader.com [308] [https://*.takeprofittrader.com/www.wildcard] [1283] [308 Permanent Redirect] [cloudflare] [104.18.17.195] [cloudflare] [12.81511ms] [Cloudflare]

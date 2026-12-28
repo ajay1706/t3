@@ -1,0 +1,2 @@
+https://dashboard.lucidtrading.com [301] [https://dash.lucidtrading.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.4.31] [cloudflare] [49.573864ms] [Cloudflare,HTTP/3]
+http://autodiscover.lucidtrading.com [301] [https://autodiscover.lucidtrading.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.111.120] [3.744384ms] [Microsoft HTTPAPI:2.0]
