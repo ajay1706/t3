@@ -1,0 +1,6 @@
+https://pricing.fortraders.com [200] [] [8534] [ForTraders Pricing Admin] [cloudflare] [104.26.9.42] [cloudflare] [115.269621ms] [Cloudflare,jsDelivr]
+https://ffnperps.com [200] [] [38052] [FFN Perps | 134 markets. No closing bell.] [CloudFront] [3.169.149.82] [cloudfront] [135.426028ms] [Amazon CloudFront,Amazon Web Services,Google Tag Manager,HSTS,HTTP/3]
+https://ctrader.fortraders.com [200] [] [5288] [For Traders cTrader | Open Trading Platform] [nginx/1.31.9] [140.238.93.51] [378.613636ms] [Express,HSTS,Nginx:1.31.9,Node.js]
+https://predictions.fortraders.com [200] [] [80010] [Prediction Markets Prop Trading – Get Funded with For Traders] [cloudflare] [104.26.8.42] [cloudflare] [526.244206ms] [Cloudflare,HSTS,Next.js,Node.js,React,Webpack]
+https://fortraders.com [200] [] [2085099] [For Traders | Prop Trading Firm | Funded Accounts up to $200K] [cloudflare] [104.26.9.42] [cloudflare] [644.817089ms] [Cloudflare,CookieYes,HSTS,Next.js,Node.js,React,Webpack]
+https://id-ctrader.fortraders.com [200] [] [115750] [cTrader ID account] [nginx] [3.33.211.206] [1.384937644s] [Laravel,Nginx,PHP,reCAPTCHA]
