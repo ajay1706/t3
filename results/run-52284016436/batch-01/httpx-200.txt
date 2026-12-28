@@ -1,0 +1,1 @@
+https://refractfunding.com [200] [] [53250] [Prop Firm for Kalshi & Polymarket Traders | Refract Funding] [Vercel] [64.29.17.194] [232.429417ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
