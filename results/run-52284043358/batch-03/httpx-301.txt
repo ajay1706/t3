@@ -1,0 +1,5 @@
+https://app.tickticktrader.com [301] [https://app.tickticktrader.com/login] [167] [301 Moved Permanently] [cloudflare] [172.67.156.162] [cloudflare] [36.312876ms] [Cloudflare,HTTP/3]
+http://em961694.tickticktrader.com [301] [https://return.smtp2go.net] [61] [] [170.187.131.209] [182.940875ms] [HSTS]
+https://shop.topstep.com [301] [https://merch.topstep.com/] [0] [cloudflare] [23.227.38.74] [126.317943ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://tradeday.com [301] [https://www.tradeday.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [91.843122ms] [Cloudflare,HSTS,HTTP/3]
+https://topstep.com [301] [https://www.topstep.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [111.165702ms] [Cloudflare,HTTP/3]

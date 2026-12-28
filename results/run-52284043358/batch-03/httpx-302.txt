@@ -1,0 +1,6 @@
+https://go.topstep.com [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=go.topstep.com] [112] [nginx] [67.199.248.12] [67.849622ms] [HSTS,HTTP/3,Nginx]
+https://help.topstep.com [302] [https://help.topstep.com/en/] [0] [] [3.167.37.39] [cloudfront] [91.242128ms] [Amazon CloudFront,Amazon Web Services]
+https://intranet.topstep.com [302] [https://accounts.google.com/ServiceLogin?service=wise&passive=1209600&osid=1&continue=https://sites.google.com/topstep.com/intranet&followup=https://sites.google.com/topstep.com/intranet] [0] [ESF] [172.253.115.121] [google] [140.426178ms]
+https://smart.topstep.com [302] [https://www.opensense.com/] [42] [] [147.135.31.233] [148.722909ms]
+https://team.topstep.com [302] [https://accounts.google.com/ServiceLogin?service=wise&passive=1209600&osid=1&continue=https://sites.google.com/topstep.com/intranet&followup=https://sites.google.com/topstep.com/intranet] [0] [ESF] [142.251.179.121] [google] [123.358473ms]
+https://lms-members.tradeday.com [302] [https://members.tradeday.com/login] [0] [Apache] [35.190.18.245] [591.610256ms] [Apache HTTP Server,Google Cloud,Google Cloud CDN,HTTP/3,PHP]
