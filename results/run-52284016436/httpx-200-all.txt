@@ -1,0 +1,7 @@
+https://design.fundingpredicts.com [200] [] [16573] [Funding Predicts] [cloudflare] [104.26.11.89] [cloudflare] [385.387339ms] [Cloudflare,Cloudflare Browser Insights,HSTS,Vercel]
+https://fundingpredicts.com [200] [] [98876] [Funding Predicts — Prediction Market Prop Firm] [cloudflare] [172.67.69.96] [cloudflare] [365.76197ms] [C3.js,Cloudflare,Cloudflare Browser Insights,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://predicts.fund [200] [] [3044] [Predicts.fund — Capital for predictors] [cloudflare] [185.41.148.202] [587.37444ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://prop.market [200] [] [168426] [PropMarket | The World's First Prediction Market Prop Firm] [cloudflare] [104.21.67.69] [cloudflare] [253.921356ms] [Cloudflare,Cloudflare Browser Insights,Google Font API,Google Hosted Libraries,HSTS,HTTP/3,Vercel,Vercel Analytics,Vercel Speed Insights,Webflow,jQuery:3.5.1]
+https://refractfunding.com [200] [] [53250] [Prop Firm for Kalshi & Polymarket Traders | Refract Funding] [Vercel] [64.29.17.194] [232.429417ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://sync.fundingpredicts.com [200] [] [64] [cloudflare] [104.26.10.89] [cloudflare] [338.546801ms] [Cloudflare]
+https://www.prop.market [200] [] [168426] [PropMarket | The World's First Prediction Market Prop Firm] [cloudflare] [104.21.67.69] [cloudflare] [374.641267ms] [Cloudflare,Cloudflare Browser Insights,Google Font API,Google Hosted Libraries,HSTS,HTTP/3,Vercel,Vercel Analytics,Vercel Speed Insights,Webflow,jQuery:3.5.1]
