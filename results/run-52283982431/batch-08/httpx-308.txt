@@ -1,0 +1,2 @@
+https://propr.xyz [308] [https://www.propr.xyz/] [15] [cloudflare] [104.26.2.227] [cloudflare] [59.780233ms] [Cloudflare,HSTS,Vercel]
+https://www.myfundedperpetuals.com [308] [https://myfundedperpetuals.com/] [15] [cloudflare] [104.20.32.105] [cloudflare] [116.025127ms] [Cloudflare,HSTS,Vercel]
