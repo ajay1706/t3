@@ -1,0 +1,2 @@
+https://goatfundedtrader.com [308] [https://www.goatfundedtrader.com/] [15] [Vercel] [216.150.1.193] [140.513774ms] [HSTS,Vercel]
+https://rebelsfunding.com [308] [https://www.rebelsfunding.com/] [169] [308 Permanent Redirect] [cloudflare] [172.66.41.20] [cloudflare] [60.918374ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,6 @@
+https://email.rebelsfunding.com [404] [] [19] [] [34.111.99.212] [465.284739ms]
+https://dash.goatfundedtrader.com [404] [] [107] [cloudflare] [172.66.41.5] [cloudflare] [549.716181ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://adm.goatfundedtrader.com [404] [] [107] [cloudflare] [172.66.42.251] [cloudflare] [552.394976ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://go.goatfundedtrader.com [404] [] [85] [Not Found] [Caddy cloudflare] [37.16.18.176] [502.237887ms] [Cloudflare,HTTP/3]
+https://predictions.goatfundedtrader.com [404] [] [612] [Not available] [cloudflare] [172.66.42.251] [cloudflare] [371.186943ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://predicitions.goatfundedtrader.com [404] [] [612] [Not available] [cloudflare] [172.66.42.251] [cloudflare] [610.660578ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

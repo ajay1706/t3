@@ -1,0 +1,4 @@
+https://breakpoint.rebelsfunding.com [302] [https://www.rebelsfunding.com/breakpoint-live/] [0] [cloudflare] [185.158.133.1] [444.133964ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://paylater.goatfundedtrader.com [302] [https://paylater.goatfundedtrader.com/cart/] [0] [cloudflare] [172.66.41.5] [cloudflare] [383.881261ms] [Cloudflare,HTTP/3,PHP]
+https://stride.goatfundedtrader.com [302] [https://app.goatfundedtrader.com/checkout?storefront=goat-stride] [0] [cloudflare] [172.66.42.251] [cloudflare] [304.80039ms] [Cloudflare,HTTP/3,PHP]
+https://start.goatfundedtrader.com [302] [https://app.goatfundedtrader.com/checkout?storefront=start-goat] [0] [cloudflare] [172.66.41.5] [cloudflare] [552.814601ms] [Cloudflare,HTTP/3,PHP]
