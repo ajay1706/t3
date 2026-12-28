@@ -1,0 +1,14 @@
+[+] Batch started: Mon Dec 28 11:23:31 UTC 2026
+[+] Run ID: 52284057301
+[+] Batch name: batch-02
+[+] Batch targets:
+perpsmatch.com
+pickapropfirm.com
+prop.compare
+[+] Running subfinder...
+[+] Subfinder completed: Mon Dec 28 11:26:33 UTC 2026
+[+] HTTPX input count: 11
+[+] Running httpx...
+[+] httpx completed: Mon Dec 28 11:26:35 UTC 2026
+[+] httpx line count: 7
+[+] Batch completed: Mon Dec 28 11:26:35 UTC 2026
