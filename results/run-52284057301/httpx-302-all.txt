@@ -1,0 +1,2 @@
+https://help.propfirmmatch.com [302] [https://help.propfirmmatch.com/en/] [0] [cloudflare] [172.66.42.209] [cloudflare] [418.028729ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://intel.pickapropfirm.com [302] [https://intel.pickapropfirm.com/reports] [0] [cloudflare] [172.67.141.219] [cloudflare] [285.60932ms] [Cloudflare,HSTS,HTTP/3]
