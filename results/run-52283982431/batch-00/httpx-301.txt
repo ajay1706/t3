@@ -1,0 +1,7 @@
+https://bitfunded.com [301] [https://www.bitfunded.com/] [0] [] [138.113.149.170] [wangsu] [720.014188ms] [Envoy,HSTS]
+http://start.aquafunded.com [301] [https://start.aquafunded.com/] [162] [301 Moved Permanently] [nginx] [44.229.220.222] [88.307815ms] [Nginx]
+https://webtrading.aquafunded.com [301] [https://webtrading.aquafunded.com/terminal] [0] [cloudflare] [172.67.177.124] [cloudflare] [644.225013ms] [Cloudflare,HTTP/3]
+https://trader.bitfunded.com [301] [https://trader.bitfunded.com/client/] [0] [] [174.35.100.116] [775.94436ms] [Envoy,HSTS]
+http://www.new.aquafunded.com [301] [https://www.new.aquafunded.com/] [534] [301 Moved Permanently] [cloudflare] [198.202.211.1] [49.86001ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.bitfrog.io [301] [https://bitfrog.io:443/] [134] [301 Moved Permanently] [awselb/2.0] [43.159.106.245] [2.172754202s] [Amazon ELB,Amazon Web Services]
+http://dashboard.aquafunded.com [301] [https://dashboard.aquafunded.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.75.143] [cloudflare] [55.515415ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

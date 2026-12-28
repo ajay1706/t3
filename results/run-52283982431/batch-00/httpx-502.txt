@@ -1,0 +1,1 @@
+https://apis.aquafunded.com [502] [] [559] [502 Bad Gateway] [nginx/1.28.0] [34.236.59.217] [4.323170358s] [Nginx:1.28.0]

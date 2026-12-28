@@ -1,0 +1,5 @@
+https://help.aquafunded.com [302] [http://help.aquafunded.com/en/] [0] [cloudflare] [104.21.75.143] [cloudflare] [385.442718ms] [Cloudflare,HTTP/3]
+https://forms.bitfunded.com [302] [https://forms.bitfunded.com/login.jsp] [0] [ZGS] [204.141.42.199] [409.04558ms] [HSTS]
+https://affiliates.aquafunded.com [302] [https://affiliates.aquafunded.com/inactive] [0] [nginx/1.22.1] [98.90.85.114] [422.04612ms] [HSTS,Nginx:1.22.1]
+https://guntercheckout.aquafunded.com [302] [https://guntercheckout.aquafunded.com/cart/] [0] [cloudflare] [172.67.177.124] [cloudflare] [482.968203ms] [Cloudflare,HTTP/3,PHP]
+https://checkout.aquafunded.com [302] [https://checkout.aquafunded.com/] [0] [cloudflare] [104.21.75.143] [cloudflare] [769.557559ms] [Cloudflare,HTTP/3,PHP]
