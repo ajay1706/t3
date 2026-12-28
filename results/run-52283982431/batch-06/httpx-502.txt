@@ -1,0 +1,2 @@
+https://exchange.test.hashhedge.com [502] [] [552] [502 Bad Gateway] [nginx] [87.239.109.136] [770.456962ms] [Nginx]
+https://business-logic.test.hashhedge.com [502] [] [150] [502 Bad Gateway] [nginx] [87.239.109.136] [847.835342ms] [Nginx]
