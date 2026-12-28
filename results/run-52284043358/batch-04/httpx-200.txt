@@ -1,0 +1,8 @@
+https://dash.tradeify.co [200] [] [1610] [Tradeify Executive Dashboard] [Vercel] [216.150.1.129] [236.052593ms] [HSTS,Vercel]
+https://merch.tradeify.co [200] [] [271068] [Tradeify] [] [34.117.223.165] [217.969825ms] [Google Cloud,Google Cloud CDN,Google Tag Manager,HSTS,HTTP/3,Stripe,reCAPTCHA]
+https://brand.tradeify.co [200] [] [25062] [Tradeify Brand Guidelines] [Vercel] [216.150.16.1] [236.250444ms] [HSTS,Vercel]
+https://fraud.tradeify.co [200] [] [413] [Tradeify Anti Fraud Platform] [Vercel] [216.150.1.193] [252.843662ms] [HSTS,Vercel]
+https://t.tradeify.co [200] [] [0] [nginx] [52.205.62.94] [193.447152ms] [Nginx]
+https://tradeify.co [200] [] [746823] [Best Futures Prop Firm - Instant Funding & Daily Payouts Plans] [cloudflare] [198.202.211.1] [150.59453ms] [Bootstrap:5,Cloudflare,Google Font API,Google Hosted Libraries,Google Tag Manager,HTTP/3,React,Slick:1.8.1,Trustpilot,Unpkg,cdnjs,jQuery:3.5.1,jsDelivr]
+https://ttvchatcontrol.tradeify.co [200] [] [350283] [TradeifyTV Chat Control] [Caddy uvicorn] [52.5.93.74] [415.780822ms] [HTTP/3,Python,Uvicorn,YouTube]
+https://xmas.tradeify.co [200] [] [436800] [Brett's 25 Days of Christmas] [AmazonS3] [13.32.115.105] [cloudfront] [390.394134ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3,Three.js]

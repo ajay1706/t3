@@ -1,0 +1,2 @@
+https://checkout.tradeify.co [302] [https://checkout.tradeify.co/password] [0] [cloudflare] [23.227.38.74] [208.950007ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://ptl.tradeify.co [302] [https://tradeify.co/] [0] [CloudFront] [18.245.124.119] [cloudfront] [361.075732ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
