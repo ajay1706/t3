@@ -1,0 +1,12 @@
+assets.tradovault.com
+auth.tradovault.com
+link.tradovault.com
+master.tradovault.com
+r.hello.tradovault.com
+trade.tradovault.com
+tradovault.com
+www.assets.tradovault.com
+www.auth.tradovault.com
+www.master.tradovault.com
+www.trade.tradovault.com
+www.tradovault.com
