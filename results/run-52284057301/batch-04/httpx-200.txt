@@ -1,0 +1,3 @@
+https://www.propvitals.com [200] [] [24588] [PropVitals — vital signs for prop firms] [cloudflare] [104.21.66.18] [cloudflare] [115.915105ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://propfirmvs.com [200] [] [113010] [Prop Firm Comparison 2026: 91 Firms, Real Costs & Rules] [cloudflare] [104.21.37.246] [cloudflare] [471.272351ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://propmarketcap.io [200] [] [318172] [Рейтинг проп-компаний 2026: отзывы и промокоды | PropMarketCap] [nginx] [176.116.0.231] [1.041649777s] [HSTS,HTTP/3,Nginx]
