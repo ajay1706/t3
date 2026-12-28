@@ -1,0 +1,2 @@
+https://academy.ftmo.com [307] [/en] [3] [cloudflare] [104.18.11.249] [cloudflare] [205.577416ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://go.driftfund.io [307] [https://www.driftfund.io/] [15] [cloudflare] [104.21.4.90] [cloudflare] [274.222992ms] [Cloudflare,HSTS,HTTP/3,Vercel]
