@@ -1,0 +1,4 @@
+https://app.tradeifyperps.co [307] [/perps] [6] [] [3.165.160.106] [cloudfront] [235.432943ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://admin.tradeifyperps.co [307] [/auth/login/] [12] [] [3.169.173.26] [cloudfront] [271.699513ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://staging-app.tradeifyperps.co [307] [/perps] [6] [] [52.85.129.105] [cloudfront] [3.211310655s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://staging-admin.tradeifyperps.co [307] [/auth/login/] [12] [] [3.163.24.29] [cloudfront] [4.882636389s] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
