@@ -1,0 +1,4 @@
+http://autodiscover.cointracts.com [301] [https://autodiscover.cointracts.com/] [0] [Microsoft-HTTPAPI/2.0] [40.99.227.168] [3.326438ms] [Microsoft HTTPAPI:2.0]
+https://cointracts.com [301] [https://www.cointracts.com/] [0] [] [14.0.56.106] [cdnetworks] [1.286626382s] [Envoy,HSTS]
+https://mt5.cryptofundtrader.com [301] [https://mt5.cryptofundtrader.com/terminal] [0] [nginx] [57.129.64.108] [592.888907ms] [HSTS,Nginx]
+https://www.cryptofundtrader.com [301] [https://cryptofundtrader.com/] [162] [301 Moved Permanently] [Sucuri/Cloudproxy] [192.124.249.188] [557.701766ms] [HSTS,HTTP/3,Sucuri]
