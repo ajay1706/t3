@@ -1,0 +1,3 @@
+https://ftmperps.com [308] [https://www.ftmperps.com/] [15] [Vercel] [216.150.1.1] [98.476642ms] [HSTS,Vercel]
+https://beta.foxify.trade [308] [https://app.foxify.trade/] [15] [Vercel] [216.150.1.129] [138.103368ms] [HSTS,Vercel]
+https://v3o.foxify.trade [308] [https://app.foxify.trade/] [15] [Vercel] [216.150.16.129] [149.868645ms] [HSTS,Vercel]

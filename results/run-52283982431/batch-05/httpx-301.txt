@@ -1,0 +1,2 @@
+https://foxify.trade [301] [https://www.foxify.trade] [59] [ip-10-124-5-154.us-west-2.compute.internal] [3.33.251.168] [194.719211ms]
+https://www.fundex.trading [301] [https://fundex.trading/] [0] [Caddy] [209.38.109.156] [585.07242ms] [Caddy,HTTP/3]

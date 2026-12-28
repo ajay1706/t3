@@ -1,0 +1,5 @@
+https://legacy.foxify.trade [307] [/en/staking] [15] [Vercel] [216.150.16.129] [359.983274ms] [HSTS,Vercel]
+https://perptools.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.129] [843.646468ms] [HSTS,Vercel]
+https://kodiak.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.1.193] [919.380219ms] [HSTS,Vercel]
+https://staging.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.193] [1.072619886s] [HSTS,Vercel]
+https://what.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.1.193] [955.931774ms] [HSTS,Vercel]
