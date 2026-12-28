@@ -1,0 +1,2 @@
+http://autodiscover.velotrade.com [301] [https://autodiscover.velotrade.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.72] [2.881103ms] [Microsoft HTTPAPI:2.0]
+https://www.velotrade.com [301] [https://velotrade.com/] [37] [Netlify] [75.2.60.5] [223.154584ms] [HSTS,Netlify]

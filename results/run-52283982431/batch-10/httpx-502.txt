@@ -1,0 +1,2 @@
+https://miner.devnet.vantatrading.io [502] [] [332] [502 Server Error] [] [136.110.233.24] [268.112722ms] [HTTP/3]
+https://validator.devnet.vantatrading.io [502] [] [332] [502 Server Error] [] [136.110.233.24] [160.26572ms] [HTTP/3]
