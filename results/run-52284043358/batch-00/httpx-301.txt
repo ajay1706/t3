@@ -1,0 +1,5 @@
+http://autodiscover.apextraderfunding.com [301] [https://autodiscover.apextraderfunding.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.40] [25.514878ms] [Microsoft HTTPAPI:2.0]
+http://autodiscover.test.apextraderfunding.com [301] [https://autodiscover.test.apextraderfunding.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.121.24] [26.638106ms] [Microsoft HTTPAPI:2.0]
+http://autodiscover.blusky.pro [301] [https://autodiscover.blusky.pro/] [0] [Microsoft-HTTPAPI/2.0] [52.96.164.248] [25.135094ms] [Microsoft HTTPAPI:2.0]
+https://www.apextraderfunding.com [301] [https://apextraderfunding.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.150.63] [cloudflare] [73.313922ms] [Cloudflare]
+https://www.bulenox.com [301] [https://bulenox.com/] [162] [301 Moved Permanently] [cloudflare] [172.67.74.66] [cloudflare] [264.902396ms] [Cloudflare,HSTS]
