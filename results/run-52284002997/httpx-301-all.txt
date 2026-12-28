@@ -1,0 +1,2 @@
+https://www.myblockfirm.com [301] [https://myblockfirm.com/] [178] [301 Moved Permanently] [cloudflare] [104.21.16.1] [cloudflare] [132.376224ms] [Cloudflare,HSTS,HTTP/3]
+https://www.solanafunded.com [301] [https://solanafunded.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [131.178344ms] [Cloudflare,HSTS,HTTP/3]
