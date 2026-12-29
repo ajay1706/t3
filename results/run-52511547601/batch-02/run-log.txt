@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 11:34:12 UTC 2026
+[+] Run ID: 52511547601
+[+] Batch name: batch-02
+[+] Batch targets:
+circle.com
+conduitpay.com
+dinari.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 11:35:44 UTC 2026
+[+] HTTPX input count: 443
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 11:36:24 UTC 2026
+[+] httpx line count: 141
+[+] Batch completed: Tue Dec 29 11:36:24 UTC 2026
