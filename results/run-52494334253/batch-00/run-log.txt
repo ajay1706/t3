@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 09:48:35 UTC 2026
+[+] Run ID: 52494334253
+[+] Batch name: batch-00
+[+] Batch targets:
+aquaperps.com
+capitalmintmarkets.com
+cryptocoinprop.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 09:50:26 UTC 2026
+[+] HTTPX input count: 27
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 09:50:29 UTC 2026
+[+] httpx line count: 26
+[+] Batch completed: Tue Dec 29 09:50:29 UTC 2026

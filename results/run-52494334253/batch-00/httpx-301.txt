@@ -1,0 +1,3 @@
+https://app.aquaperps.com [301] [https://www.aquaperps.com/] [15] [Vercel] [216.150.16.1] [221.372705ms] [HSTS,Vercel]
+https://api.aquaperps.com [301] [https://www.aquaperps.com/] [15] [Vercel] [216.150.1.129] [348.928209ms] [HSTS,Vercel]
+https://www.cryptocoinprop.com [301] [https://cryptocoinprop.com/] [0] [Caddy] [156.67.101.160] [510.512573ms] [Caddy,HTTP/3]

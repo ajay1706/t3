@@ -1,0 +1,4 @@
+https://trade.aquaperps.com [307] [https://app.aquaperps.com/trade] [15] [Vercel] [216.150.1.1] [322.638402ms] [HSTS,Vercel]
+https://partners.aquaperps.com [307] [https://docs.aquaperps.com/referrals] [15] [Vercel] [216.150.1.1] [349.80079ms] [HSTS,Vercel]
+https://status.aquaperps.com [307] [https://app.aquaperps.com/status] [15] [Vercel] [216.150.16.193] [396.478152ms] [HSTS,Vercel]
+https://beta.aquaperps.com [307] [https://www.aquaperps.com/] [15] [Vercel] [216.150.1.193] [789.146919ms] [HSTS,Vercel]
