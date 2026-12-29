@@ -1,0 +1,8 @@
+https://crossmint.com [308] [https://www.crossmint.com/] [835] [308 Permanent Redirect] [cloudflare] [172.66.40.137] [cloudflare] [66.338813ms] [Cloudflare,HSTS,HTTP/3]
+https://account.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.1.193] [129.709377ms] [HSTS,Vercel]
+https://demo.crossmint.com [308] [https://staging.crossmint.com/collections/demo/drop] [835] [308 Permanent Redirect] [cloudflare] [172.66.40.137] [cloudflare] [70.479171ms] [Cloudflare,HSTS,HTTP/3]
+https://derive.xyz [308] [https://www.derive.xyz/] [59] [Framer/e134670] [31.43.160.6] [53.010968ms] [Framer Sites,HSTS,HTTP/3,React]
+https://drv.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.16.129] [97.068639ms] [HSTS,Vercel]
+https://legacy.derive.xyz [308] [https://app.derive.xyz/] [15] [Vercel] [216.150.16.129] [80.433399ms] [HSTS,Vercel]
+https://playground.crossmint.com [308] [https://www.crossmint.com/quickstarts] [15] [Vercel] [76.76.21.142] [200.823922ms] [HSTS,Vercel]
+https://staging.crossmint.com [308] [https://www.crossmint.com/] [0] [cloudflare] [172.66.43.119] [cloudflare] [69.743204ms] [Cloudflare,HSTS,HTTP/3]
