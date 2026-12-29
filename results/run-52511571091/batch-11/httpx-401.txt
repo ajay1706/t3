@@ -1,0 +1,4 @@
+https://prometheus.us.mainnet.walletconnect.network [401] [] [13] [] [34.202.206.249] [183.550091ms] [Basic]
+https://prometheus.eu.mainnet.walletconnect.network [401] [] [13] [] [3.67.19.141] [371.031447ms] [Basic]
+https://prometheus.eu.testnet.walletconnect.network [401] [] [13] [] [18.194.93.89] [370.144249ms] [Basic]
+https://prometheus.ap.mainnet.walletconnect.network [401] [] [13] [] [13.214.44.211] [836.260262ms] [Basic]
