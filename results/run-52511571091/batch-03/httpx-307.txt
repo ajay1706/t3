@@ -1,0 +1,2 @@
+https://referral.cobo.com [307] [/login] [6] [cloudflare] [104.18.19.86] [cloudflare] [362.5894ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.copper.co [307] [https://copper.co/] [15] [Vercel] [216.150.1.1] [202.626745ms] [HSTS,Vercel]

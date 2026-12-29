@@ -1,0 +1,6 @@
+https://cobo.com [301] [https://www.cobo.com/] [0] [AmazonS3] [52.84.127.118] [cloudfront] [114.39381ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://docs.copper.co [301] [https://developer.copper.co:443/] [134] [301 Moved Permanently] [awselb/2.0] [15.197.217.190] [311.585186ms] [Amazon ELB,Amazon Web Services]
+https://help.copper.co [301] [https://copper.co:443/ecosystem/platform-connectivity] [134] [301 Moved Permanently] [awselb/2.0] [15.197.217.190] [319.729567ms] [Amazon ELB,Amazon Web Services]
+https://learning.copper.co [301] [https://learning.copper.co/learn] [166] [301 Moved Permanently] [] [18.171.89.99] [484.432201ms] [HSTS]
+http://insights.copper.co [301] [https://copper.co/insights] [61] [ip-10-123-125-70.ec2.internal] [3.33.152.147] [57.491491ms]
+https://www.dfns.co [301] [https://dfns.co/] [0] [CloudFront] [3.168.40.16] [cloudfront] [122.693319ms] [Amazon CloudFront,Amazon Web Services,HSTS]

@@ -1,0 +1,4 @@
+https://copper.co [308] [/en-us] [15] [Vercel] [216.150.1.1] [202.622433ms] [HSTS,Sanity,Sanity.io,Vercel]
+https://developer.copper.co [308] [/guides/introduction] [0] [Vercel] [66.33.60.67] [354.391155ms] [Cloudflare,HSTS,Vercel]
+https://payment.dev.cobo.com [308] [/en/options] [11] [cloudflare] [104.18.19.86] [cloudflare] [300.506832ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://payment.cobo.com [308] [/en/options] [11] [cloudflare] [104.18.18.86] [cloudflare] [366.57566ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management,HTTP/3]
