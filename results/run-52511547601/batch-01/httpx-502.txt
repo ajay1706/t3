@@ -1,0 +1,4 @@
+https://pymt.staging.bvnk.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.85.132.70] [cloudfront] [1.088173756s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://pymt.sandbox.bvnk.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.85.132.110] [cloudfront] [2.108333527s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://pymt.test.bvnk.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [65.8.20.127] [cloudfront] [7.167185714s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://pymt.bvnk.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [18.155.173.17] [cloudfront] [8.111777905s] [Amazon CloudFront,Amazon Web Services,HTTP/3]

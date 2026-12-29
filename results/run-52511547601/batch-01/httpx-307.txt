@@ -1,0 +1,4 @@
+https://app.testnet.v2.cap.app [307] [/earn] [0] [cloudflare] [104.20.24.167] [cloudflare] [197.142829ms] [Cloudflare,HSTS,HTTP/3,Render]
+https://cap.app [307] [https://www.cap.app/] [530] [307 Temporary Redirect] [cloudflare] [104.20.24.167] [cloudflare] [107.974002ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://dashboard.cap.app [307] [/sign-in] [8] [cloudflare] [172.66.163.209] [cloudflare] [232.156532ms] [Cloudflare,HSTS,HTTP/3]
+https://dashboard.beta.cap.app [307] [/sign-in] [8] [cloudflare] [104.20.24.167] [cloudflare] [255.503639ms] [Cloudflare,HSTS,HTTP/3]
