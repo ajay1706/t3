@@ -1,0 +1,3 @@
+https://www.fundedsquad.com [301] [https://fundedsquad.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [226.076143ms] [Cloudflare,HSTS,HTTP/3]
+https://fundingalphax.com [301] [https://www.fundingalphax.com/] [545] [301 Moved Permanently] [cloudflare] [172.67.148.71] [cloudflare] [883.952439ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://checkout.fundedsquad.com [301] [https://fundedsquad.com] [0] [cloudflare] [104.21.77.95] [cloudflare] [1.35990356s] [Cloudflare,HSTS,LiteSpeed,LiteSpeed Cache,Litespeed Cache]
