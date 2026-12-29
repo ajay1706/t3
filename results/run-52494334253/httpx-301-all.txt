@@ -1,0 +1,8 @@
+http://staging.pinexperps.com [301] [https://staging.pinexperps.com/] [327] [301 Moved Permanently] [Apache/2.4.58 (Ubuntu)] [134.209.207.3] [173.930517ms] [Apache HTTP Server:2.4.58,Ubuntu]
+https://api.aquaperps.com [301] [https://www.aquaperps.com/] [15] [Vercel] [216.150.1.129] [348.928209ms] [HSTS,Vercel]
+https://app.aquaperps.com [301] [https://www.aquaperps.com/] [15] [Vercel] [216.150.16.1] [221.372705ms] [HSTS,Vercel]
+https://checkout.fundedsquad.com [301] [https://fundedsquad.com] [0] [cloudflare] [104.21.77.95] [cloudflare] [1.35990356s] [Cloudflare,HSTS,LiteSpeed,LiteSpeed Cache,Litespeed Cache]
+https://fundingalphax.com [301] [https://www.fundingalphax.com/] [545] [301 Moved Permanently] [cloudflare] [172.67.148.71] [cloudflare] [883.952439ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://pinexperps.com [301] [https://www.pinexperps.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [100.45291ms] [Cloudflare,HSTS,HTTP/3]
+https://www.cryptocoinprop.com [301] [https://cryptocoinprop.com/] [0] [Caddy] [156.67.101.160] [510.512573ms] [Caddy,HTTP/3]
+https://www.fundedsquad.com [301] [https://fundedsquad.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [226.076143ms] [Cloudflare,HSTS,HTTP/3]

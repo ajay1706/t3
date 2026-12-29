@@ -1,0 +1,6 @@
+https://email.fundedsquad.com [404] [] [19] [cloudflare] [172.67.206.117] [cloudflare] [218.301601ms] [Cloudflare,HSTS]
+https://img.mails.capitalmintmarkets.com [404] [] [9] [cloudflare] [104.17.157.243] [cloudflare] [614.863696ms] [Cloudflare]
+https://media.fundedsquad.com [404] [] [28264] [Not Found] [cloudflare] [104.21.77.95] [cloudflare] [241.921438ms] [Cloudflare,HSTS]
+https://r.mails.capitalmintmarkets.com [404] [] [9] [envoy] [172.246.243.82] [703.265687ms] [Envoy]
+https://url2576.pinexperps.com [404] [] [1260] [404 Not Found] [cloudflare] [104.18.33.123] [cloudflare] [186.727856ms] [Cloudflare,Cloudflare Bot Management]
+https://url9620.mail.fundedsquad.com [404] [] [1662] [404 Not Found] [cloudflare] [172.64.154.133] [cloudflare] [159.128515ms] [Cloudflare,Cloudflare Bot Management]
