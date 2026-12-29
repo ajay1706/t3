@@ -1,0 +1,4 @@
+https://wisdomtreeprime.com [403] [] [5200] [Just a moment...] [cloudflare] [172.66.43.142] [cloudflare] [98.044537ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.wisdomtreeprime.com [403] [] [5263] [Just a moment...] [cloudflare] [172.66.40.114] [cloudflare] [96.244192ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://click.mail.wisdomtreeprime.com [403] [] [1233] [403 - Forbidden: Access is denied.] [] [128.245.148.23] [231.022871ms] [HSTS]
+https://image.mail.wisdomtreeprime.com [403] [] [388] [Access Denied] [AkamaiGHost] [3.167.163.2] [cloudfront] [391.496707ms] [Amazon CloudFront,Amazon Web Services,HSTS]

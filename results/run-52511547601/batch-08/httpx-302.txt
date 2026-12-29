@@ -1,0 +1,2 @@
+https://support.wisdomtreeprime.com [302] [https://support.wisdomtreeprime.com/hc] [0] [cloudflare] [216.198.53.11] [246.244213ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://help.usual.money [302] [https://help.usual.money/en/] [0] [cloudflare] [104.20.43.137] [cloudflare] [703.93672ms] [Cloudflare,Cloudflare Bot Management,HSTS]
