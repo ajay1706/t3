@@ -1,0 +1,5 @@
+https://fcl.flowtraders.com [302] [https://fcl.flowtraders.com/login] [0] [cloudflare] [104.18.7.236] [cloudflare] [334.818299ms] [Cloudflare,HSTS,Nextcloud,PHP:8.5.14]
+https://content.gsr.io [302] [https://gsrmarkets.my.salesforce.com/0I4J60000008Phf] [0] [cloudflare] [104.21.17.160] [cloudflare] [1.475426721s] [Cloudflare,HTTP/3]
+http://go.flowtraders.com [302] [https://go.flowtraders.com/] [13140] [Sign In] [] [18.208.125.13] [65.740379ms] [Bootstrap,Prototype,Salesforce Marketing Cloud Account Engagement,jQuery Migrate:3.3.0,jQuery UI,jQuery:3.5.1]
+https://marketing.gsr.io [302] [https://www.gsr.io/] [0] [] [52.54.96.194] [123.006279ms] [Salesforce Marketing Cloud Account Engagement]
+https://reporting.gsr.io [302] [https://reporting.gsr.io/login] [0] [nginx] [3.126.48.128] [354.424595ms] [HSTS,Nginx]
