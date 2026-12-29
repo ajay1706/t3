@@ -1,0 +1,1 @@
+https://gateus-uat.flowtraders.com [307] [https://gateus-uat.flowtraders.com:5002/] [187] [307 Temporary Redirect] [] [209.148.43.21] [64.247321ms] [HSTS]
