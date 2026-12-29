@@ -1,0 +1,4 @@
+http://mail.synthetix.io [308] [https://mail.synthetix.io/] [0] [Caddy] [35.198.93.67] [188.773134ms] [Caddy]
+http://status.storm.tg [308] [https://status.storm.tg/] [0] [Caddy] [147.45.154.244] [260.781018ms] [Caddy]
+https://www.synthetix.io [308] [https://synthetix.io/] [15] [Vercel] [216.150.16.1] [64.376696ms] [HSTS,Vercel]
+https://www.storm.tg [308] [https://storm.tg] [16] [cloudflare] [172.64.80.1] [cloudflare] [425.950387ms] [Cloudflare,HTTP/3]
