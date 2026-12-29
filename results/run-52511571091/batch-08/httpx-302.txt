@@ -1,0 +1,6 @@
+https://app.subsquid.io [302] [https://cloud.sqd.dev/] [143] [302 Found] [cloudflare] [172.67.153.144] [cloudflare] [83.493408ms] [Cloudflare]
+https://grafana.infra.gc.subsquid.io [302] [/login] [29] [cloudflare] [104.21.82.52] [cloudflare] [172.561251ms] [Cloudflare,Google Cloud,Google Cloud CDN,HTTP/3]
+https://monitor.syndica.io [302] [/login] [29] [nginx/1.18.0 (Ubuntu)] [135.148.35.130] [80.631239ms] [Nginx:1.18.0,Ubuntu]
+https://network.subsquid.io [302] [https://network.sqd.dev/] [143] [302 Found] [cloudflare] [104.21.82.52] [cloudflare] [29.674265ms] [Cloudflare]
+http://phala.archive.subsquid.io [302] [https://phala.archive.subsquid.io:443/] [0] [] [34.149.211.238] [1.037309411s]
+http://optimism-mainnet.archive.subsquid.io [302] [https://optimism-mainnet.archive.subsquid.io:443/] [0] [] [34.149.211.238] [3.074798067s]
