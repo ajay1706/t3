@@ -1,0 +1,12 @@
+[+] Batch started: Tue Dec 29 11:39:32 UTC 2026
+[+] Run ID: 52511594509
+[+] Batch name: batch-07
+[+] Batch targets:
+zetachain.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 11:40:50 UTC 2026
+[+] HTTPX input count: 239
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 11:41:21 UTC 2026
+[+] httpx line count: 53
+[+] Batch completed: Tue Dec 29 11:41:21 UTC 2026

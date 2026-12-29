@@ -1,0 +1,3 @@
+https://hub.zetachain.com [307] [/migrate] [8] [cloudflare] [104.20.39.213] [cloudflare] [229.262622ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://hub.staging.zetachain.com [307] [/migrate] [8] [cloudflare] [172.66.171.147] [cloudflare] [256.730707ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://testnet.hub.zetachain.com [307] [/migrate] [8] [cloudflare] [172.66.171.147] [cloudflare] [220.192729ms] [Cloudflare,HSTS,HTTP/3,Vercel]
