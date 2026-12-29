@@ -1,0 +1,2 @@
+https://capi.coinglass.com [500] [] [42] [nginx] [65.8.180.53] [cloudfront] [122.508016ms] [Amazon CloudFront,Amazon Web Services,Nginx]
+https://fapi.coinglass.com [500] [] [42] [nginx] [65.8.180.14] [cloudfront] [133.54683ms] [Amazon CloudFront,Amazon Web Services,Nginx]
