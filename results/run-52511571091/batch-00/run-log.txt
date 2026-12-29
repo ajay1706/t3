@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 11:34:08 UTC 2026
+[+] Run ID: 52511571091
+[+] Batch name: batch-00
+[+] Batch targets:
+alchemy.com
+allium.so
+anchorage.com
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 11:35:40 UTC 2026
+[+] HTTPX input count: 715
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 11:36:21 UTC 2026
+[+] httpx line count: 435
+[+] Batch completed: Tue Dec 29 11:36:21 UTC 2026
