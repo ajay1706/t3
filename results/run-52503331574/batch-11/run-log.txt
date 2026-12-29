@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 10:50:48 UTC 2026
+[+] Run ID: 52503331574
+[+] Batch name: batch-11
+[+] Batch targets:
+relay.link
+sardine.ai
+tplus.cx
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 10:52:24 UTC 2026
+[+] HTTPX input count: 662
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 10:53:00 UTC 2026
+[+] httpx line count: 237
+[+] Batch completed: Tue Dec 29 10:53:00 UTC 2026
