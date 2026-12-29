@@ -1,0 +1,3 @@
+https://grafana.dev.platform.sei.io [302] [/login] [29] [istio-envoy] [13.59.141.178] [198.09161ms] [Envoy]
+https://grafana.prod.platform.sei.io [302] [/login] [29] [istio-envoy] [52.28.7.50] [502.304719ms] [Envoy]
+https://staging.startale.com [302] [https://pm-stg-sapp.shygoat.xyz/.pomerium/sign_in?pomerium_expiry=1798541461&pomerium_idp_id=PGpfQkemfTmT9IFhQP2Dtg19FfKhg5AbZMYcSS9wnjMD&pomerium_issued=1798541161&pomerium_redirect_uri=https%3A%2F%2Fstaging.startale.com%2F&pomerium_signature=8ULQz-anvN4yK4aBlxRNv0IM9FTGSQyKxP-1cWmYLfM%3D&pomerium_traceparent=00-20436ad6b4a494ab278afb377b89b110-f218a4e8ff31a1b0-01] [3234] [302 Found] [cloudflare] [104.20.21.4] [cloudflare] [459.077422ms] [Cloudflare,Cloudflare Browser Insights,HSTS]

@@ -1,0 +1,3 @@
+https://accounts.startale.com [403] [] [5228] [Just a moment...] [cloudflare] [172.64.153.110] [cloudflare] [98.842689ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://cdn.sei.io [403] [] [111] [AmazonS3] [18.161.135.29] [cloudfront] [415.028572ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://bond.startale.com [403] [] [1290] [日本国外からはご利用になれません] [awselb/2.0] [52.68.67.168] [598.973097ms] [Amazon ELB,Amazon Web Services]
