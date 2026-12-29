@@ -1,0 +1,7 @@
+https://auth.otc-sandbox.auros.global [302] [https://otc-sandbox.auros.global/] [55] [cloudflare] [172.64.153.85] [cloudflare] [333.682249ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://auth.otc.auros.global [302] [https://otc.auros.global/] [47] [cloudflare] [172.64.153.85] [cloudflare] [355.26677ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://support.pro.ambergroup.io [302] [https://support.pro.ambergroup.io/hc] [0] [cloudflare] [216.198.54.11] [472.007546ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://wfuat-pro.ambergroup.io [302] [https://wf-uat.whalefin.com/] [143] [302 Found] [cloudflare] [104.18.3.94] [cloudflare] [87.107655ms] [Cloudflare]
+https://wfuat-home.ambergroup.io [302] [https://wf-uat.whalefin.com/] [143] [302 Found] [cloudflare] [104.18.3.94] [cloudflare] [147.642967ms] [Cloudflare]
+https://wfuat-bk.ambergroup.io [302] [https://be-uat.whalefin.com/] [143] [302 Found] [cloudflare] [104.18.2.94] [cloudflare] [188.110828ms] [Cloudflare]
+https://wfuat-h5.ambergroup.io [302] [https://h5-uat.whalefin.com/] [143] [302 Found] [cloudflare] [104.18.3.94] [cloudflare] [338.530446ms] [Cloudflare]
