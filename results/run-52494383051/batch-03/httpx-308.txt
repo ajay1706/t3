@@ -1,0 +1,2 @@
+https://rates.exchange [308] [https://www.rates.exchange/] [15] [cloudflare] [104.18.5.95] [cloudflare] [117.636237ms] [Cloudflare,HSTS,Vercel]
+https://www.smartx.io [308] [https://smartx.io/] [15] [Vercel] [216.150.16.1] [98.959581ms] [HSTS,Vercel]

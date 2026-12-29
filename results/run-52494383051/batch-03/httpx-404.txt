@@ -1,0 +1,5 @@
+https://staging-api.rates.exchange [404] [] [62] [cloudflare] [104.18.4.95] [cloudflare] [153.076846ms] [Cloudflare,HSTS]
+https://api.rates.exchange [404] [] [62] [cloudflare] [104.18.5.95] [cloudflare] [213.250938ms] [Cloudflare,HSTS]
+https://assets.smartx.io [404] [] [28264] [Not Found] [cloudflare] [104.26.2.50] [cloudflare] [333.553884ms] [Cloudflare]
+https://static.smartx.io [404] [] [28264] [Not Found] [cloudflare] [104.26.2.50] [cloudflare] [518.962575ms] [Cloudflare]
+https://www.apiv1.smartx.io [404] [] [18] [nginx/1.24.0 (Ubuntu)] [8.216.46.60] [574.783635ms] [Nginx:1.24.0,Ubuntu]
