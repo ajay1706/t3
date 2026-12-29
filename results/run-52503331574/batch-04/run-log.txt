@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 10:43:53 UTC 2026
+[+] Run ID: 52503331574
+[+] Batch name: batch-04
+[+] Batch targets:
+fun.xyz
+gauntlet.xyz
+helius.dev
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 10:45:25 UTC 2026
+[+] HTTPX input count: 276
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 10:45:50 UTC 2026
+[+] httpx line count: 106
+[+] Batch completed: Tue Dec 29 10:45:50 UTC 2026
