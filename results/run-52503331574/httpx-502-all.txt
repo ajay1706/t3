@@ -1,0 +1,6 @@
+https://address-watcher.backpack.exchange [502] [] [122] [502 Bad Gateway] [awselb/2.0] [43.207.21.49] [688.994946ms] [Amazon ELB,Amazon Web Services]
+https://beta.app.morpho.org [502] [] [507] [ERROR: The request could not be satisfied] [CloudFront] [13.226.251.113] [cloudfront] [560.180962ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://beta.blue-api.morpho.org [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [18.154.101.59] [cloudfront] [158.169833ms] [Amazon CloudFront,Amazon Web Services]
+https://ws-subscriptions-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.242.120] [cloudfront] [1.156692159s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-public-origin-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [52.84.199.98] [cloudfront] [1.093757754s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-frontend-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.242.66] [cloudfront] [1.081675827s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
