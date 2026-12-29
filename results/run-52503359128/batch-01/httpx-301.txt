@@ -1,0 +1,7 @@
+https://faucet.sepolia.mantle.xyz [301] [https://faucet.mantle.xyz/] [15] [Vercel] [76.76.21.61] [73.426597ms] [HSTS,Vercel]
+https://faucet.testnet.mantle.xyz [301] [https://faucet.mantle.xyz/] [15] [Vercel] [66.33.60.34] [61.975474ms] [HSTS,Vercel]
+https://grid.lightspark.com [301] [https://docs.lightspark.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [34.223.126.91] [80.979305ms] [Amazon ELB,Amazon Web Services]
+https://lightspark.com [301] [https://www.lightspark.com/] [15] [Vercel] [76.76.21.21] [45.780265ms] [HSTS,Vercel]
+http://mail.lightspark.com [301] [https://mail.google.com/a/lightspark.com] [237] [301 Moved] [ghs] [142.251.219.51] [google] [18.653778ms]
+http://spread-monitor.data.corp.paradigm.co [301] [https://spread-monitor.data.corp.paradigm.co/] [167] [301 Moved Permanently] [cloudflare] [104.18.19.163] [cloudflare] [1.050131294s] [Cloudflare]
+http://tokenapprovalchecker.mantle.xyz [301] [https://tokenapprovalchecker.mantle.xyz:443/] [134] [301 Moved Permanently] [awselb/2.0] [18.139.133.40] [336.937874ms] [Amazon ELB,Amazon Web Services]

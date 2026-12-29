@@ -1,0 +1,2 @@
+https://journey.mantle.xyz [500] [] [98] [cloudflare] [172.66.145.221] [cloudflare] [112.993374ms] [Cloudflare,HSTS,Vercel]
+https://journey-qa2.mantle.xyz [500] [] [98] [cloudflare] [172.66.145.221] [cloudflare] [161.854039ms] [Cloudflare,HSTS,Vercel]
