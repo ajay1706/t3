@@ -1,0 +1,2 @@
+https://turnkey.com [301] [https://www.turnkey.com/] [17] [cloudflare] [104.18.19.128] [cloudflare] [69.372831ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://velocity.xyz [301] [https://www.velocity.xyz/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [100.059854ms] [Cloudflare,HSTS,HTTP/3]
