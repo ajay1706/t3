@@ -1,0 +1,2 @@
+https://prices.contango.xyz [500] [] [41] [] [40.180.134.82] [972.92638ms]
+https://rates.contango.xyz [500] [] [39] [] [79.125.55.88] [1.063070938s]
