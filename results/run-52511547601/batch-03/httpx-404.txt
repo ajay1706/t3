@@ -1,0 +1,6 @@
+https://fraxtal-snapshots.frax.com [404] [] [27150] [Not Found] [cloudflare] [104.20.30.192] [cloudflare] [164.254574ms] [Cloudflare]
+https://bamm-static.frax.com [404] [] [27150] [Not Found] [cloudflare] [172.66.172.84] [cloudflare] [307.912674ms] [Cloudflare]
+https://alpha.goldfinch.finance [404] [] [107] [cloudflare] [172.67.70.182] [cloudflare] [405.760324ms] [Cloudflare,HSTS,Vercel]
+https://beta.goldfinch.finance [404] [] [107] [cloudflare] [104.26.7.2] [cloudflare] [430.823737ms] [Cloudflare,HSTS,Vercel]
+https://lz-route-api.ext.frax.com [404] [] [9] [cloudflare] [104.20.30.192] [cloudflare] [224.069571ms] [Cloudflare,HTTP/3]
+https://net-test-next.frax.com [404] [] [0] [cloudflare] [104.20.30.192] [cloudflare] [274.339594ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,2 @@
+https://app.goldfinch.finance [307] [/earn] [15] [cloudflare] [104.26.6.2] [cloudflare] [159.837024ms] [Cloudflare,HSTS,Vercel]
+https://docs.goldfinch.finance [307] [https://docs.goldfinch.finance/goldfinch/] [15] [cloudflare] [172.67.70.182] [cloudflare] [306.574232ms] [Cloudflare,HSTS,Vercel]
