@@ -1,0 +1,3 @@
+https://ws-subscriptions-frontend-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.242.66] [cloudfront] [1.081675827s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-public-origin-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [52.84.199.98] [cloudfront] [1.093757754s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-direct-test.polymarket.com [502] [] [932] [ERROR: The request could not be satisfied] [] [3.161.242.120] [cloudfront] [1.156692159s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
