@@ -1,0 +1,7 @@
+https://privy.euphoria.finance [404] [] [2] [cloudflare] [104.18.24.69] [cloudflare] [72.098186ms] [Cloudflare,Cloudflare Bot Management]
+https://privy.hertzflow.xyz [404] [] [2] [cloudflare] [104.18.25.69] [cloudflare] [174.093916ms] [Cloudflare,Cloudflare Bot Management]
+https://api.fulcrom.finance [404] [] [18] [cloudflare] [104.18.14.176] [cloudflare] [204.811501ms] [Cloudflare,HSTS]
+https://info.fulcrom.finance [404] [] [139] [Error] [cloudflare] [104.18.15.176] [cloudflare] [288.856989ms] [Cloudflare,HSTS]
+https://hzlp-data-api.hertzflow.xyz [404] [] [18] [nginx/1.30.8] [18.136.151.191] [769.295292ms] [Nginx:1.30.8]
+https://api.mainnet.euphoria.finance [404] [] [245] [] [34.54.254.241] [961.166322ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://api.testnet.euphoria.finance [404] [] [245] [] [34.54.139.218] [990.234812ms] [Google Cloud,Google Cloud CDN,HTTP/3]

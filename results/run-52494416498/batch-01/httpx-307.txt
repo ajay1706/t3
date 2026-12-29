@@ -1,0 +1,2 @@
+https://testnet.hertzflow.xyz [307] [https://www.hertzflow.xyz/] [15] [Vercel] [216.150.16.193] [132.340815ms] [HSTS,Vercel]
+https://docs.fulcrom.finance [307] [https://docs.fulcrom.finance/fulcrom-finance/] [15] [cloudflare] [104.18.14.176] [cloudflare] [165.424091ms] [Cloudflare,HSTS,Vercel]

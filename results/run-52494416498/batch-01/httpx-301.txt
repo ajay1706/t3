@@ -1,0 +1,2 @@
+https://www.fulcrom.finance [301] [https://fulcrom.finance/] [167] [301 Moved Permanently] [cloudflare] [104.18.15.176] [cloudflare] [154.031813ms] [Cloudflare,HSTS]
+https://www.euphoria.finance [301] [https://euphoria.finance/] [40] [] [199.36.158.100] [284.81932ms] [Firebase,HTTP/3]
