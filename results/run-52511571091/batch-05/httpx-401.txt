@@ -1,0 +1,7 @@
+https://api.fordefi.com [401] [] [14] [envoy] [18.67.76.39] [cloudfront] [98.483816ms] [Amazon CloudFront,Amazon Web Services,Envoy]
+https://benchmark.goldsky.com [401] [] [49] [] [3.94.15.57] [70.437312ms] [Basic]
+https://apse1.benchmark.goldsky.com [401] [] [49] [] [54.254.41.58] [703.231398ms] [Basic]
+https://euc1.benchmark.goldsky.com [401] [] [49] [] [63.182.34.211] [1.317590421s] [Basic]
+https://robinhood-nitro-lat-sjc2-1.fleet.goldsky.com [401] [] [76] [Caddy] [206.223.239.247] [9.214715442s] [Caddy,HTTP/3]
+https://use1.benchmark.goldsky.com [401] [] [49] [] [3.94.15.57] [119.292307ms] [Basic]
+https://usw2.benchmark.goldsky.com [401] [] [49] [] [54.68.153.115] [278.550366ms] [Basic]
