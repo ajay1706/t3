@@ -1,0 +1,4 @@
+http://autodiscover.blockaid.io [301] [https://autodiscover.blockaid.io/] [0] [Microsoft-HTTPAPI/2.0] [52.96.181.104] [3.148973ms] [Microsoft HTTPAPI:2.0]
+https://new-docs.blockaid.io [301] [https://docs.blockaid.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.1.49] [cloudflare] [32.955518ms] [Cloudflare]
+http://www.asterdex.com [301] [https://www.asterdex.com/] [167] [301 Moved Permanently] [CloudFront] [3.170.42.90] [cloudfront] [1.110885715s] [Amazon CloudFront,Amazon Web Services]
+http://www.backpack.exchange [301] [https://www.backpack.exchange/] [167] [301 Moved Permanently] [CloudFront] [3.171.38.79] [cloudfront] [3.155471325s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
