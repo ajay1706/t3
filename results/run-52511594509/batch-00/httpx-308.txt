@@ -1,0 +1,2 @@
+https://bandprotocol.com [308] [https://www.bandprotocol.com/] [169] [308 Permanent Redirect] [cloudflare] [172.67.215.16] [cloudflare] [75.267782ms] [Cloudflare]
+https://airnode-v2-hub.api3.org [308] [https://airnodehub.api3.org/] [169] [308 Permanent Redirect] [cloudflare] [172.66.144.53] [cloudflare] [105.484053ms] [Cloudflare,HSTS]

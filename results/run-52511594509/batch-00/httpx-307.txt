@@ -1,0 +1,2 @@
+https://admin.bandprotocol.com [307] [/login?callbackUrl=https%3A%2F%2Fadmin.bandprotocol.com%2F] [15] [Vercel] [66.33.60.66] [267.264854ms] [HSTS,Vercel]
+https://developer.bandprotocol.com [307] [/login?callbackUrl=https%3A%2F%2Fdeveloper.bandprotocol.com%2F] [15] [Vercel] [66.33.60.66] [362.950484ms] [HSTS,Vercel]
