@@ -1,0 +1,2 @@
+https://public-assets-r2.perpl.xyz [404] [] [27511] [Not Found] [cloudflare] [104.20.45.91] [cloudflare] [251.377029ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://ph.perpl.xyz [404] [] [105] [cloudflare] [172.66.149.49] [cloudflare] [432.520474ms] [Cloudflare,HSTS]
