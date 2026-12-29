@@ -1,0 +1,2 @@
+https://elements.figment.io [503] [] [99] [Vercel] [66.33.60.130] [77.998413ms] [HSTS,Vercel]
+https://rewards-calculator.figment.io [503] [] [99] [Vercel] [76.76.21.93] [108.509505ms] [HSTS,Vercel]
