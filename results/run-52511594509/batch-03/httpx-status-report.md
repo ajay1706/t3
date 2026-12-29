@@ -1,0 +1,153 @@
+# HTTPX Status Report
+
+Generated at: Tue Dec 29 11:36:09 UTC 2026
+
+HTTPX lines: 144
+Live URLs: 144
+
+## 200
+https://dev-swap.mayan.finance [200] [] [4986] [Swap and Bridge Any Token to Any Chain | Mayan] [cloudflare] [172.67.68.163] [cloudflare] [216.918644ms] [Cloudflare,Cloudflare Browser Insights]
+https://atlas.layerzero.network [200] [] [4854] [LayerZero ATLAS Hub] [] [52.85.129.34] [cloudfront] [263.175886ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://docs.layerzero.network [200] [] [187880] [Introduction - LayerZero] [cloudflare] [172.66.3.9] [cloudflare] [166.688135ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://docs.mayan.finance [200] [] [187804] [What is Mayan?] [Vercel] [76.76.21.164] [143.760105ms] [Cloudflare,HSTS,Vercel]
+https://devintents.li.fi [200] [] [912] [LI.FI Intents] [cloudflare] [172.66.42.247] [cloudflare] [233.348055ms] [Cloudflare,HSTS,HTTP/3]
+https://demo.layerzero.network [200] [] [17639] [LayerZero Labs] [Vercel] [216.230.86.65] [379.677814ms] [HSTS,Vercel]
+https://explorer.mayan.finance [200] [] [2915] [Cross-Chain Bridge Explorer | Mayan] [cloudflare] [172.67.68.163] [cloudflare] [135.906956ms] [Cloudflare,Cloudflare Browser Insights]
+https://blink-api.mayan.finance [200] [] [0] [cloudflare] [104.21.59.64] [cloudflare] [761.519999ms] [Cloudflare,HTTP/3]
+https://li.fi [200] [] [595638] [LI.FI | The infrastructure behind onchain finance] [Framer/e134670] [31.43.161.6] [103.14482ms] [Framer Sites,HSTS,HTTP/3,React]
+https://layerzero.network [200] [] [902466] [LayerZero] [Vercel] [216.230.86.1] [156.439402ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://intents.li.fi [200] [] [912] [LI.FI Intents] [cloudflare] [172.66.41.9] [cloudflare] [249.623042ms] [Cloudflare,HSTS,HTTP/3]
+https://mayan.finance [200] [] [88963] [Cross-Chain Swaps, Bridging and Payments | Mayan] [cloudflare] [104.26.0.61] [cloudflare] [113.180782ms] [Cloudflare,Cloudflare Browser Insights]
+https://next.mayan.finance [200] [] [4986] [Swap and Bridge Any Token to Any Chain | Mayan] [cloudflare] [172.67.68.163] [cloudflare] [146.947469ms] [Cloudflare,Cloudflare Browser Insights]
+https://mobile-api.mayan.finance [200] [] [9353] [cloudflare] [104.26.0.61] [cloudflare] [368.879264ms] [Cloudflare]
+https://playground.li.fi [200] [] [10960] [LI.FI Widget Playground] [cloudflare] [172.66.42.247] [cloudflare] [160.382165ms] [Amazon Web Services,Cloudflare,HSTS,HTTP/3]
+https://sia.mayan.finance [200] [] [26] [cloudflare] [104.26.1.61] [cloudflare] [112.128129ms] [Cloudflare]
+https://scan.li.fi [200] [] [2565] [LI.FI Scan] [cloudflare] [172.66.41.9] [cloudflare] [202.150442ms] [Amazon Web Services,Cloudflare,HSTS,HTTP/3]
+https://refactor-interface.mayan.finance [200] [] [3545] [Mayan Bridge] [cloudflare] [172.67.68.163] [cloudflare] [328.384446ms] [Cloudflare,Cloudflare Browser Insights]
+https://mps.mayan.finance [200] [] [1266] [MPS — Mayan Payment Service] [cloudflare] [104.26.1.61] [cloudflare] [759.483135ms] [Cloudflare,Cloudflare Browser Insights]
+https://swap.mayan.finance [200] [] [4986] [Swap and Bridge Any Token to Any Chain | Mayan] [cloudflare] [104.26.1.61] [cloudflare] [161.928486ms] [Cloudflare,Cloudflare Browser Insights]
+https://swift.mayan.finance [200] [] [4986] [Swap and Bridge Any Token to Any Chain | Mayan] [cloudflare] [172.67.68.163] [cloudflare] [105.635141ms] [Cloudflare,Cloudflare Browser Insights]
+https://staking.layerzero.network [200] [] [74847] [Stake ZRO on Zero] [Vercel] [216.230.84.129] [339.806474ms] [HSTS,Vercel]
+https://testnet-swap.mayan.finance [200] [] [3513] [Mayan Bridge] [cloudflare] [104.26.0.61] [cloudflare] [162.833031ms] [Cloudflare,Cloudflare Browser Insights]
+https://test-landing.mayan.finance [200] [] [10649] [Mayan | How crypto moves] [cloudflare] [172.67.68.163] [cloudflare] [238.327616ms] [Cloudflare,Cloudflare Browser Insights]
+https://widget.mayan.finance [200] [] [2863] [Mayan Widget] [cloudflare] [104.26.1.61] [cloudflare] [198.928141ms] [Cloudflare,Cloudflare Browser Insights]
+https://partner.li.fi [200] [] [72785] [LI.FI Integration Form] [] [35.205.106.218] [860.04873ms] [HSTS,Tally]
+https://widget.li.fi [200] [] [2586] [LI.FI Widget] [cloudflare] [172.66.42.247] [cloudflare] [208.494421ms] [Amazon Web Services,Cloudflare,HSTS,HTTP/3]
+https://testnet.atlas.layerzero.network [200] [] [4854] [LayerZero ATLAS Hub] [] [3.163.24.126] [cloudfront] [403.647598ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://vercel.mayan.finance [200] [] [2164] [Mayan Swap] [Vercel] [76.76.21.123] [360.51462ms] [HSTS,Vercel]
+https://status.li.fi [200] [] [34694] [LI.FI Status] [] [142.132.149.97] [677.318727ms] [HSTS,HTTP/3,UIKit,jQuery:3.7.1]
+https://zula-sui.mayan.finance [200] [] [799] [Sui FastMCTP setup] [cloudflare] [172.67.68.163] [cloudflare] [257.18613ms] [Cloudflare,Cloudflare Browser Insights]
+https://trust.layerzero.network [200] [] [5966] [LayerZero Labs Trust Center] [cloudflare] [104.18.26.175] [cloudflare] [550.938999ms] [Amazon S3,Amazon Web Services,Cloudflare,HSTS,Merge]
+
+## 301
+https://apidocs.li.fi [301] [https://docs.li.fi/api-reference/introduction] [167] [301 Moved Permanently] [cloudflare] [172.66.42.247] [cloudflare] [107.544569ms] [Cloudflare,HSTS,HTTP/3]
+https://blog.mayan.finance [301] [https://mayan.finance/blog] [167] [301 Moved Permanently] [cloudflare] [104.26.1.61] [cloudflare] [184.015637ms] [Cloudflare]
+https://explorer.zero.layerzero.network [301] [https://explorer.evm.zero.layerzero.network/] [167] [301 Moved Permanently] [cloudflare] [104.18.25.218] [cloudflare] [48.102068ms] [Cloudflare]
+https://explorer.li.fi [301] [https://scan.li.fi/] [167] [301 Moved Permanently] [cloudflare] [172.66.42.247] [cloudflare] [129.582917ms] [Cloudflare,HSTS,HTTP/3]
+https://links.li.fi [301] [https://link3.to/lifi] [167] [301 Moved Permanently] [cloudflare] [172.66.42.247] [cloudflare] [73.134254ms] [Cloudflare,HSTS,HTTP/3]
+https://support.li.fi [301] [https://help.li.fi/hc/en-us/requests/new] [167] [301 Moved Permanently] [cloudflare] [172.66.42.247] [cloudflare] [66.992816ms] [Cloudflare,HSTS,HTTP/3]
+http://tg.mayan.finance [301] [https://tg.mayan.finance/] [528] [301 Moved Permanently] [cloudflare] [104.26.0.61] [cloudflare] [24.570474ms] [Cloudflare,Cloudflare Browser Insights]
+
+## 302
+https://dashboard.mainnet.zero.layerzero.network [302] [/login] [29] [] [18.220.64.186] [262.670451ms]
+https://enterprise.layerzero.network [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fenterprise.layerzero.network%2F&nonce=e7e5bffa9cc44c53e51d751f5883b7ceb726eb975ea4feecf0fd132ccf5412b1] [263] [Vercel] [76.76.21.164] [148.099257ms] [HSTS,Vercel]
+https://auth-staging.portal.li.fi [302] [https://portal.li.fi/] [43] [cloudflare] [104.18.34.171] [cloudflare] [424.183051ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://devtools.zero.layerzero.network [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdevtools.zero.layerzero.network%2F&nonce=305c8de2bfff2e69d24409a8e9aead6d1e7e894336ca4e9bd21f6694805cc136] [263] [Vercel] [216.230.84.129] [305.913808ms] [HSTS,Vercel]
+https://auth.portal.li.fi [302] [https://portal.li.fi/] [43] [cloudflare] [172.64.144.74] [cloudflare] [511.286434ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://auth-prod.portal.li.fi [302] [https://portal.li.fi/] [43] [cloudflare] [104.18.34.171] [cloudflare] [575.441344ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://help.li.fi [302] [https://help.li.fi/hc] [0] [cloudflare] [216.198.54.6] [215.423986ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://finalizer.mainnet.zero.layerzero.network [302] [https://layerzerolabs.okta.com/oauth2/v1/authorize?client_id=0oa29dlyax0C05kdA1d8&response_type=code&scope=openid+profile+email+groups&redirect_uri=https%3A%2F%2Ffinalizer.mainnet.zero.layerzero.network%2Flogin%2Fokta%2Fcallback&state=1gMUmnZ2BGIvhJFUriVrJpKALL-PMMWxkAVdeA9EGf0&code_challenge=rdwXhI6kHMxgkWrF9W8VcndBZNEyZEm0rpXAZ8rU2IE&code_challenge_method=S256] [0] [] [77.113.167.148] [263.014102ms]
+https://preview.docs.layerzero.network [302] [/login?redirect=%2F] [0] [Vercel] [76.76.21.123] [380.425183ms] [Cloudflare,HSTS,Vercel]
+https://staging.staking.layerzero.network [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.staking.layerzero.network%2F&nonce=7aa6dbd49c5efe6ee6227eac259c96a72f77226b228c7716396412703067f461] [263] [Vercel] [216.230.84.1] [266.919587ms] [HSTS,Vercel]
+https://status.zero.layerzero.network [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstatus.zero.layerzero.network%2F&nonce=500ba584cf11765c4d36f6c75c019b3e1fda8b852234ac83cf04c25a6ac50d2c] [263] [Vercel] [216.230.86.65] [271.837961ms] [HSTS,Vercel]
+
+## 307
+https://docs.testnet.atlas.layerzero.network [307] [/getting-started/introduction] [15] [Vercel] [216.230.86.65] [89.210127ms] [HSTS,Vercel]
+https://docs.atlas.layerzero.network [307] [/getting-started/introduction] [15] [Vercel] [216.230.84.1] [258.008543ms] [HSTS,Vercel]
+https://docs.validators.zero.layerzero.network [307] [/login] [15] [Vercel] [216.230.84.65] [228.816569ms] [HSTS,Vercel]
+https://evm.zone.docs.zero.layerzero.network [307] [/login] [15] [Vercel] [216.230.84.129] [258.559982ms] [HSTS,Vercel]
+https://portal.li.fi [307] [/auth/login] [11] [cloudflare] [172.66.41.9] [cloudflare] [217.298786ms] [Cloudflare,HSTS,HTTP/3]
+
+## 308
+https://docs.li.fi [308] [/introduction/introduction] [0] [Vercel] [76.76.21.164] [386.658846ms] [Cloudflare,HSTS,Vercel]
+https://www.li.fi [308] [https://li.fi/] [50] [Framer/e134670] [31.43.161.6] [123.689146ms] [Framer Sites,HSTS,HTTP/3,React]
+https://www.layerzero.network [308] [https://layerzero.network/] [15] [Vercel] [216.230.84.129] [326.86169ms] [HSTS,Vercel]
+
+## 401
+https://atlas.docs.layerzero.network [401] [] [15557] [Protected Page] [Vercel] [216.230.84.65] [291.711138ms] [HSTS,Vercel]
+https://devnet.atlas.layerzero.network [401] [] [35] [] [3.163.24.62] [cloudfront] [485.499175ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://console.layerzero.network [401] [] [15554] [Protected Page] [Vercel] [216.230.84.129] [677.176593ms] [HSTS,Vercel]
+https://po-request.li.fi [401] [] [176] [cloudflare] [172.66.41.9] [cloudflare] [82.889759ms] [Cloudflare,HSTS,HTTP/3]
+
+## 403
+https://blog.li.fi [403] [] [5112] [Just a moment...] [cloudflare] [162.159.152.4] [cloudflare] [135.818823ms] [Cloudflare,HSTS,HTTP/3]
+https://big-node.testnet.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [3.132.52.49] [223.614608ms] [Nginx]
+https://assets.layerzero.network [403] [] [111] [AmazonS3] [52.85.129.109] [cloudfront] [299.277891ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://faucet.testnet.zero.layerzero.network [403] [] [520] [403 Forbidden] [awselb/2.0] [3.150.145.195] [203.450353ms] [Amazon ELB,Amazon Web Services]
+https://mainnet.evm.zero.layerzero.network [403] [] [548] [403 Forbidden] [nginx] [18.216.53.69] [210.958247ms] [Nginx]
+https://rpc.devnet.sandbox.zero.layerzero.network [403] [] [118] [403 Forbidden] [awselb/2.0] [18.246.126.218] [115.506631ms] [Amazon ELB,Amazon Web Services]
+https://public.testnet.evm.zero.layerzero.network [403] [] [118] [403 Forbidden] [awselb/2.0] [18.191.5.89] [211.064888ms] [Amazon ELB,Amazon Web Services]
+https://public-gke.testnet.evm.zero.layerzero.network [403] [] [134] [403] [] [136.110.155.57] [243.549676ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://public.testnet.zero.layerzero.network [403] [] [520] [403 Forbidden] [awselb/2.0] [18.191.5.89] [242.882247ms] [Amazon ELB,Amazon Web Services]
+https://rpc.evm.zero.layerzero.network [403] [] [548] [403 Forbidden] [nginx] [18.216.53.69] [187.541846ms] [Nginx]
+https://rpc.testnet.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [3.132.52.49] [191.298914ms] [Nginx]
+https://rpc.testnet.evm.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [3.132.52.49] [225.403994ms] [Nginx]
+https://santa.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [18.216.53.69] [229.48333ms] [Nginx]
+https://rudolph.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [18.216.53.69] [258.670548ms] [Nginx]
+https://testnet.evm.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [3.132.52.49] [212.686382ms] [Nginx]
+https://testnet.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [3.132.52.49] [217.067407ms] [Nginx]
+https://vip.evm.zero.layerzero.network [403] [] [146] [403 Forbidden] [nginx] [18.216.53.69] [229.652526ms] [Nginx]
+
+## 404
+https://cdn.mayan.finance [404] [] [0] [cloudflare] [104.26.1.61] [cloudflare] [93.659831ms] [Cloudflare]
+https://api.testnet.atlas.layerzero.network [404] [] [0] [CloudFront] [52.84.158.97] [cloudfront] [175.863032ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://api.atlas.layerzero.network [404] [] [0] [CloudFront] [52.84.158.33] [cloudfront] [175.834985ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://api.devnet.atlas.layerzero.network [404] [] [0] [CloudFront] [3.163.189.103] [cloudfront] [222.932847ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://exoware.testnet.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [189.06199ms]
+https://exoware.evm.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [241.132509ms]
+https://exoware.testnet.evm.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [231.66976ms]
+https://explorer-api.mayan.finance [404] [] [142] [cloudflare] [104.26.0.61] [cloudflare] [224.17475ms] [Cloudflare,Express,Node.js]
+https://exoware.rudolph.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [249.471105ms]
+https://front-rpc.mayan.finance [404] [] [21] [cloudflare] [172.67.68.163] [cloudflare] [182.418625ms] [Cloudflare]
+https://gas-estimate.mayan.finance [404] [] [9] [cloudflare] [104.26.1.61] [cloudflare] [194.702133ms] [Cloudflare]
+https://front-portfolio.mayan.finance [404] [] [21] [cloudflare] [104.26.1.61] [cloudflare] [286.886114ms] [Cloudflare]
+https://intents-mcp-testnet.li.fi [404] [] [72] [cloudflare] [172.66.41.9] [cloudflare] [246.39017ms] [Cloudflare,HSTS,HTTP/3]
+https://mayan-jito.mayan.finance [404] [] [9] [cloudflare] [172.67.68.163] [cloudflare] [114.516237ms] [Cloudflare]
+https://intents-mcp.li.fi [404] [] [72] [cloudflare] [172.66.41.9] [cloudflare] [289.39623ms] [Cloudflare,HSTS,HTTP/3]
+https://logs.mainnet.zero.layerzero.network [404] [] [10] [] [77.113.167.148] [227.702081ms]
+https://og.devnet.prover.zero.layerzero.network [404] [] [134] [404] [] [35.244.226.111] [313.06477ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://ops.testnet.prover.zero.layerzero.network [404] [] [134] [404] [] [8.232.69.223] [193.489569ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://ops.mainnet.prover.zero.layerzero.network [404] [] [134] [404] [] [136.81.128.252] [198.18962ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://ops.devnet.prover.zero.layerzero.network [404] [] [134] [404] [] [34.120.122.30] [198.308714ms] [Google Cloud,Google Cloud CDN]
+https://og.testnet.prover.zero.layerzero.network [404] [] [134] [404] [] [136.81.108.208] [339.525601ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://price-api.mayan.finance [404] [] [63] [cloudflare] [104.26.1.61] [cloudflare] [207.13074ms] [Cloudflare,Express,Node.js]
+https://order.li.fi [404] [] [63] [cloudflare] [172.66.42.247] [cloudflare] [230.397156ms] [Cloudflare,HSTS,HTTP/3]
+https://rpc-gateway.testnet.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [224.956612ms]
+https://order-dev.li.fi [404] [] [63] [cloudflare] [172.66.42.247] [cloudflare] [397.030789ms] [Cloudflare,HSTS,HTTP/3]
+https://rpc-gateway.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [235.052819ms]
+https://sol-rpc.mayan.finance [404] [] [10] [cloudflare] [104.26.1.61] [cloudflare] [119.378001ms] [Cloudflare]
+https://statics.mayan.finance [404] [] [0] [cloudflare] [172.67.68.163] [cloudflare] [103.775695ms] [Cloudflare]
+https://forms.li.fi [404] [] [187167] [Tally - Create Beautiful Forms for Free | Unlimited Forms & Submissions] [] [35.205.106.218] [922.293097ms] [HSTS,Tally]
+https://store-api-gateway.testnet.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [205.780988ms]
+https://store-api-gateway.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [226.343773ms]
+https://storage.mayan.finance [404] [] [27511] [Not Found] [cloudflare] [172.67.68.163] [cloudflare] [256.455986ms] [Cloudflare,Cloudflare Browser Insights]
+https://stuff.mayan.finance [404] [] [500] [Error] [cloudflare] [104.26.0.61] [cloudflare] [158.428766ms] [Cloudflare,Cloudflare Browser Insights]
+https://store.evm.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [199.984921ms]
+https://store-gateway.testnet.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [218.927061ms]
+https://og.mainnet.prover.zero.layerzero.network [404] [] [134] [404] [] [35.190.72.118] [807.358926ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://store.testnet.evm.zero.layerzero.network [404] [] [60] [] [3.132.52.49] [207.756966ms]
+https://store-gateway.zero.layerzero.network [404] [] [60] [] [18.216.53.69] [252.728098ms]
+https://ws.atlas.layerzero.network [404] [] [0] [CloudFront] [108.138.94.91] [cloudfront] [76.403712ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://relayer-api.mayan.finance [404] [] [63] [cloudflare] [172.67.68.163] [cloudflare] [758.297071ms] [Cloudflare,Express,Node.js]
+https://ws.testnet.atlas.layerzero.network [404] [] [0] [CloudFront] [99.86.101.129] [cloudfront] [159.595165ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws.devnet.atlas.layerzero.network [404] [] [0] [CloudFront] [3.163.24.2] [cloudfront] [187.213402ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://swift-relayer-api.mayan.finance [404] [] [63] [cloudflare] [104.26.0.61] [cloudflare] [892.841637ms] [Cloudflare,Express,Node.js]
+
+## 500
+https://stuff.mayan.finance [404] [] [500] [Error] [cloudflare] [104.26.0.61] [cloudflare] [158.428766ms] [Cloudflare,Cloudflare Browser Insights]
+
+## 502
+
+## 503
+https://api.layerzero.network [503] [] [99] [Vercel] [216.230.84.1] [211.568997ms] [HSTS,Vercel]
+
