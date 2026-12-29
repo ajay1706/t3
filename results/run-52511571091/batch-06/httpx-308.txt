@@ -1,0 +1,8 @@
+https://dashboard.magic.link [308] [/login] [15] [cloudflare] [104.18.23.227] [cloudflare] [1.100530819s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://docs.magic.link [308] [/home/welcome] [0] [cloudflare] [104.18.23.227] [cloudflare] [1.358603551s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+http://traefik.api.testnet.kiln.fi [308] [https://traefik.api.testnet.kiln.fi/] [169] [308 Permanent Redirect] [cloudflare] [104.18.11.147] [cloudflare] [2.134343006s] [Cloudflare,HSTS,HTTP/3]
+https://www.dashboard.stagef.magic.link [308] [https://dashboard.stagef.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.23.227] [cloudflare] [1.047478828s] [Cloudflare,HSTS]
+https://www.dashboard.magic.link [308] [https://dashboard.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.22.227] [cloudflare] [2.06860715s] [Cloudflare,HSTS]
+https://www.dev.magic.link [308] [https://dev.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.23.227] [cloudflare] [2.069536624s] [Cloudflare,HSTS]
+http://www.docs.api.testnet.kiln.fi [308] [https://www.docs.api.testnet.kiln.fi/] [169] [308 Permanent Redirect] [cloudflare] [104.18.10.147] [cloudflare] [28.889895ms] [Cloudflare,HSTS,HTTP/3]
+http://widget.kiln.fi [308] [https://widget.kiln.fi/] [169] [308 Permanent Redirect] [cloudflare] [104.18.4.89] [cloudflare] [5.10518059s] [Cloudflare,HSTS,HTTP/3]
