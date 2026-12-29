@@ -1,0 +1,5 @@
+https://docs.codex.xyz [301] [https://api.codex.xyz/documentation] [0] [CloudFront] [3.162.125.54] [cloudfront] [55.910654ms] [Amazon CloudFront,Amazon Web Services]
+https://avenue.codex.xyz [301] [https://fx.codex.xyz/] [0] [CloudFront] [18.160.10.96] [cloudfront] [71.260317ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://book.codex.xyz [301] [https://codex.xyz/book-demo] [42] [cloudflare] [172.66.47.51] [cloudflare] [129.031515ms] [Cloudflare,HTTP/3]
+https://brand.codex.xyz [301] [https://codex.xyz/brand] [15] [Vercel] [216.150.1.193] [152.841606ms] [HSTS,Vercel]
+https://www.codex.xyz [301] [https://codex.xyz/] [15] [Vercel] [216.150.16.193] [45.271277ms] [HSTS,Vercel]
