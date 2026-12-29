@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec 29 11:37:26 UTC 2026
+[+] Run ID: 52511623420
+[+] Batch name: batch-00
+[+] Batch targets:
+certik.com
+chainalysis.com
+elliptic.co
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec 29 11:38:57 UTC 2026
+[+] HTTPX input count: 2098
+[+] Running httpx...
+[+] httpx completed: Tue Dec 29 11:42:10 UTC 2026
+[+] httpx line count: 394
+[+] Batch completed: Tue Dec 29 11:42:10 UTC 2026

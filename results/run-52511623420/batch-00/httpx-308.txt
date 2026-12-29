@@ -1,0 +1,5 @@
+https://brand.certik.com [308] [/brand] [15] [Vercel] [64.239.123.1] [151.078813ms] [HSTS,Vercel]
+https://certik.com [308] [https://www.certik.com/] [15] [Vercel] [76.76.21.21] [211.050482ms] [HSTS,Vercel]
+http://nifi.plt.corp.certik.com [308] [https://nifi.plt.corp.certik.com/] [0] [Caddy] [77.42.13.204] [257.185907ms] [Caddy]
+http://nifi1.plt.corp.certik.com [308] [https://nifi1.plt.corp.certik.com/] [0] [Caddy] [77.42.13.204] [267.374201ms] [Caddy]
+https://staging.skyhub.certik.com [308] [https://staging.skyharbor.certik.com/] [15] [Vercel] [66.33.60.130] [3.189729522s] [HSTS,Vercel]

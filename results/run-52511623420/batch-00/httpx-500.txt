@@ -1,0 +1,3 @@
+https://crossguard-api-dev.saber.certik.com [500] [] [531] [500 Internal Server Error] [cloudflare] [104.18.2.37] [cloudflare] [182.581345ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://crossguard-api-staging.saber.certik.com [500] [] [531] [500 Internal Server Error] [cloudflare] [104.18.3.37] [cloudflare] [270.665866ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://crossguard-api.saber.certik.com [500] [] [170] [500 Internal Server Error] [] [138.199.130.52] [453.91492ms] [HSTS]
