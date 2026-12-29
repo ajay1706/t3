@@ -1,0 +1,4 @@
+https://full.perena.org [308] [https://full.perena.org/] [14] [cloudflare] [104.26.6.49] [cloudflare] [542.919857ms] [Cloudflare]
+https://docs.phantom.com [308] [/introduction] [0] [Vercel] [76.76.21.93] [771.200732ms] [Cloudflare,HSTS,Vercel]
+https://www.perena.org [308] [https://perena.org/] [15] [Vercel] [216.150.1.193] [387.98744ms] [HSTS,Vercel]
+http://ir.perena.org [308] [https://ir.perena.org/] [0] [Caddy] [75.2.96.173] [63.591949ms] [Caddy]

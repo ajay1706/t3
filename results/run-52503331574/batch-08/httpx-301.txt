@@ -1,0 +1,3 @@
+https://stgbe.perena.org [301] [https://stgbe.perena.org:443/] [495] [301 Moved Permanently] [cloudflare] [104.26.7.49] [cloudflare] [219.179652ms] [Cloudflare,Cloudflare Browser Insights]
+https://www.phantom.com [301] [https://phantom.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.40.111] [cloudflare] [65.856593ms] [Cloudflare]
+https://www.pavebank.com [301] [https://pavebank.com/] [15] [cloudflare] [172.66.167.195] [cloudflare] [233.678983ms] [Cloudflare,HSTS,Vercel]

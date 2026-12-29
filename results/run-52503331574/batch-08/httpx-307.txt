@@ -1,0 +1,2 @@
+https://docs.pavebank.com [307] [/docs] [21769] [cloudflare] [104.20.42.149] [cloudflare] [255.716638ms] [Cloudflare,HSTS,Vercel]
+https://stagingv2.perena.org [307] [/earn] [15] [Vercel] [66.33.60.67] [310.879797ms] [HSTS,Vercel]
