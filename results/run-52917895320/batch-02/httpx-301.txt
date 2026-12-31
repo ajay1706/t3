@@ -1,0 +1,2 @@
+https://www.parlayx.com [301] [https://parlayx.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.80.96] [cloudflare] [60.367052ms] [Cloudflare]
+https://www.polaris.finance [301] [https://polaris.finance/] [545] [301 Moved Permanently] [cloudflare] [172.67.136.225] [cloudflare] [405.671256ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
