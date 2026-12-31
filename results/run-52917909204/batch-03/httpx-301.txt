@@ -1,0 +1,6 @@
+https://bv.efyfinance.com [301] [https://bo.efyfinance.com/] [0] [] [3.171.85.38] [cloudfront] [102.842867ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3,Linkedin Ads]
+https://efyfinance.com [301] [https://www.efyfinance.com/] [0] [] [13.226.238.58] [cloudfront] [93.357435ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3,Linkedin Ads]
+https://www.honeybtc.com [301] [https://honeybtc.com/] [0] [cloudflare] [104.26.12.42] [cloudflare] [42.493179ms] [Cloudflare]
+https://www.immix.xyz [301] [https://immix.xyz/] [0] [cloudflare] [172.67.145.70] [cloudflare] [65.108293ms] [Cloudflare,HTTP/3]
+http://3c67564fcc914785a6596a8f7ccc9c81.grafana.immix.xyz [301] [https://3c67564fcc914785a6596a8f7ccc9c81.grafana.immix.xyz:443/] [134] [301 Moved Permanently] [awselb/2.0] [63.33.248.177] [139.787772ms] [Amazon ELB,Amazon Web Services]
+http://560e7b2a41444b6693b76097c3d648df.grafana.immix.xyz [301] [https://560e7b2a41444b6693b76097c3d648df.grafana.immix.xyz:443/] [134] [301 Moved Permanently] [awselb/2.0] [18.192.190.240] [176.594582ms] [Amazon ELB,Amazon Web Services]

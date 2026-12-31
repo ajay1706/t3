@@ -1,0 +1,3 @@
+https://api3.efyfinance.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [52.85.193.46] [cloudfront] [36.499041ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://api3-staging.efyfinance.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [13.227.65.20] [cloudfront] [41.580691ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://api3-dev.efyfinance.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [3.170.19.85] [cloudfront] [55.235505ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
