@@ -1,0 +1,2 @@
+http://projectplan.bitwave.io [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [3.167.69.97] [cloudfront] [11.526693ms] [Amazon CloudFront,Amazon Web Services]
+https://university.bitwave.io [403] [] [5183] [Just a moment...] [cloudflare] [104.18.35.159] [cloudflare] [134.7568ms] [Cloudflare,Cloudflare Bot Management,HSTS]

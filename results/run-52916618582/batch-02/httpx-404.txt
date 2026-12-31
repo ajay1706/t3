@@ -1,0 +1,7 @@
+https://ipxe.dourolabs.xyz [404] [] [27150] [Not Found] [cloudflare] [104.21.66.121] [cloudflare] [127.539333ms] [Cloudflare]
+http://labs.bitwave.io [404] [] [1561] [Error 404 (Not Found)!!1] [ghs] [142.251.179.121] [google] [34.607869ms]
+https://reports.bitwave.io [404] [] [0] [Google Frontend] [142.251.179.121] [google] [111.814341ms] [Google Cloud,Google Cloud Load Balancing]
+https://info.bitwave.io [404] [] [46097] [Open main menu] [cloudflare] [199.60.103.227] [430.821951ms] [Cloudflare,Cloudflare Bot Management,Google Analytics,Google Tag Manager,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://email.bitwave.io [404] [] [46108] [Open main menu] [cloudflare] [199.60.103.29] [511.040178ms] [Cloudflare,Cloudflare Bot Management,Google Analytics,Google Tag Manager,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://data.dourolabs.xyz [404] [] [10454] [Error 404 | Page not found] [cloudflare] [199.60.103.2] [529.416425ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://static.dourolabs.xyz [404] [] [27150] [Not Found] [cloudflare] [104.21.66.121] [cloudflare] [179.995582ms] [Cloudflare]

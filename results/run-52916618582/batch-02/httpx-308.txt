@@ -1,0 +1,6 @@
+https://dourolabs.xyz [308] [https://www.dourolabs.xyz/] [15] [Vercel] [76.76.21.21] [78.054849ms] [HSTS,Vercel]
+https://api-zeus.certora.com [308] [https://api-app.certora.com/] [169] [308 Permanent Redirect] [cloudflare] [172.67.73.206] [cloudflare] [85.36591ms] [Cloudflare]
+https://api-dev-zeus.certora.com [308] [https://api-dev-app.certora.com/] [169] [308 Permanent Redirect] [cloudflare] [172.67.73.206] [cloudflare] [87.272742ms] [Cloudflare]
+https://certora.com [308] [https://www.certora.com/] [15] [cloudflare] [172.67.73.206] [cloudflare] [99.658251ms] [Cloudflare,HSTS,Vercel]
+https://dev-zeus.certora.com [308] [https://dev-app.certora.com/] [169] [308 Permanent Redirect] [cloudflare] [172.67.73.206] [cloudflare] [102.738421ms] [Cloudflare]
+https://zeus.certora.com [308] [https://app.certora.com/] [169] [308 Permanent Redirect] [cloudflare] [104.26.11.189] [cloudflare] [74.040292ms] [Cloudflare]

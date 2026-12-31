@@ -1,0 +1,2 @@
+https://a.bitwave.io [301] [https://bitalpha-001.firebaseapp.com/] [52] [] [199.36.158.100] [113.910306ms] [Firebase,HSTS,HTTP/3]
+https://bitwave.io [301] [https://www.bitwave.io/] [166] [301 Moved Permanently] [cloudflare] [172.67.75.224] [cloudflare] [119.313416ms] [Cloudflare,HSTS]
