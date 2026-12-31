@@ -1,0 +1,3 @@
+https://grid.squads.xyz [308] [/welcome] [0] [Vercel] [13.35.78.28] [cloudfront] [238.700286ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,HSTS,Vercel]
+https://www.squads.xyz [308] [https://squads.xyz/] [55] [Framer/e134670] [31.43.161.6] [58.863998ms] [Framer Sites,HSTS,HTTP/3,React]
+https://docs.squads.xyz [308] [/introduction] [0] [cloudflare] [162.159.143.13] [cloudflare] [822.913857ms] [Cloudflare,HSTS,HTTP/3,Vercel]
