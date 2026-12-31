@@ -1,0 +1,5 @@
+https://site.functionspace.dev [301] [https://functionspace.dev/] [167] [301 Moved Permanently] [cloudflare] [172.67.193.27] [cloudflare] [99.076681ms] [Cloudflare]
+https://ecosystem.functionspace.dev [301] [https://functionspace.dev/] [0] [cloudflare] [172.67.193.27] [cloudflare] [659.33487ms] [Cloudflare,HTTP/3]
+https://crm.functionspace.dev [301] [https://duy.functionspace.dev/] [0] [cloudflare] [104.21.33.219] [cloudflare] [659.167645ms] [Cloudflare,HTTP/3]
+https://www.functionspace.dev [301] [https://functionspace.dev/] [61] [cloudflare] [216.24.57.16] [161.270627ms] [Cloudflare,HTTP/3]
+https://internal.functionspace.dev [301] [https://team.functionspace.dev/] [0] [cloudflare] [104.21.33.219] [cloudflare] [595.855265ms] [Cloudflare,HTTP/3]
