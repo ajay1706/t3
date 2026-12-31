@@ -1,0 +1,4 @@
+https://blog.townsq.xyz [307] [/funding] [7955] [TownSquare Blog] [Vercel] [216.150.1.129] [242.973382ms] [HSTS,Vercel]
+https://faq.tradom.jp [307] [https://faq.tradom.jp/_hcms/mem/saml?redirect_url=https%3A%2F%2Ffaq.tradom.jp%2F] [0] [cloudflare] [199.60.103.227] [828.197311ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://sandbox.twilight.co [307] [/app] [4] [Google Frontend] [34.117.184.91] [143.041753ms] [Google Cloud,Google Cloud CDN,Google Cloud Load Balancing,Google Cloud Trace,HTTP/3]
+https://townsq.xyz [307] [https://www.townsq.xyz/] [15] [Vercel] [76.76.21.21] [188.649189ms] [HSTS,Vercel]
