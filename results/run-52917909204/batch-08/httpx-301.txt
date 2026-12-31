@@ -1,0 +1,2 @@
+http://autodiscover.scrypt.swiss [301] [https://autodiscover.scrypt.swiss/] [0] [Microsoft-HTTPAPI/2.0] [52.96.164.72] [26.826961ms] [Microsoft HTTPAPI:2.0]
+https://www.scrypt.swiss [301] [https://scrypt.swiss/] [167] [301 Moved Permanently] [cloudflare] [104.20.37.108] [cloudflare] [375.152353ms] [Cloudflare,HSTS]

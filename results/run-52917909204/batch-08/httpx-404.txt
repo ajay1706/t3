@@ -1,0 +1,7 @@
+https://api.staging.saber.money [404] [] [60] [mudrex.edge] [143.204.1.7] [cloudfront] [314.929312ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://api.saber.money [404] [] [60] [mudrex.edge] [143.204.160.82] [cloudfront] [387.330848ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://api.sandbox.saber.money [404] [] [60] [mudrex.edge] [52.84.158.95] [cloudfront] [402.340708ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://be.billing.sodalabs.xyz [404] [] [22] [nginx] [35.205.84.165] [542.372161ms] [Nginx]
+https://safe-transactions.sodalabs.xyz [404] [] [22] [nginx] [34.44.22.14] [146.939901ms] [HSTS,Nginx]
+https://sharing.sodalabs.xyz [404] [] [22] [nginx/1.30.8] [44.218.221.62] [218.205616ms] [HSTS,Nginx:1.30.8]
+https://sharing.testnet.sodalabs.xyz [404] [] [22] [nginx/1.28.0] [54.237.190.97] [180.922075ms] [HSTS,Nginx:1.28.0]
