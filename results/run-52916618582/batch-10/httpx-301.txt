@@ -1,0 +1,4 @@
+https://jason.tesseract.fi [301] [https://jason.tesseract.fi/index.html] [0] [] [35.232.188.232] [274.216973ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://status.tga.app.toku.com [301] [https://status.toku.com/] [0] [cloudflare] [172.67.69.185] [cloudflare] [86.81738ms] [Cloudflare]
+https://www.tesseract.fi [301] [https://tesseract.fi/] [15] [Vercel] [216.150.1.193] [225.975383ms] [HSTS,Vercel]
+https://www.utorg.com [301] [https://utorg.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [210.442205ms] [Cloudflare,HSTS,HTTP/3]
