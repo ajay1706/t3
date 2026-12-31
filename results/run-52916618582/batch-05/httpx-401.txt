@@ -1,0 +1,2 @@
+https://aptos-mainnet.nodereal.io [401] [] [14] [] [76.223.83.86] [117.538331ms] [HSTS]
+https://aptos-testnet.nodereal.io [401] [] [14] [] [57.181.123.229] [650.125099ms] [HSTS]

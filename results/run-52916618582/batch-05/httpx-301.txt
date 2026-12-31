@@ -1,0 +1,8 @@
+https://aptos-devnet.nodereal.io [301] [https://docs.nodereal.io/changelog/retire-aptos-devnet-api] [162] [301 Moved Permanently] [] [76.223.83.86] [102.166106ms] [HSTS]
+https://blog.nodereal.io [301] [https://nodereal.io/blog] [162] [301 Moved Permanently] [] [18.160.10.18] [cloudfront] [300.915353ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://meganode.nodereal.io [301] [https://nodereal.io/meganode/] [162] [301 Moved Permanently] [] [18.160.10.67] [cloudfront] [127.096379ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://www.nodereal.io [301] [https://nodereal.io/] [162] [301 Moved Permanently] [] [18.160.10.112] [cloudfront] [8.070554314s] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://www.wildcard.gnfd-testnet-sp2.nodereal.io [200] [] [301] [] [47.74.26.91] [1.09534681s]
+https://www.wildcard.gnfd-testnet-sp3.nodereal.io [200] [] [301] [] [47.74.26.91] [3.012184882s]
+https://www.wildcard.greenfield-sp.nodereal.io [200] [] [301] [] [47.245.37.112] [4.679369893s]
+https://www.wildcard.gnfd-testnet-sp1.nodereal.io [200] [] [301] [] [47.74.26.91] [9.827747167s]

@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 31 06:38:06 UTC 2026
+[+] Run ID: 52916618582
+[+] Batch name: batch-05
+[+] Batch targets:
+manta.network
+matterlabs.com
+nodereal.io
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 31 06:40:25 UTC 2026
+[+] HTTPX input count: 465
+[+] Running httpx...
+[+] httpx completed: Thu Dec 31 06:41:38 UTC 2026
+[+] httpx line count: 158
+[+] Batch completed: Thu Dec 31 06:41:38 UTC 2026
