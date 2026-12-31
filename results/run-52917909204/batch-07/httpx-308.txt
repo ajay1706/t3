@@ -1,0 +1,2 @@
+https://www.predicate.io [308] [https://predicate.io/] [57] [Framer/e134670] [31.43.161.6] [250.732319ms] [Framer Sites,HSTS,HTTP/3,React]
+https://docs.predicate.io [308] [/v2/essentials/overview] [0] [Vercel] [66.33.60.34] [309.203377ms] [Cloudflare,HSTS,Vercel]
