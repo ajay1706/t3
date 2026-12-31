@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 31 06:34:32 UTC 2026
+[+] Run ID: 52916618582
+[+] Batch name: batch-03
+[+] Batch targets:
+elwood.io
+fbyt.io
+fermah.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 31 06:36:04 UTC 2026
+[+] HTTPX input count: 119
+[+] Running httpx...
+[+] httpx completed: Thu Dec 31 06:36:25 UTC 2026
+[+] httpx line count: 46
+[+] Batch completed: Thu Dec 31 06:36:25 UTC 2026

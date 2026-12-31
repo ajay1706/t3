@@ -1,0 +1,3 @@
+https://elwood.io [301] [https://www.elwood.io/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [85.18565ms] [Cloudflare,HSTS,HTTP/3]
+https://www.fbyt.io [301] [https://fbyt.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.5.145] [cloudflare] [73.937007ms] [Cloudflare,HSTS]
+https://xms.demo.elwood.io [301] [http://xms.demo.elwoodam.net] [0] [Squarespace] [198.49.23.145] [161.155676ms] [Squarespace,Squarespace Commerce]
