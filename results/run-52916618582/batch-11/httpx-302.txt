@@ -1,0 +1,5 @@
+https://auth.valr.com [302] [https://valr.com/] [39] [cloudflare] [104.18.34.171] [cloudflare] [332.344403ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://links.yellowcard.io [302] [https://yellowcard.io] [0] [] [34.237.219.119] [467.325272ms] [Salesforce Marketing Cloud Account Engagement]
+https://support.valr.com [302] [https://support.valr.com/hc] [0] [cloudflare] [216.198.54.11] [307.631297ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://trade-login.wintermute.com [302] [https://wintermute.com/] [45] [cloudflare] [104.18.43.182] [cloudflare] [323.423988ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://vc-jobs.wintermute.com [302] [/jobs] [27] [nginx] [52.223.56.205] [422.493785ms] [HSTS,Nginx]

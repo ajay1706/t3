@@ -1,0 +1,3 @@
+https://auth.testnet.valr.com [502] [] [332] [502 Server Error] [] [136.68.199.241] [210.424304ms] [HTTP/3]
+https://api.testnet.valr.com [502] [] [332] [502 Server Error] [] [136.68.199.241] [325.286092ms] [HTTP/3]
+https://testnet.valr.com [502] [] [332] [502 Server Error] [] [136.68.199.241] [307.016649ms] [HTTP/3]

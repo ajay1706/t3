@@ -1,0 +1,7 @@
+https://careers.valr.com [301] [https://valr.careers.hibob.com/] [167] [301 Moved Permanently] [cloudflare] [104.20.44.195] [cloudflare] [133.83547ms] [Cloudflare,HSTS]
+https://report.wintermute.com [301] [http://node.wintermute.com/reports/lp] [15] [Vercel] [216.230.84.1] [227.694339ms] [HSTS,Vercel]
+https://shop.valr.com [301] [https://swag.valr.com/] [167] [301 Moved Permanently] [cloudflare] [172.66.157.134] [cloudflare] [195.33455ms] [Cloudflare,HSTS]
+https://valr.com [301] [https://www.valr.com/] [36] [cloudflare] [172.66.157.134] [cloudflare] [199.832107ms] [Cloudflare,Firebase,HSTS]
+https://www.blog.valr.com [301] [https://blog.valr.com/] [0] [Squarespace] [198.185.159.145] [145.262107ms] [HSTS,Squarespace,Squarespace Commerce]
+https://www.swag.valr.com [301] [https://swag.valr.com/] [0] [] [34.117.223.165] [145.328915ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://www.yellowcard.io [301] [https://yellowcard.io/] [167] [301 Moved Permanently] [cloudflare] [104.18.4.247] [cloudflare] [221.393876ms] [Cloudflare,HSTS]

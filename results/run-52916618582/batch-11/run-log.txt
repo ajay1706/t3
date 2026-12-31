@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 31 06:43:18 UTC 2026
+[+] Run ID: 52916618582
+[+] Batch name: batch-11
+[+] Batch targets:
+valr.com
+wintermute.com
+yellowcard.io
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 31 06:44:50 UTC 2026
+[+] HTTPX input count: 183
+[+] Running httpx...
+[+] httpx completed: Thu Dec 31 06:45:13 UTC 2026
+[+] httpx line count: 74
+[+] Batch completed: Thu Dec 31 06:45:13 UTC 2026
