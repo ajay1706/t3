@@ -1,0 +1,2 @@
+https://app.fin.tech [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapp.fin.tech%2F&nonce=799e5643f4c92f853fcd38d9ef4e5e5d27d86105afe5c47e243212ad526cd087] [263] [cloudflare] [172.66.165.234] [cloudflare] [478.099043ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://auth.platform.hiro.so [302] [https://platform.hiro.so/] [47] [cloudflare] [172.64.144.74] [cloudflare] [367.400002ms] [Auth0,Cloudflare,HSTS,HTTP/3]
