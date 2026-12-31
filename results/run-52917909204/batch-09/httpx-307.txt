@@ -1,0 +1,2 @@
+https://dashboard.dev.stables.money [307] [/login?callbackUrl=/&prompt=login] [10674] [Stables Developer Platform] [envoy] [3.24.255.78] [639.412814ms] [Envoy,Next.js,Node.js,React,Webpack]
+https://dashboard.staging.stables.money [307] [/login?callbackUrl=/&prompt=login] [179705] [Stables Developer Platform] [envoy] [54.66.176.93] [2.089405809s] [Envoy,Next.js,Node.js,React,Webpack]
