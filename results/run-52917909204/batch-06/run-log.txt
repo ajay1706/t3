@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec 31 06:48:55 UTC 2026
+[+] Run ID: 52917909204
+[+] Batch name: batch-06
+[+] Batch targets:
+muralpay.com
+ngpes.com
+noah.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec 31 06:51:16 UTC 2026
+[+] HTTPX input count: 751
+[+] Running httpx...
+[+] httpx completed: Thu Dec 31 06:52:53 UTC 2026
+[+] httpx line count: 392
+[+] Batch completed: Thu Dec 31 06:52:54 UTC 2026

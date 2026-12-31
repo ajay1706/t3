@@ -1,0 +1,8 @@
+https://auth.ngpes.com [302] [https://ngpes.com/] [40] [cloudflare] [104.18.34.171] [cloudflare] [321.104012ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://developers.muralpay.com [302] [/docs] [27] [cloudflare] [104.16.241.118] [cloudflare] [293.961298ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,Render]
+https://faq.noah.com [302] [https://faq.noah.com/en/] [0] [] [13.249.74.50] [cloudfront] [254.497302ms] [Amazon CloudFront,Amazon Web Services]
+https://fd.ngpes.com [302] [https://fd.ngpes.com/support/home] [99] [cloudflare] [172.66.0.145] [cloudflare] [292.785511ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS]
+https://login.muralpay.com [302] [https://muralpay.com/] [43] [cloudflare] [172.67.74.252] [cloudflare] [136.919124ms] [Auth0,Cloudflare,HSTS]
+https://teleport-develop.ngpes.com [302] [/web] [27] [cloudflare] [104.26.8.12] [cloudflare] [2.521146188s] [Cloudflare,HSTS]
+https://teleport.ngpes.com [302] [/web] [27] [cloudflare] [172.67.69.93] [cloudflare] [5.608881702s] [Cloudflare,HSTS]
+https://teleport-dr.ngpes.com [302] [/web] [27] [cloudflare] [172.67.69.93] [cloudflare] [9.509182598s] [Cloudflare,HSTS]
