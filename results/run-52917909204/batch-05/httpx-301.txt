@@ -1,0 +1,5 @@
+http://autodiscover.mce.sg [301] [https://autodiscover.mce.sg/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.8] [1.711689ms] [Microsoft HTTPAPI:2.0]
+https://www.lumepay.com [301] [https://lumepay.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.23.221] [cloudflare] [87.332771ms] [Cloudflare]
+https://www.mce.sg [301] [https://www.mce.sg/] [0] [] [18.239.199.36] [cloudfront] [427.431671ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://mce.sg [301] [https://www.mce.sg/] [0] [] [18.239.199.80] [cloudfront] [1.154581033s] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+http://iwt.mce.sg [301] [https://iwt.mce.sg/] [167] [301 Moved Permanently] [] [13.226.38.4] [cloudfront] [3.292139ms] [Amazon CloudFront,Amazon Web Services]

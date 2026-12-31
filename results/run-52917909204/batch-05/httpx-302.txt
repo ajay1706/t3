@@ -1,0 +1,2 @@
+https://support.lumepay.com [302] [https://lumepay.com/contact-us] [143] [302 Found] [cloudflare] [104.21.23.221] [cloudflare] [62.345561ms] [Cloudflare]
+https://wealthx.mce.sg [302] [/xaut/] [0] [CloudFront] [108.139.10.116] [cloudfront] [75.013974ms] [Amazon CloudFront,Amazon Web Services]
