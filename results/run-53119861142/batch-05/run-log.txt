@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:37:28 UTC 2027
+[+] Run ID: 53119861142
+[+] Batch name: batch-05
+[+] Batch targets:
+signo.fi
+surgepay.tech
+usebido.com
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:39:29 UTC 2027
+[+] HTTPX input count: 64
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:39:50 UTC 2027
+[+] httpx line count: 34
+[+] Batch completed: Fri Jan  1 09:39:50 UTC 2027
