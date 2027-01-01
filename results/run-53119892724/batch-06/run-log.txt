@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:38:36 UTC 2027
+[+] Run ID: 53119892724
+[+] Batch name: batch-06
+[+] Batch targets:
+weajapan.co.jp
+xposure.markets
+zknoir.com
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:40:30 UTC 2027
+[+] HTTPX input count: 26
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:40:34 UTC 2027
+[+] httpx line count: 23
+[+] Batch completed: Fri Jan  1 09:40:34 UTC 2027
