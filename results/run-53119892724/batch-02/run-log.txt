@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:39 UTC 2027
+[+] Run ID: 53119892724
+[+] Batch name: batch-02
+[+] Batch targets:
+cr3dentials.xyz
+dexless.exchange
+dripbox.online
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:36:59 UTC 2027
+[+] HTTPX input count: 52
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:19 UTC 2027
+[+] httpx line count: 36
+[+] Batch completed: Fri Jan  1 09:37:20 UTC 2027
