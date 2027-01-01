@@ -1,0 +1,4 @@
+https://api.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [52.212.56.252] [612.071103ms] [Amazon ELB,Amazon Web Services]
+https://app.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.255.152.237] [499.43204ms] [Amazon ELB,Amazon Web Services]
+https://cms.griffin.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.84.158.129] [cloudfront] [112.192385ms] [Amazon CloudFront,Amazon Web Services]
+https://form3.webhooks.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.252.158.242] [458.35094ms] [Amazon ELB,Amazon Web Services]

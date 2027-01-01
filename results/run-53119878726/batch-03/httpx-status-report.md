@@ -1,0 +1,150 @@
+# HTTPX Status Report
+
+Generated at: Fri Jan  1 09:37:08 UTC 2027
+
+HTTPX lines: 128
+Live URLs: 128
+
+## 200
+https://admin.sbx.erebor.bank [200] [] [8208] [Admin] [AmazonS3] [18.65.238.42] [cloudfront] [264.720918ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://admin.stg.erebor.bank [200] [] [8208] [Admin] [AmazonS3] [18.238.238.10] [cloudfront] [338.299429ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://admin.dev.erebor.bank [200] [] [8208] [Admin] [AmazonS3] [143.204.1.103] [cloudfront] [347.630296ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://admin.erebor.bank [200] [] [8208] [Admin] [AmazonS3] [99.86.101.83] [cloudfront] [361.552847ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://app.banksy.eu-west-2.aws.prod.griffin.com [200] [] [905] [Griffin] [] [18.168.7.222] [506.294827ms] [HSTS]
+https://app.griffin.com [200] [] [905] [Griffin] [] [18.171.95.245] [431.020361ms] [HSTS]
+https://banksy.eu-west-1.aws.prod.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [34.248.11.129] [515.897144ms] [HSTS,React]
+https://banksy.eu-west-2.aws.prod.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [3.8.65.246] [579.002043ms] [HSTS,React]
+https://app.glacislabs.com [200] [] [42726] [Glacis] [] [52.85.129.115] [cloudfront] [1.730619616s] [Amazon CloudFront,Amazon Web Services,HSTS,Sanity,Sanity.io]
+https://banksy.uk1.onprem.staging.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [envoy] [158.94.167.24] [811.929269ms] [Envoy,HSTS,React]
+https://banksy.uk1.onprem.dev.griffin.com [200] [] [169940] [Griffin - The bank you can build on] [envoy] [158.94.167.0] [860.478095ms] [Envoy,HSTS,React]
+https://dev.erebor.bank [200] [] [13902] [Erebor] [AmazonS3] [3.175.34.15] [cloudfront] [270.464647ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,Plaid]
+https://developer.dev.erebor.bank [200] [] [7432] [Developer Dashboard] [AmazonS3] [143.204.1.100] [cloudfront] [307.672531ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://developer.erebor.bank [200] [] [7432] [Developer Dashboard] [AmazonS3] [3.163.158.126] [cloudfront] [280.377734ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://demo.glacislabs.com [200] [] [42726] [Glacis] [] [143.204.1.85] [cloudfront] [463.849892ms] [Amazon CloudFront,Amazon Web Services,HSTS,Sanity,Sanity.io]
+https://developer.stg.erebor.bank [200] [] [7432] [Developer Dashboard] [AmazonS3] [99.86.101.127] [cloudfront] [299.263867ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://developer.sbx.erebor.bank [200] [] [7432] [Developer Dashboard] [AmazonS3] [52.84.158.59] [cloudfront] [314.236158ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://docs.banksy.eu-west-1.aws.prod.griffin.com [200] [] [12976] [Griffin Documentation] [] [52.51.153.243] [449.527976ms] [Docusaurus:3.10.2,React,Webpack]
+https://docs.banksy.eu-west-2.aws.prod.griffin.com [200] [] [12976] [Griffin Documentation] [] [35.178.31.83] [418.474328ms] [Docusaurus:3.10.2,React,Webpack]
+https://docs.griffin.com [200] [] [12976] [Griffin Documentation] [] [3.11.227.202] [397.537834ms] [Docusaurus:3.10.2,React,Webpack]
+https://docs.glacislabs.com [200] [] [429885] [Overview | Glacis] [cloudflare] [172.64.147.209] [cloudflare] [429.337836ms] [Cloudflare,GitBook,HSTS,HTTP/3,Vercel]
+https://dev.griffin.com [200] [] [169940] [Griffin - The bank you can build on] [envoy] [52.85.129.74] [cloudfront] [1.095924936s] [Amazon CloudFront,Amazon Web Services,Envoy,HSTS,React]
+https://erebor.bank [200] [] [13806] [Erebor] [AmazonS3] [99.86.101.19] [cloudfront] [353.029258ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,Plaid]
+https://griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [52.85.129.2] [cloudfront] [882.247088ms] [Amazon CloudFront,Amazon Web Services,HSTS,React]
+https://sbx.erebor.bank [200] [] [13806] [Erebor] [AmazonS3] [3.163.189.85] [cloudfront] [271.130144ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://stg.erebor.bank [200] [] [13902] [Erebor] [AmazonS3] [52.85.129.72] [cloudfront] [297.796731ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,Plaid]
+https://storybook.dev.erebor.bank [200] [] [3489] [storybook - Storybook] [AmazonS3] [3.163.24.107] [cloudfront] [280.621778ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://status.griffin.com [200] [] [550061] [Griffin Status] [Vercel] [66.33.60.129] [955.177686ms] [HSTS,Vercel]
+https://staging.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [envoy] [3.163.24.24] [cloudfront] [1.233054245s] [Amazon CloudFront,Amazon Web Services,Envoy,HSTS,React]
+https://tickets.erebor.bank [200] [] [8292] [Pylon] [] [3.169.173.108] [cloudfront] [237.318829ms] [Amazon CloudFront,Amazon Web Services,HSTS,HTTP/3]
+https://trust.erebor.bank [200] [] [6045] [Erebor Bank, N.A. Trust Center] [cloudflare] [104.18.27.175] [cloudflare] [565.129517ms] [Amazon S3,Amazon Web Services,Cloudflare,HSTS,Merge]
+https://updates.griffin.com [200] [] [99801] [Griffin - Release notes] [] [44.218.149.214] [563.731594ms] [Bootstrap:4.6.2,Cloudflare,HSTS,Highlight.js,Popper:1.16.0,React,Ruby,Ruby on Rails,Sentry:5.21.4,Stimulus,cdnjs,jQuery:3.6.3,reCAPTCHA]
+https://www.banksy.eu-west-1.aws.prod.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [54.220.209.159] [500.857437ms] [HSTS,React]
+https://www.banksy.eu-west-2.aws.prod.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [52.56.215.186] [523.912746ms] [HSTS,React]
+https://www.banksy.uk1.onprem.dev.griffin.com [200] [] [169940] [Griffin - The bank you can build on] [envoy] [158.94.167.0] [826.828731ms] [Envoy,HSTS,React]
+https://www.banksy.uk1.onprem.staging.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [envoy] [158.94.167.24] [814.435345ms] [Envoy,HSTS,React]
+https://www.glacislabs.com [200] [] [69111] [ZeroDelta — The clearinghouse for digital assets] [Vercel] [216.150.1.129] [167.683396ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://www.dev.griffin.com [200] [] [169940] [Griffin - The bank you can build on] [envoy] [3.169.173.87] [cloudfront] [1.156853547s] [Amazon CloudFront,Amazon Web Services,Envoy,HSTS,React]
+https://www.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [] [52.85.129.99] [cloudfront] [860.217096ms] [Amazon CloudFront,Amazon Web Services,HSTS,React]
+https://www.staging.griffin.com [200] [] [158851] [Griffin - The bank you can build on] [envoy] [52.84.158.95] [cloudfront] [1.035845079s] [Amazon CloudFront,Amazon Web Services,Envoy,HSTS,React]
+
+## 301
+https://www.app.glacislabs.com [301] [https://app.glacislabs.com/] [0] [CloudFront] [52.85.129.115] [cloudfront] [66.098254ms] [Amazon CloudFront,Amazon Web Services,HSTS,Sanity,Sanity.io]
+
+## 302
+https://auth.stg.erebor.bank [302] [https://stg.erebor.bank/] [46] [cloudflare] [104.18.43.182] [cloudflare] [183.175933ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://auth.erebor.bank [302] [https://erebor.bank/] [42] [cloudflare] [172.64.144.74] [cloudflare] [363.765889ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://blog.griffin.com [302] [https://griffin.com/blog/] [0] [CloudFront] [99.86.101.10] [cloudfront] [112.718135ms] [Amazon CloudFront,Amazon Web Services]
+https://dev-integrators.glacislabs.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev-integrators.glacislabs.com%2F&nonce=735eb09c618641989ace80c8a734e44d30503af339d86e922d3a92f79b2fa42e] [263] [Vercel] [216.150.1.193] [381.448294ms] [HSTS,Vercel]
+https://docs.erebor.bank [302] [/login?redirect=%2F] [0] [cloudflare] [162.159.143.13] [cloudflare] [363.993308ms] [Cloudflare,HTTP/3]
+https://events.erebor.bank [302] [https://erebor.bank/#] [44] [] [3.132.62.117] [216.007815ms]
+https://login.dev.erebor.bank [302] [https://dev.erebor.bank/] [46] [cloudflare] [172.64.144.74] [cloudflare] [135.887605ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://login.sbx.erebor.bank [302] [https://sbx.erebor.bank/] [46] [cloudflare] [104.18.43.182] [cloudflare] [158.24843ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://login.erebor.bank [302] [https://erebor.bank/] [42] [cloudflare] [172.64.144.74] [cloudflare] [287.203357ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://login.stg.erebor.bank [302] [https://stg.erebor.bank/] [46] [cloudflare] [104.18.43.182] [cloudflare] [212.61938ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://sandbox-integrators.glacislabs.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fsandbox-integrators.glacislabs.com%2F&nonce=f8c68ee4d231ba1eb897844cd81502b9208cc2e9d02889ee047cfbaa6dffd8aa] [263] [Vercel] [216.150.16.1] [360.872287ms] [HSTS,Vercel]
+https://support.griffin.com [302] [https://griffin.com/support/faqs] [0] [CloudFront] [99.86.101.10] [cloudfront] [115.062153ms] [Amazon CloudFront,Amazon Web Services]
+https://teleport.eu-west-1.aws.prod.griffin.com [302] [/web] [27] [] [79.125.24.18] [427.942728ms] [HSTS]
+https://teleport.eu-west-2.aws.prod.griffin.com [302] [/web] [27] [] [3.11.48.182] [442.295474ms] [HSTS]
+https://wildcard.teleport.eu-west-1.aws.prod.griffin.com [302] [https://teleport.eu-west-1.aws.prod.griffin.com:443/web/launch/wildcard.teleport.eu-west-1.aws.prod.griffin.com?path=%2F] [143] [] [79.125.24.18] [374.973409ms]
+https://wildcard.teleport.eu-west-2.aws.prod.griffin.com [302] [https://teleport.eu-west-2.aws.prod.griffin.com:443/web/launch/wildcard.teleport.eu-west-2.aws.prod.griffin.com?path=%2F] [143] [] [35.178.5.187] [417.893317ms]
+https://www.dev.glacislabs.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fwww.dev.glacislabs.com%2F&nonce=4a8ef6d88d8aac95711e2f7bb9ea3f80ac0bc08c8459731d3d161b3a6cef35d4] [263] [Vercel] [216.150.1.129] [319.866346ms] [HSTS,Vercel]
+https://www.sandbox.glacislabs.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fwww.sandbox.glacislabs.com%2F&nonce=f43ea3d941bdac0f11c29115162fa9c661c271d5bb69c3f5bbd8c8544e4cfd88] [263] [Vercel] [216.150.16.1] [348.422941ms] [HSTS,Vercel]
+
+## 307
+https://api.griffin.com [307] [https://docs.griffin.com] [0] [] [18.171.79.31] [466.035308ms]
+https://api.banksy.eu-west-2.aws.prod.griffin.com [307] [https://docs.griffin.com] [0] [] [18.171.79.31] [505.741216ms]
+https://api.staging.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.24] [685.094815ms] [Envoy]
+https://api.banksy.uk1.onprem.staging.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.24] [686.443241ms] [Envoy]
+https://api.banksy.uk1.onprem.soak.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.8] [711.574475ms] [Envoy]
+https://api.soak.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.8] [721.70286ms] [Envoy]
+https://api.banksy.uk1.onprem.dev.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.0] [747.706816ms] [Envoy]
+https://api.dev.griffin.com [307] [https://docs.griffin.com] [0] [envoy] [158.94.167.0] [747.943589ms] [Envoy]
+https://app.cable.griffin.com [307] [/home/] [6] [cloudflare] [172.67.74.5] [cloudflare] [605.288626ms] [Cloudflare]
+https://dev.glacislabs.com [307] [https://www.dev.glacislabs.com/] [15] [Vercel] [216.150.1.129] [130.226541ms] [HSTS,Vercel]
+https://integrators.glacislabs.com [307] [/signin?callbackUrl=https%3A%2F%2Fintegrators.glacislabs.com%2F] [15] [Vercel] [216.150.16.1] [408.82524ms] [HSTS,Vercel]
+https://oco.glacislabs.com [307] [https://oco.sandbox.glacis-infra.network/on-chain-ops/dashboard] [15] [Vercel] [216.150.16.193] [346.541772ms] [HSTS,Vercel]
+https://sandbox.glacislabs.com [307] [https://www.sandbox.glacislabs.com/] [15] [Vercel] [216.150.1.193] [146.68019ms] [HSTS,Vercel]
+
+## 308
+https://glacislabs.com [308] [https://www.glacislabs.com/] [15] [Vercel] [216.150.1.1] [80.995016ms] [HSTS,Vercel]
+
+## 401
+https://api.erebor.bank [401] [] [122] [awselb/2.0] [13.185.164.4] [244.468577ms] [Amazon ELB,Amazon Web Services]
+https://dev-zerodelta.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.16.1] [248.066537ms] [HSTS,Vercel]
+https://dev.playground.glacislabs.com [401] [] [15558] [Protected Page] [Vercel] [216.150.16.193] [381.009298ms] [HSTS,Vercel]
+https://playground.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.1.1] [442.576748ms] [HSTS,Vercel]
+https://sandbox-zerodelta.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.1.193] [261.846687ms] [HSTS,Vercel]
+https://sandbox.playground.glacislabs.com [401] [] [15562] [Protected Page] [Vercel] [216.150.16.193] [317.23957ms] [HSTS,Vercel]
+https://www.dev-zerodelta.glacislabs.com [401] [] [15561] [Protected Page] [Vercel] [216.150.1.129] [288.272714ms] [HSTS,Vercel]
+https://www.playground.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.1.193] [256.100889ms] [HSTS,Vercel]
+https://www.sandbox-zerodelta.glacislabs.com [401] [] [15565] [Protected Page] [Vercel] [216.150.1.193] [394.217104ms] [HSTS,Vercel]
+https://www.zerodelta.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.1.129] [284.048484ms] [HSTS,Vercel]
+https://zerodelta.glacislabs.com [401] [] [15282] [Password Protected] [Vercel] [216.150.16.129] [290.322928ms] [HSTS,Vercel]
+
+## 403
+https://api.stg.erebor.bank [403] [] [106] [awselb/2.0] [13.59.152.208] [198.565182ms] [Amazon ELB,Amazon Web Services]
+https://internal.stg.erebor.bank [403] [] [118] [403 Forbidden] [awselb/2.0] [13.185.223.1] [165.774333ms] [Amazon ELB,Amazon Web Services]
+https://internal.dev.erebor.bank [403] [] [118] [403 Forbidden] [awselb/2.0] [13.184.48.194] [222.306503ms] [Amazon ELB,Amazon Web Services]
+https://internal.sbx.erebor.bank [403] [] [56] [nginx] [18.119.6.236] [272.726947ms] [HSTS,Nginx]
+https://internal.erebor.bank [403] [] [56] [nginx] [77.112.24.93] [514.889717ms] [HSTS,Nginx]
+https://media.dev.erebor.bank [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [18.238.238.17] [cloudfront] [71.304562ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://media.stg.erebor.bank [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [18.161.6.109] [cloudfront] [58.148283ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://media.erebor.bank [403] [] [111] [AmazonS3] [18.65.238.45] [cloudfront] [246.238071ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://media.sbx.erebor.bank [403] [] [111] [AmazonS3] [143.204.160.102] [cloudfront] [236.386043ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://nudge.techops.griffin.com [403] [] [111] [AmazonS3] [3.163.24.43] [cloudfront] [344.65617ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://redirect.griffin.com [403] [] [0] [CloudFront] [99.86.101.10] [cloudfront] [62.912113ms] [Amazon CloudFront,Amazon Web Services]
+https://veriff.webhooks.banksy.uk1.onprem.dev.griffin.com [403] [] [15] [envoy] [158.94.167.1] [672.832619ms] [Envoy]
+https://veriff.webhooks.dev.griffin.com [403] [] [15] [envoy] [158.94.167.1] [701.027955ms] [Envoy]
+
+## 404
+https://email.griffin.com [404] [] [11472] [Error 404 | Page not found] [cloudflare] [141.101.90.98] [cloudflare] [860.749717ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://episode-six.api.banksy.uk1.onprem.dev.griffin.com [404] [] [0] [envoy] [158.94.167.0] [682.299839ms] [Envoy]
+https://episode-six.api.banksy.uk1.onprem.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [652.00553ms] [Envoy]
+https://episode-six.api.dev.griffin.com [404] [] [0] [envoy] [158.94.167.0] [650.248983ms] [Envoy]
+https://episode-six.api.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [667.793031ms] [Envoy]
+https://form3.webhooks.banksy.eu-west-2.aws.prod.griffin.com [404] [] [0] [] [52.56.87.209] [414.938284ms]
+https://form3.webhooks.banksy.uk1.onprem.soak.griffin.com [404] [] [0] [envoy] [158.94.167.8] [633.419677ms] [Envoy]
+https://form3.webhooks.banksy.uk1.onprem.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [623.622879ms] [Envoy]
+https://form3.webhooks.banksy.uk1.onprem.dev.griffin.com [404] [] [0] [envoy] [158.94.167.0] [674.527996ms] [Envoy]
+https://form3.webhooks.griffin.com [404] [] [0] [] [13.135.236.31] [498.356669ms]
+https://form3.webhooks.dev.griffin.com [404] [] [0] [envoy] [158.94.167.0] [825.984667ms] [Envoy]
+https://form3.webhooks.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [636.717748ms] [Envoy]
+https://form3.webhooks.soak.griffin.com [404] [] [0] [envoy] [158.94.167.8] [663.506186ms] [Envoy]
+https://natwest.webhooks.banksy.uk1.onprem.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [645.37212ms] [Envoy]
+https://natwest.webhooks.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [652.407674ms] [Envoy]
+https://pitch.griffin.com [404] [] [2805] [Pitch 一 Collaborative presentation software for modern teams.] [] [54.155.99.178] [800.623729ms] [HTTP/3]
+https://tell.webhooks.banksy.uk1.onprem.dev.griffin.com [404] [] [164] [envoy] [158.94.167.0] [622.590929ms] [Envoy]
+https://tell.webhooks.dev.griffin.com [404] [] [164] [envoy] [158.94.167.0] [682.440391ms] [Envoy]
+https://veriff.webhooks.banksy.uk1.onprem.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [688.119943ms] [Envoy]
+https://veriff.webhooks.staging.griffin.com [404] [] [0] [envoy] [158.94.167.24] [629.975342ms] [Envoy]
+
+## 500
+
+## 502
+https://api.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [52.212.56.252] [612.071103ms] [Amazon ELB,Amazon Web Services]
+https://app.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.255.152.237] [499.43204ms] [Amazon ELB,Amazon Web Services]
+https://cms.griffin.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.84.158.129] [cloudfront] [112.192385ms] [Amazon CloudFront,Amazon Web Services]
+https://form3.webhooks.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.252.158.242] [458.35094ms] [Amazon ELB,Amazon Web Services]
+
+## 503
+

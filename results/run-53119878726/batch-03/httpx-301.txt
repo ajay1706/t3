@@ -1,0 +1,1 @@
+https://www.app.glacislabs.com [301] [https://app.glacislabs.com/] [0] [CloudFront] [52.85.129.115] [cloudfront] [66.098254ms] [Amazon CloudFront,Amazon Web Services,HSTS,Sanity,Sanity.io]
