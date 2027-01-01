@@ -1,0 +1,5 @@
+https://hermes.facto.to [302] [/login?next=%2F] [0] [nginx/1.24.0 (Ubuntu)] [69.10.38.82] [150.224533ms] [Nginx:1.24.0,Ubuntu]
+https://auth.dubble.win [302] [https://dubble.win/] [41] [cloudflare] [104.18.43.182] [cloudflare] [226.762611ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://lab-meridian.facto.to [302] [/meridian/login?next=%2Fapp] [0] [] [100.50.95.175] [235.518884ms]
+https://test-meridian.facto.to [302] [/meridian/login?next=%2Fapp] [0] [] [23.23.122.9] [137.080632ms]
+https://test-console.facto.to [302] [https://vercel.com/sso-api?url=https%3A%2F%2Ftest-console.facto.to%2F&nonce=ba0a36f42a119739b473cf9fa4d8528af69f5e3dca550d37eddd1043f22ce922] [263] [Vercel] [64.239.109.129] [283.102416ms] [HSTS,Vercel]
