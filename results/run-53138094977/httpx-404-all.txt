@@ -1,0 +1,6 @@
+https://api.squaretower.xyz [404] [] [0] [cloudflare] [104.21.80.234] [cloudflare] [162.381164ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://perps.testnet.typus.finance [404] [] [21265] [Site Not Found] [] [199.36.158.100] [113.998597ms] [Firebase,HSTS,HTTP/3]
+https://privy.sharpe.ai [404] [] [2] [cloudflare] [104.18.25.69] [cloudflare] [234.435447ms] [Cloudflare,Cloudflare Bot Management]
+https://testnet.typus.finance [404] [] [21265] [Site Not Found] [] [199.36.158.100] [86.76521ms] [Firebase,HSTS,HTTP/3]
+https://wallet.staging.perpie.io [404] [] [107] [Vercel] [66.33.60.66] [488.993186ms] [HSTS,Vercel]
+https://walrus.typus.finance [404] [] [0] [Caddy] [57.128.116.30] [462.931853ms] [Caddy,HTTP/3]

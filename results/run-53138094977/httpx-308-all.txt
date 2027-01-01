@@ -1,0 +1,2 @@
+https://perpie.io [308] [https://www.perpie.io/] [15] [Vercel] [76.76.21.21] [186.530558ms] [HSTS,Vercel]
+https://sharpe.ai [308] [https://www.sharpe.ai/] [169] [308 Permanent Redirect] [cloudflare] [104.21.15.232] [cloudflare] [101.111621ms] [Cloudflare]
