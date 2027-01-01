@@ -1,0 +1,2 @@
+https://help.gatedex.com [302] [https://help.gatedex.com/en/] [0] [TencentEdgeOne] [43.152.182.46] [449.240675ms] [EdgeOne]
+https://gatedex.com [302] [https://www.gatedex.com/] [0] [TencentEdgeOne] [43.152.182.46] [607.265246ms] [EdgeOne]

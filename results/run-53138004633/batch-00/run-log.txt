@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 12:25:43 UTC 2027
+[+] Run ID: 53138004633
+[+] Batch name: batch-00
+[+] Batch targets:
+gatedex.com
+hyperdex.app
+pear.garden
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 12:27:14 UTC 2027
+[+] HTTPX input count: 38
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 12:27:35 UTC 2027
+[+] httpx line count: 30
+[+] Batch completed: Fri Jan  1 12:27:35 UTC 2027
