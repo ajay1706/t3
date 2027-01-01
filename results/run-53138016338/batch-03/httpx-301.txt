@@ -1,0 +1,2 @@
+https://alpha.thena.fi [301] [https://perps.thena.fi/] [534] [301 Moved Permanently] [cloudflare] [104.21.54.230] [cloudflare] [159.492965ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+http://api-muon.thena.fi [301] [https://api-muon.thena.fi/] [534] [301 Moved Permanently] [cloudflare] [104.21.54.230] [cloudflare] [37.931442ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]

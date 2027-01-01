@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 12:25:28 UTC 2027
+[+] Run ID: 53138016338
+[+] Batch name: batch-03
+[+] Batch targets:
+myx.finance
+swapbased.finance
+thena.fi
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 12:26:59 UTC 2027
+[+] HTTPX input count: 81
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 12:27:20 UTC 2027
+[+] httpx line count: 27
+[+] Batch completed: Fri Jan  1 12:27:20 UTC 2027
