@@ -1,0 +1,2 @@
+https://api.squaretower.xyz [404] [] [0] [cloudflare] [104.21.80.234] [cloudflare] [162.381164ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://privy.sharpe.ai [404] [] [2] [cloudflare] [104.18.25.69] [cloudflare] [234.435447ms] [Cloudflare,Cloudflare Bot Management]

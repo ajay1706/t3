@@ -1,0 +1,2 @@
+https://squaretower.xyz [301] [https://squaretower.ai/] [0] [cloudflare] [172.67.187.164] [cloudflare] [298.652377ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.squaretower.xyz [301] [https://www.squaretower.ai/] [0] [cloudflare] [104.21.80.234] [cloudflare] [200.89036ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]

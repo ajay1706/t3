@@ -1,0 +1,2 @@
+https://data.squaretower.xyz [503] [] [851] [cloudflare] [172.67.187.164] [cloudflare] [293.835913ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+https://app.squaretower.xyz [503] [] [854] [cloudflare] [104.21.80.234] [cloudflare] [302.937463ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]

@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 12:26:36 UTC 2027
+[+] Run ID: 53138094977
+[+] Batch name: batch-01
+[+] Batch targets:
+pokeliquid.xyz
+sharpe.ai
+squaretower.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 12:28:08 UTC 2027
+[+] HTTPX input count: 70
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 12:28:15 UTC 2027
+[+] httpx line count: 13
+[+] Batch completed: Fri Jan  1 12:28:15 UTC 2027
