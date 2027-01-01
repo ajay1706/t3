@@ -1,0 +1,3 @@
+https://autodiscover.allox.ai [301] [https://autodiscover.allox.ai/] [0] [cloudflare] [104.26.3.16] [cloudflare] [65.36775ms] [Cloudflare]
+https://allox.ai [301] [http://www.allox.ai/] [663] [301 Moved Permanently] [cloudflare] [172.67.75.40] [cloudflare] [396.574721ms] [Cloudflare,Cloudflare Browser Insights]
+http://api2.allox.ai [301] [https://api2.allox.ai/] [528] [301 Moved Permanently] [cloudflare] [172.67.75.40] [cloudflare] [18.669486ms] [Cloudflare,Cloudflare Browser Insights]
