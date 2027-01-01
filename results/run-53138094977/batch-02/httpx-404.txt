@@ -1,0 +1,3 @@
+https://testnet.typus.finance [404] [] [21265] [Site Not Found] [] [199.36.158.100] [86.76521ms] [Firebase,HSTS,HTTP/3]
+https://perps.testnet.typus.finance [404] [] [21265] [Site Not Found] [] [199.36.158.100] [113.998597ms] [Firebase,HSTS,HTTP/3]
+https://walrus.typus.finance [404] [] [0] [Caddy] [57.128.116.30] [462.931853ms] [Caddy,HTTP/3]
