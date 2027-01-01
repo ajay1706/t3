@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:39 UTC 2027
+[+] Run ID: 53119861142
+[+] Batch name: batch-02
+[+] Batch targets:
+fintax.tech
+kravata.co
+liquorice.tech
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:36:48 UTC 2027
+[+] HTTPX input count: 305
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:53 UTC 2027
+[+] httpx line count: 105
+[+] Batch completed: Fri Jan  1 09:37:53 UTC 2027
