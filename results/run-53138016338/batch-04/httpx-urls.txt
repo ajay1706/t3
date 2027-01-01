@@ -1,0 +1,16 @@
+http://www.stats.unidex.exchange
+http://www.testnet.unidex.exchange
+https://app.unidex.exchange
+https://comp.unidex.exchange
+https://dev.unidex.exchange
+https://docs.unidex.exchange
+https://gov.unidex.exchange
+https://leverage.unidex.exchange
+https://pool.unidex.exchange
+https://stats.unidex.exchange
+https://statso.unidex.exchange
+https://testnet.unidex.exchange
+https://unidex.exchange
+https://v1.unidex.exchange
+https://v4.unidex.exchange
+https://www.unidex.exchange

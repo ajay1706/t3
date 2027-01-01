@@ -1,0 +1,12 @@
+[+] Batch started: Fri Jan  1 12:25:52 UTC 2027
+[+] Run ID: 53138016338
+[+] Batch name: batch-04
+[+] Batch targets:
+unidex.exchange
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 12:26:23 UTC 2027
+[+] HTTPX input count: 19
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 12:26:26 UTC 2027
+[+] httpx line count: 16
+[+] Batch completed: Fri Jan  1 12:26:26 UTC 2027
