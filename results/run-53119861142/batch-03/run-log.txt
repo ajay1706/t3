@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:16 UTC 2027
+[+] Run ID: 53119861142
+[+] Batch name: batch-03
+[+] Batch targets:
+neutral.trade
+nexroute.io
+nora.finance
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:35:48 UTC 2027
+[+] HTTPX input count: 66
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:36:09 UTC 2027
+[+] httpx line count: 51
+[+] Batch completed: Fri Jan  1 09:36:09 UTC 2027

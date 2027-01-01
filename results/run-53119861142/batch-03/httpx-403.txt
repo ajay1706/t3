@@ -1,0 +1,4 @@
+https://console.nora.finance [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [65.8.20.49] [cloudfront] [70.335198ms] [Amazon CloudFront,Amazon Web Services]
+https://api.nora.finance [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [52.84.20.2] [cloudfront] [98.727932ms] [Amazon CloudFront,Amazon Web Services]
+https://sandbox.api.nora.finance [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [52.84.20.110] [cloudfront] [112.12417ms] [Amazon CloudFront,Amazon Web Services]
+https://cowswap.nexroute.io [403] [] [9] [cloudflare] [104.21.84.21] [cloudflare] [453.83979ms] [Cloudflare,HTTP/3]
