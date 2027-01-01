@@ -1,0 +1,4 @@
+https://meow.com [301] [https://www.meow.com/] [15] [Vercel] [76.76.21.21] [109.824763ms] [HSTS,Vercel]
+https://links.pro-support.rafa.ai [301] [https://crisp.email/] [162] [301 Moved Permanently] [nginx] [172.65.225.161] [cloudflare] [516.8852ms] [HSTS,Nginx]
+http://o1.ptr9361.www.rafa.ai [301] [https://o1.ptr9361.www.rafa.ai/] [528] [301 Moved Permanently] [cloudflare] [104.26.0.12] [cloudflare] [36.446553ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.rafa.ai [301] [https://rafa.ai:443/] [0] [] [136.81.92.15] [39.986587ms] [HTTP/3]
