@@ -1,0 +1,7 @@
+https://app.primuslabs.xyz [301] [https://points.primuslabs.xyz/] [169] [301 Moved Permanently] [nginx/1.30.7] [34.180.84.141] [500.697016ms] [Nginx:1.30.7]
+https://roostoo.com [301] [https://www.roostoo.com/] [529] [301 Moved Permanently] [cloudflare] [172.67.173.139] [cloudflare] [149.941682ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HTTP/3,Varnish]
+http://blog.roostoo.com [301] [https://medium.com/roostoo] [61] [cloudflare] [172.67.173.139] [cloudflare] [165.9616ms] [Cloudflare,HTTP/3]
+http://android.roostoo.com [301] [https://play.google.com/store/apps/details?id=com.roostoo.roostoo] [100] [cloudflare] [172.67.173.139] [cloudflare] [172.889423ms] [Cloudflare,HTTP/2]
+http://facebook.roostoo.com [301] [https://www.facebook.com/RoostooCrypto] [73] [cloudflare] [104.21.30.191] [cloudflare] [183.241692ms] [Cloudflare,HTTP/2]
+http://telegram.roostoo.com [301] [https://t.me/roostoosupport] [62] [cloudflare] [104.21.30.191] [cloudflare] [160.635696ms] [Cloudflare,HTTP/3]
+http://twitter.roostoo.com [301] [https://twitter.com/roostoo_crypto] [69] [cloudflare] [172.67.173.139] [cloudflare] [162.279031ms] [Cloudflare,HTTP/3]

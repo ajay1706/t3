@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:34 UTC 2027
+[+] Run ID: 53119861142
+[+] Batch name: batch-04
+[+] Batch targets:
+primuslabs.xyz
+roostoo.com
+runner.market
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:37:09 UTC 2027
+[+] HTTPX input count: 149
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:31 UTC 2027
+[+] httpx line count: 44
+[+] Batch completed: Fri Jan  1 09:37:31 UTC 2027
