@@ -1,0 +1,3 @@
+https://staging.auth.my.personashield.com [404] [] [0] [awselb/2.0] [13.226.238.38] [cloudfront] [102.1091ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services]
+https://dev.auth.my.personashield.com [404] [] [0] [awselb/2.0] [52.85.193.74] [cloudfront] [161.821529ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services]
+https://app-static.rax.finance [404] [] [27150] [Not Found] [cloudflare] [104.21.32.1] [cloudflare] [337.356421ms] [Cloudflare]

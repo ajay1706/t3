@@ -1,0 +1,1 @@
+http://auth.my.personashield.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [3.171.100.120] [cloudfront] [6.16727ms] [Amazon CloudFront,Amazon Web Services]
