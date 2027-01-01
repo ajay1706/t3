@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:46 UTC 2027
+[+] Run ID: 53119878726
+[+] Batch name: batch-02
+[+] Batch targets:
+dataline.xyz
+edxmarkets.com
+entropy.io
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:36:40 UTC 2027
+[+] HTTPX input count: 101
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:01 UTC 2027
+[+] httpx line count: 37
+[+] Batch completed: Fri Jan  1 09:37:01 UTC 2027
