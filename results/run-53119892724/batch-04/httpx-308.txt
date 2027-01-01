@@ -1,0 +1,2 @@
+http://ice-relay-thlt01.openmarket.xyz [308] [https://ice-relay-thlt01.openmarket.xyz/] [0] [Caddy] [18.153.6.198] [222.079677ms] [Caddy]
+http://ice-relay-thlt02.openmarket.xyz [308] [https://ice-relay-thlt02.openmarket.xyz/] [0] [Caddy] [18.158.146.41] [230.862679ms] [Caddy]
