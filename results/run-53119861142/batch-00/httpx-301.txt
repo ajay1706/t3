@@ -1,0 +1,4 @@
+http://api.staging.circular.fi [301] [https://api.staging.circular.fi/] [534] [301 Moved Permanently] [cloudflare] [104.21.34.8] [cloudflare] [17.751473ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.d0fi.com [301] [https://d0fi.com] [16] [] [13.226.238.59] [cloudfront] [1.153619193s] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+http://preprod-pro.circular.fi [301] [https://preprod-pro.circular.fi/] [534] [301 Moved Permanently] [cloudflare] [104.21.34.8] [cloudflare] [17.686796ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://hog.realtime.circular.fi [301] [https://hog.realtime.circular.fi/] [169] [301 Moved Permanently] [nginx/1.29.4] [66.151.33.202] [186.788627ms] [Nginx:1.29.4]

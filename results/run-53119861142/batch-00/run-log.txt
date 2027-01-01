@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:32 UTC 2027
+[+] Run ID: 53119861142
+[+] Batch name: batch-00
+[+] Batch targets:
+circular.fi
+conta.vc
+d0fi.com
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:37:05 UTC 2027
+[+] HTTPX input count: 101
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:26 UTC 2027
+[+] httpx line count: 60
+[+] Batch completed: Fri Jan  1 09:37:26 UTC 2027
