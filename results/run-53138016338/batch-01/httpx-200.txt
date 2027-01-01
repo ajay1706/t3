@@ -1,0 +1,6 @@
+https://clob.desk.exchange [200] [] [15233] [DESK: Perpetual Trading Infrastructure & Exchange | BTC, Ethereum & Solana] [cloudflare] [104.21.12.22] [cloudflare] [232.793303ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,HTTP/3]
+https://docs.flex.trade [200] [] [395366] [Flex Perpetuals Wind-Down | FLEX Perpetuals] [cloudflare] [104.18.40.47] [cloudflare] [239.516706ms] [Cloudflare,GitBook,HSTS,HTTP/3,Vercel]
+https://flex.trade [200] [] [19902] [Flex Perps - Unlock the Future of DeFi with Flex Perpetuals] [cloudflare] [104.26.9.84] [cloudflare] [344.379282ms] [Cloudflare,Google Analytics]
+https://wd.flex.trade [200] [] [1247] [Wind Down | Flex Perpetuals] [cloudflare] [104.26.9.84] [cloudflare] [323.998255ms] [Cloudflare]
+https://helix-bot.flex.trade [200] [] [411] [ZigZag Paper — A+ runner] [cloudflare] [104.26.8.84] [cloudflare] [489.009839ms] [Cloudflare]
+https://tge.flex.trade [200] [] [11321] [Apache2 Ubuntu Default Page: It works] [cloudflare] [172.67.73.64] [cloudflare] [609.058703ms] [Cloudflare]

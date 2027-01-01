@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 12:25:59 UTC 2027
+[+] Run ID: 53138016338
+[+] Batch name: batch-01
+[+] Batch targets:
+defx.com
+desk.exchange
+flex.trade
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 12:27:31 UTC 2027
+[+] HTTPX input count: 78
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 12:27:52 UTC 2027
+[+] httpx line count: 14
+[+] Batch completed: Fri Jan  1 12:27:53 UTC 2027

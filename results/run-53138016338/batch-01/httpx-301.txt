@@ -1,0 +1,2 @@
+https://app.flex.trade [301] [https://wd.flex.trade/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.84] [cloudflare] [55.415933ms] [Cloudflare]
+https://desk.exchange [301] [https://clob.desk.exchange/] [167] [301 Moved Permanently] [cloudflare] [104.21.12.22] [cloudflare] [316.256915ms] [Cloudflare]
