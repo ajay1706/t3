@@ -1,0 +1,7 @@
+https://docs.nexroute.io [308] [/router] [0] [Vercel] [66.33.60.35] [426.19288ms] [Cloudflare,HSTS,Vercel]
+https://fintax.tech [308] [https://www.fintax.tech/] [15] [Vercel] [216.198.79.1] [385.194523ms] [HSTS,Vercel]
+https://nora.finance [308] [https://www.nora.finance/] [15] [Vercel] [216.150.1.1] [174.034926ms] [HSTS,Vercel]
+https://ns.signo.fi [308] [https://signo.fi/] [15] [Vercel] [216.150.1.1] [299.84593ms] [HSTS,Vercel]
+https://ns2.signo.fi [308] [https://signo.fi/] [15] [Vercel] [216.150.1.193] [221.348988ms] [HSTS,Vercel]
+https://status.nexroute.io [308] [https://status.nexroute.io/] [535] [308 Permanent Redirect] [cloudflare] [172.67.185.5] [cloudflare] [411.684408ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.signo.fi [308] [https://signo.fi/] [15] [Vercel] [216.150.16.129] [125.070766ms] [HSTS,Vercel]
