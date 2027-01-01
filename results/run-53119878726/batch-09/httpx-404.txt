@@ -1,0 +1,3 @@
+https://pay.supertake.com [404] [] [1009] [Pay Link Not Found] [] [100.49.110.141] [111.294558ms]
+https://pull.unruggable.io [404] [] [107] [Vercel] [66.33.60.66] [200.994949ms] [HSTS,Vercel]
+https://alpha.unruggable.io [404] [] [107] [Vercel] [66.33.60.130] [346.563849ms] [HSTS,Vercel]
