@@ -1,0 +1,2 @@
+https://admin-staging.saturn.credit [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fadmin-staging.saturn.credit%2F&nonce=698fe4c0c672bd769a708a142a71aaa6d351be0b7c1fea70fc38cfb83a4fab7d] [263] [Vercel] [216.150.16.1] [194.395253ms] [HSTS,Vercel]
+https://testnet.saturn.credit [302] [https://vercel.com/sso-api?url=https%3A%2F%2Ftestnet.saturn.credit%2F&nonce=ec2c4cce6516313f68feda5906a90d12f3f6c21d00fdfd465da82c6eb546095c] [263] [cloudflare] [172.67.71.42] [cloudflare] [758.530824ms] [Cloudflare,HSTS,Vercel]
