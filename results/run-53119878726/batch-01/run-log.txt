@@ -1,0 +1,14 @@
+[+] Batch started: Fri Jan  1 09:34:47 UTC 2027
+[+] Run ID: 53119878726
+[+] Batch name: batch-01
+[+] Batch targets:
+concrete.xyz
+crymbo.com
+cyclops.io
+[+] Running subfinder...
+[+] Subfinder completed: Fri Jan  1 09:36:46 UTC 2027
+[+] HTTPX input count: 217
+[+] Running httpx...
+[+] httpx completed: Fri Jan  1 09:37:07 UTC 2027
+[+] httpx line count: 86
+[+] Batch completed: Fri Jan  1 09:37:08 UTC 2027
