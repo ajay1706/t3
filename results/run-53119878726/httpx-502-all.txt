@@ -1,0 +1,7 @@
+https://api.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [52.212.56.252] [612.071103ms] [Amazon ELB,Amazon Web Services]
+https://app.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.255.152.237] [499.43204ms] [Amazon ELB,Amazon Web Services]
+https://cms.griffin.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.84.158.129] [cloudfront] [112.192385ms] [Amazon CloudFront,Amazon Web Services]
+https://form3.webhooks.banksy.eu-west-1.aws.prod.griffin.com [502] [] [122] [502 Bad Gateway] [awselb/2.0] [34.252.158.242] [458.35094ms] [Amazon ELB,Amazon Web Services]
+https://gateway-backend.dev2.marketnode.com [502] [] [16] [cloudflare] [104.20.27.145] [cloudflare] [968.598552ms] [Cloudflare,HSTS]
+https://smartflow.demo.marketnode.com [502] [] [16] [cloudflare] [172.66.149.246] [cloudflare] [970.870937ms] [Cloudflare,HSTS]
+https://smartflow.qa2.marketnode.com [502] [] [16] [cloudflare] [172.66.149.246] [cloudflare] [981.971187ms] [Cloudflare,HSTS]
