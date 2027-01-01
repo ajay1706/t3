@@ -1,0 +1,8 @@
+https://chart.perpie.io [200] [] [2489] [GMX | Decentralized Perpetual Exchange] [Vercel] [76.76.21.241] [217.100523ms] [HSTS,Vercel]
+https://docs.corex.markets [200] [] [327437] [Help Center | Corex Docs] [cloudflare] [104.21.48.212] [cloudflare] [427.126843ms] [Cloudflare,GitBook,HSTS,HTTP/3,Vercel]
+https://docs.perpie.io [200] [] [307496] [What is Perpie? | Perpie] [cloudflare] [104.18.40.47] [cloudflare] [468.010348ms] [Cloudflare,GitBook,HSTS,HTTP/3,Vercel]
+https://corex.markets [200] [] [92647] [Corex Markets - Advanced Perpetual Trading] [cloudflare] [172.67.137.120] [cloudflare] [715.314788ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://app.corex.markets [200] [] [77774] [Corex Markets] [cloudflare] [104.21.48.212] [cloudflare] [803.091351ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Next.js,Node.js,React,Webpack]
+https://wallet.perpie.io [200] [] [6204] [Vercel] [76.76.21.241] [310.926655ms] [HSTS,Vercel]
+https://www.corex.markets [200] [] [92647] [Corex Markets - Advanced Perpetual Trading] [cloudflare] [104.21.48.212] [cloudflare] [740.824228ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.perpie.io [200] [] [7662] [Perpie | #1 Perps Trading Bot] [Vercel] [66.33.60.129] [1.738162574s] [C3.js,HSTS,Next.js,Node.js,React,Vercel,Webpack]
