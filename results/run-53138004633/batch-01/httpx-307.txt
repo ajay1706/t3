@@ -1,0 +1,2 @@
+https://app.somniax.io [307] [/trade/spot/SOMI:USDso] [15] [Vercel] [216.150.16.193] [155.653889ms] [HSTS,Vercel]
+https://app.testnet.somniax.io [307] [/trade/spot/STT:USDso] [15] [Vercel] [216.150.16.129] [205.052606ms] [HSTS,Vercel]
