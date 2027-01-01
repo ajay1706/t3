@@ -1,0 +1,2 @@
+https://www.heymidas.ai [301] [https://heymidas.ai/] [35] [Netlify] [18.208.88.157] [131.667179ms] [HSTS,Netlify]
+http://mossie.moss.site [301] [https://mossie.moss.site/] [167] [301 Moved Permanently] [cloudflare] [172.66.165.170] [cloudflare] [18.313411ms] [Cloudflare]
