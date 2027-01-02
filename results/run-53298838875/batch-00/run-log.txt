@@ -1,0 +1,12 @@
+[+] Batch started: Sat Jan  2 12:43:14 UTC 2027
+[+] Run ID: 53298838875
+[+] Batch name: batch-00
+[+] Batch targets:
+edgeful.com
+[+] Running subfinder...
+[+] Subfinder completed: Sat Jan  2 12:43:44 UTC 2027
+[+] HTTPX input count: 28
+[+] Running httpx...
+[+] httpx completed: Sat Jan  2 12:43:47 UTC 2027
+[+] httpx line count: 17
+[+] Batch completed: Sat Jan  2 12:43:47 UTC 2027
