@@ -1,0 +1,2 @@
+https://affiliates.edgeful.com [302] [https://affiliates.edgeful.com/signup] [0] [Caddy Heroku] [161.35.235.194] [567.49227ms] [HSTS]
+https://help.edgeful.com [302] [https://help.edgeful.com/en/] [0] [cloudflare] [172.64.150.18] [cloudflare] [366.160604ms] [Cloudflare,Cloudflare Bot Management,HSTS]
